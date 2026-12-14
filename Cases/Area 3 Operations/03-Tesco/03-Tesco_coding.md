@@ -10,9 +10,11 @@
 | Coded by | Sushanth (first draft by Claude, see section 7) |
 | Date | 2026-12-15 |
 | Folder version used | 00_Framework v1.0 |
-| Coding status | draft (RTIH checked by Claude against the PDF; Satalia PDF still missing; Sushanth's own check pending) |
+| Coding status | **dropped (proposed 2026-12-15, team to confirm)**: replaced by 03-Zalando |
 
-> **Draft note.** RTIH (2025) is checked against the PDF (pages = PDF pages). **Satalia (n.d.) is not in the folder yet**: all Satalia evidence below is still a paraphrase from a web summary. Save https://satalia.com/clients/tesco as `03-Tesco_Satalia-nd.pdf` and check those values.
+> **Dropped case.** The main source, Satalia (n.d.), can no longer be opened (the live page fails; no saved copy obtained; the IGD case study is paywalled). Without it, T1, T2, U1, U2, C1, C4 and all impact figures would rest on one sentence in RTIH (2025), which repeats Tesco's results statement. The case would fail the evidence rules (Coding guide, section 4; `Open_decisions.md`, A8). Kept here as documentation of the screening. If someone finds a saved copy of the Satalia page, the case can come back.
+>
+> **Earlier draft note.** RTIH (2025) is checked against the PDF (pages = PDF pages). **Satalia (n.d.) is not in the folder yet**: all Satalia evidence below is still a paraphrase from a web summary. Save https://satalia.com/clients/tesco as `03-Tesco_Satalia-nd.pdf` and check those values.
 
 ## 1 Main application
 

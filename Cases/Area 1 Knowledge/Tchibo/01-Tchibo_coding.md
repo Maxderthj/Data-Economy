@@ -64,19 +64,6 @@ All three PDFs were made searchable with OCR (2026-12-14); page numbers are unch
 | Results | Workforce effect | Not reported | – | |
 | Results | Direction of work change | Toward technical and data work: departments maintain documentation and configure the agent with their own KPIs | codecentric AG (n.d.), p. 5 | Vendor source only |
 
-## 5 Comparison with the screening values
-
-| Dimension | Screening value | Coded value | Why different |
-| --- | --- | --- | --- |
-| T2 | Co-dev | Co-development | – |
-| U3 | Partial | Live at scale (Live*) | The screening read "available to employees in H1 2026" (Giuri, 2025), an announcement. codecentric reports the launch and use across departments without naming a limit (P1, P8). |
-| U4 | Auto | Automation; Complementarity of people and AI | Both inferred under P2; the AI also supports people who still decide (König, 2026, p. 3). |
-| C1 | Task | Task level | – |
-| C2 | ✓ shift | Tasks shift within roles | – |
-| C4 | ✓ training, team | Cross-functional or partner team; Training and enablement; Data and system foundation | Added: data foundation described for the agents (Giuri, 2025, p. 3). |
-| former C3 (workforce effect) | NR | Not reported | – |
-| former C5 (direction of work) | NR | Toward technical and data work | codecentric (p. 5) describes departments maintaining documentation and configuring the agent; vendor source only. |
-
 ## 6 Questions for the group
 
 1. **U3 with an undated latest source.** P8 asks for the latest state and its date, but the source that reports the launch (codecentric) has no date. Coded Live* from codecentric; the dated sources only show the platform under construction (Oct 2025) and first examples (Feb 2026). Is Live* acceptable, or partial rollout?

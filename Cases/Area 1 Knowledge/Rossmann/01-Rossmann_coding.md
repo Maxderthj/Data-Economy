@@ -16,8 +16,6 @@
 
 Coded: **AI-supported store support** – the knowledge base and AI agents that answer and handle requests from store staff. In 2024 this was a chatbot that made manuals available by text or voice (Dirk Rossmann GmbH, 2024); by May 2026 it is an agentic mobile app on ServiceNow Retail Service Management (Now Assist) with a voice agent (Bremmer, 2026). Both are treated as successive states of the same application; the latest state counts (rule P8). This is the application the screening used and the title names first (rule P5).
 
-Not coded (notes only): RossmannGPT (internal ChatGPT-based assistant; Dirk Rossmann GmbH, 2024), "Chat with your Data" (Databricks-based query platform, live in logistics; Retail-News, 2026), the ServiceNow modules ITSM, HR and employee portal, and further AI projects (self-checkout model, live translation, route planning, analysis of store photos; Dirk Rossmann GmbH, 2024).
-
 ## 2 Sources
 
 | No. | Citation key | PDF file name | In workbook (yes/no) | Source type | Independent (yes/no) | Date of the source | Read and checked personally (date) |
@@ -63,28 +61,7 @@ The PDFs of sources 2 and 3 were made searchable with OCR (2026-12-14); page num
 | Results | Workforce effect | Not reported | – | |
 | Results | Direction of work change | Not reported. More time for customer contact is stated as an expectation ("könnten", p. 4) | Bremmer (2026), p. 4 | |
 
-## 5 Comparison with the screening values
-
-| Dimension | Screening value | Coded value | Why different |
-| --- | --- | --- | --- |
-| T2 | Vendor | Vendor product | – |
-| U3 | Partial | Partial rollout | – |
-| U4 | Auto | Automation | – |
-| C1 | Task (task or process defensible) | Process level | The source says the phone-based support was replaced; the sequence of the support process changed, not only single steps. Task level remains a defensible reading (question 3). |
-| C2 | ✓ new roles | Tasks shift within roles; New roles | Added: service staff receive prepared cases, store-support staff reviewed the AI-written articles (Bremmer, 2026, pp. 2, 5). |
-| C4 | ✓ team, training | Cross-functional or partner team; Data and system foundation | The AI team and the trainings in the sources concern Rossmann's AI programme overall (2024) or are planned (2026); the data work is described for this case. |
-| former C3 (workforce effect) | NR | Not reported | – |
-| former C5 (direction of work) | NR | Not reported | – |
-
-## 6 Questions for the group
-
-1. **Knowledge managers: C2 or C4?** The coding guide, section 5, says work on the AI itself goes to C4 (or the profile), while section 6 names "01-Rossmann knowledge managers" as an anchor for C2 new roles. The knowledge managers maintain the content the voice agent uses. Coded as C2 new roles, following the anchor. Which rule applies?
-2. **U2:** acts without review (no review of the AI's intake and answers is described; analogy to 04-Ocado) or acts with human supervision (service staff take over every prepared case)?
-3. **C1:** process level (phone support replaced by AI-first intake) or task level?
-4. **Same application?** The 2024 store chatbot (built by Rossmann) and the 2026 ServiceNow app are treated as two states of one application (rule P8). Agreed?
-5. **Independence:** does Bremmer (2026) count as independent, although its statements on the case come from an interview with the company at a vendor event?
-
-## 7 Use of AI
+## 5 Use of AI
 
 | | |
 | --- | --- |
@@ -92,11 +69,11 @@ The PDFs of sources 2 and 3 were made searchable with OCR (2026-12-14); page num
 | What the AI did | First draft of all values, evidence and notes from the three PDFs in the case folder (OCR text layer of sources 2 and 3). Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. |
 | Own check | *(Max: which values and passages you checked against the PDFs, and when)* |
 
-## 8 The case in five sentences
+## 6 The case in five sentences
 
 Rossmann replaced its telephone-based support for store staff with an agentic mobile app on ServiceNow, supported by a voice agent that answers from a knowledge base. The AI takes the request, finds the matching knowledge article or prepares the case and hands it to human service staff. To get there, Rossmann turned about 3,000 old tickets into AI-written knowledge articles, revised 18,000 service descriptions and created three knowledge-manager roles. The hit rate rose from 54 % to about 95 %, and staff report problems in seconds instead of minutes (company figures). The evidence rests on one trade-press interview with Rossmann's IT and HR director and on a company press release.
 
-## 9 Summary row for `Coding_results.csv`
+## 7 Summary row for `Coding_results.csv`
 
 ```
 01-Rossmann,1,Max,Rossmann,"AI knowledge base for store support, RossmannGPT and “Chat with your Data”",R27,Generate and converse,Vendor product,Front-line staff,AI acts without review,Partial rollout,Automation,Process level,Tasks shift within roles; New roles,Cross-functional or partner team; Data and system foundation,own,yes,Beauty,DE,manual effort; volume or capacity pressure,employee productivity; customer engagement and experience,employee productivity,data quality and integration,1,"2340 stores; 2025",unchanged or no customer part,not reported,not reported,"main application: store support (others: RossmannGPT, Chat with your Data); T2: state as of 2026-05-26; U3: state as of 2026-05-26",draft,

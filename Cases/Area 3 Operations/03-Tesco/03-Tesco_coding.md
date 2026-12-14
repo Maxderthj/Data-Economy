@@ -69,6 +69,7 @@ Not coded (notes, RTIH 2025, p. 2): Adobe personalisation for 13 million custome
 ## 6 Questions for the group
 
 - T2: RTIH repeats Tesco's own results statement ("in-house tools"). Read strictly, P6 says implementation facts follow the company source, which would give in-house. Kept co-development because the use-case title names Satalia and Satalia reports a handover to Tesco's team, so the 2025 "in-house tools" may be Tesco's later development. Group to decide.
+- Satalia's page cannot be opened (2026-12-15). Try the archived copy: https://web.archive.org/web/2024*/satalia.com/clients/tesco. Paywalled alternative: IGD (2020), "Case study: Tesco and Satalia team up on last mile routing and scheduling". If neither can be saved, Satalia is "not obtained", and T1, T2, U1, U2, C1, C4 and the impact figures rest only on RTIH (2025, one sentence). The case would then be too thin for the shortlist (Open_decisions A8): consider replacing it.
 - C1: does "enabled same-day delivery" (vendor) carry offering and business model under P9, or is it process level?
 - Change evidence is vendor-only; is the case still strong enough for the shortlist?
 

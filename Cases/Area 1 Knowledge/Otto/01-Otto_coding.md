@@ -61,31 +61,7 @@ Pages cited are the printed journal pages; PDF page = printed page − 285 (p. 2
 | Results | Workforce effect | Not reported for ogGPT | – | |
 | Results | Direction of work change | Not reported | – | |
 
-## 5 Comparison with the screening values
-
-| Dimension | Screening value | Coded value | Why different |
-| --- | --- | --- | --- |
-| T2 | In-house | In-house | – |
-| U3 | Live | Live at scale | – |
-| U4 | NR | Complementarity of people and AI | Full text read (the screening had the abstract only); value inferred under P2. |
-| C1 | NR | Task level | Full text read; the evidence is thin (question 2). |
-| C2 | ✓ new roles (programme-wide?) | none reported | The new roles concern OTTO's AI programme overall (pp. 288, 290). |
-| C4 | ✓ unit, rules, training (programme-wide?) | Governance rules; Training and enablement | The guidelines and the GenAI ambassador programme cover GenAI use including ogGPT; the AI unit (hub and spoke) concerns AI at OTTO overall. |
-| former C3 (workforce effect) | NR | Not reported | – |
-| former C5 (direction of work) | NR | Not reported | – |
-
-**Result of the check for the fifth place** (`Final_shortlist.md`, "Area 1: place for Max"; `Open_decisions.md`, A1 and D1): U4 and C1 can be coded from the article, but only with an inferred U4 and a thin C1; C2 and C4 evidence is partly programme-wide. Under S1 (a) and (b) Otto is eligible if the group accepts these two values (S1 (b) is met through C4). C2 is "none reported", which raises C2's count of "not reported" (question 3).
-
-## 6 Questions for the group
-
-1. **U1 for tools used by "all employees".** The source names no user group, and U1 has neither a value for all employees nor "not reported". Coded specialists and planners with a flag. Add a value, add "not reported", or keep the flag?
-2. **C1:** is "the start of a new way of working" (p. 288) enough for task level, or is C1 not reported? If not reported, Otto fails S1 (b) and stays a fill case.
-3. **C2 threshold (A1, B1).** With C2 "none reported" for Otto, C2 is "not reported" in 6 of 20 cases on the screening values (01-Kroger, 01-Otto, 03-Tesco, 03-Coupang, 04-bonprix, 04-Michaels), above the limit of 5; 01-REWE may add one more (see its sheet). Unless bonprix counts as "not applicable" (A2), C2 would move to the profile.
-4. **Ambassador and champion networks** (also 01-Tchibo): new roles (C2) or training and enablement (C4)? Coded C4. If C2 new roles, Otto's C2 would be documented.
-5. **Existing AI units** (also 01-REWE, 01-Tchibo): does OTTO's hub-and-spoke AI organisation count as C4 dedicated AI unit for ogGPT? Coded no.
-6. **Evidence:** a single Ac* source (the CIO's own account); the longlist note asks for an independent second source.
-
-## 7 Use of AI
+## 5 Use of AI
 
 | | |
 | --- | --- |
@@ -93,11 +69,11 @@ Pages cited are the printed journal pages; PDF page = printed page − 285 (p. 2
 | What the AI did | First draft of all values, evidence and notes from the PDF in the case folder. Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. The decision that Otto takes the fifth place is the coder's. |
 | Own check | *(Max: which values and passages you checked against the PDF, and when)* |
 
-## 8 The case in five sentences
+## 7 The case in five sentences
 
 After the spread of ChatGPT, OTTO built ogGPT, an internal assistant on an OpenAI model that runs in its own infrastructure and is available to all Otto Group employees. Employees use it to ask questions, write texts and create images; it handles over 3,000 queries and up to 1,700 images a day. OTTO's IT provides it together with governance guidelines for GenAI, prompt training and a company-wide GenAI ambassador programme. OTTO reports no productivity or cost effects yet ("still too early") and expects use to move from weekly to everyday. The only source is an interview with OTTO's own CIO, and the new AI roles it describes belong to OTTO's AI programme rather than to ogGPT.
 
-## 9 Summary row for `Coding_results.csv`
+## 8 Summary row for `Coding_results.csv`
 
 Replaces the prepared row `01-[Max]`.
 

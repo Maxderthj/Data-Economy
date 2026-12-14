@@ -8,28 +8,28 @@
 | Use-case title | AI vehicle routing and scheduling for online grocery delivery (with Satalia) |
 | Area | 3 |
 | Coded by | Sushanth (first draft by Claude, see section 7) |
-| Date | 2026-12-14 |
+| Date | 2026-12-15 |
 | Folder version used | 00_Framework v1.0 |
-| Coding status | draft (not yet checked against PDFs) |
+| Coding status | draft (RTIH checked by Claude against the PDF; Satalia PDF still missing; Sushanth's own check pending) |
 
-> **Draft note.** Claude read the pages through a reader tool that returns summaries only. Evidence is paraphrase without location. Save the PDFs, check every value, add paragraph and a verbatim anchor of at most 10 words.
+> **Draft note.** RTIH (2025) is checked against the PDF (pages = PDF pages). **Satalia (n.d.) is not in the folder yet**: all Satalia evidence below is still a paraphrase from a web summary. Save https://satalia.com/clients/tesco as `03-Tesco_Satalia-nd.pdf` and check those values.
 
 ## 1 Main application
 
 Coded: **last-mile delivery scheduling and routing** for Tesco's UK online grocery vans, including the slot check that shows customers only feasible delivery slots (Satalia, n.d.).
 
-Not coded (notes, RTIH 2025): Adobe personalisation; semi-automated distribution centre Aylesford; Whoosh rapid delivery.
+Not coded (notes, RTIH 2025, p. 2): Adobe personalisation for 13 million customers; semi-automated fresh food distribution centre Aylesford; Whoosh rapid delivery (+59% sales).
 
 ## 2 Sources
 
 | No. | Citation key | PDF file name | In workbook | Source type | Independent | Date of the source | Read and checked personally |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Satalia (n.d.) | *to add: 03-Tesco_Satalia-nd.pdf* | yes | V | no | n.d. | *(Sushanth)* |
-| 2 | Retail Technology Innovation Hub (2025) | *to add: 03-Tesco_RTIH-2025.pdf* | yes | TP | probably repeats Co (half-year results) | 2025-10-02 | *(Sushanth)* |
+| 1 | Satalia (n.d.) | *missing: 03-Tesco_Satalia-nd.pdf* | yes | V | no | n.d. | – |
+| 2 | Retail Technology Innovation Hub (2025) | 03-Tesco_RTIH-2025.pdf | yes | TP (staff writer) | no: repeats Co ("In releasing the results this morning", p. 2) | 2025-10-02 | *(Sushanth)* |
 
 **Source conflicts and how they were settled** *(rule P6)*:
 
-- T2: Satalia says it "co-created" the system with Tesco, built by joint teams with knowledge transfer to Tesco. RTIH (2025) speaks of Tesco's "in-house tools" for route efficiency of lorries and vans. No company source; implementation facts follow the source closest to the company: the vendor. Both readings may be true at different times (Satalia: knowledge transfer, Tesco "kept building on the system"). `conflict: co-development / in-house, chosen: co-development because vendor source is closest to implementation (P6)`
+- T2: Satalia says it "co-created" the system with Tesco, built by joint teams with knowledge transfer to Tesco. RTIH (2025), p. 2, reports "improvements to in-house tools which find the most efficient journey for every Tesco lorry and delivery van", repeating Tesco's results statement. No company source; implementation facts follow the source closest to the company: the vendor. Both readings may be true at different times (Satalia: knowledge transfer, Tesco "kept building on the system"). `conflict: co-development / in-house, chosen: co-development because vendor source is closest to implementation (P6)`
 
 ## 3 Taxonomy
 
@@ -39,7 +39,7 @@ Not coded (notes, RTIH 2025): Adobe personalisation; semi-automated distribution
 | T2 Sourcing | Co-development | Satalia (n.d.): built jointly by Tesco and Satalia teams | conflict (section 2) | |
 | U1 Primary user | Front-line staff | Satalia (n.d.): schedules and routes for delivery vehicles | primary not stated | Drivers follow the routes. Second reading: customers (slot check) or no direct user. Customer contact: mediated. |
 | U2 Human role and level of automation | AI acts without review | Satalia (n.d.): system shows only feasible slots in under a second | primary not stated | Clear for the slot check; for route plans the sources do not say whether planners review them. |
-| U3 Maturity | Live at scale | Satalia (n.d.): rollout across Tesco's estate after a single-catchment pilot; RTIH (2025): removes ~100,000 miles per week | state as of 2025-10-02 | |
+| U3 Maturity | Live at scale | Satalia (n.d.): rollout across Tesco's estate after a single-catchment pilot; RTIH (2025), p. 2: "removing around 100,000 miles per week" | state as of 2025-10-02 | |
 | U4 Value logic | Automation | Satalia (n.d.): system computes schedules and slot availability | U4 inferred | Business targets: cost, carbon, more drops per hour. |
 | C1 Level of change | Offering and business model | Satalia (n.d.): enabled same-day delivery | C1 boundary | Rests on one vendor statement (shortlist). Second reading: process level (scheduling and slot logic redesigned). |
 | C2 Roles | none reported | – | | |
@@ -54,9 +54,9 @@ Not coded (notes, RTIH 2025): Adobe personalisation; semi-automated distribution
 | Starting point | Segment and country | Grocery (online); GB | Workbook R51 | |
 | Starting point | Trigger | Growth of online deliveries; old scheduling system could not be adapted. Type: volume or capacity pressure; technology limitation | Satalia (n.d.) | |
 | Starting point | Intended outcome | Cost and efficiency; waste and sustainability | Satalia (n.d.) | |
-| Results | Reported impact | Cost and efficiency: −8% fuel per order, 11.2 million miles saved, +5% drops per hour (V, n.d.); ~100,000 miles per week saved (TP, 2025, likely repeats Co) | Satalia (n.d.); RTIH (2025) | Vendor figures, no date |
+| Results | Reported impact | Cost and efficiency: −8% fuel per order, 11.2 million miles saved, +5% drops per hour (V, n.d.); ~100,000 miles per week saved (C via TP, 2025) | Satalia (n.d.); RTIH (2025) | Vendor figures, no date |
 | Results | Main challenge | None reported | – | |
-| Results | Evidence level | Types: V, TP. Independent sources: 0–1 (RTIH likely repeats Co). Change evidence: V. Coding status: draft. Main figures vendor only (Fildes et al. flag) | Section 2 | |
+| Results | Evidence level | Types: V, TP. Independent sources: 0 (RTIH repeats Co). Change evidence: V. Coding status: draft. Main figures vendor only (Fildes et al. flag) | Section 2 | |
 | Results | Scale and outlook | All UK online delivery (Tesco estate); start year not stated. Outlook: Tesco keeps building on the system (feedback loops) | Satalia (n.d.) | |
 | Results | Customer role | Unchanged or no customer part | – | Customers still choose slots; only feasible ones are shown. |
 | Results | Workforce effect | Not reported | – | |
@@ -68,6 +68,7 @@ Not coded (notes, RTIH 2025): Adobe personalisation; semi-automated distribution
 
 ## 6 Questions for the group
 
+- T2: RTIH repeats Tesco's own results statement ("in-house tools"). Read strictly, P6 says implementation facts follow the company source, which would give in-house. Kept co-development because the use-case title names Satalia and Satalia reports a handover to Tesco's team, so the 2025 "in-house tools" may be Tesco's later development. Group to decide.
 - C1: does "enabled same-day delivery" (vendor) carry offering and business model under P9, or is it process level?
 - Change evidence is vendor-only; is the case still strong enough for the shortlist?
 
@@ -76,7 +77,7 @@ Not coded (notes, RTIH 2025): Adobe personalisation; semi-automated distribution
 | | |
 | --- | --- |
 | Tool and model | Claude Opus 5.5 (Claude Code) |
-| What the AI did | First draft of all values from reader-tool summaries of the two pages (no full text, no PDFs); 2026-12-14 |
+| What the AI did | 2026-12-14: first draft from web summaries. 2026-12-15: RTIH values checked against the PDF, page and quotes added; Satalia values still unchecked |
 | Own check | *Sushanth: date and what was checked* |
 
 ## 8 The case in five sentences

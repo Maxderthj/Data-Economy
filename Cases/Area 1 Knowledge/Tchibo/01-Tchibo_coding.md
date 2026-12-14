@@ -16,8 +16,6 @@
 
 Coded: **the agent platform ROAST** – one chat interface to several LLMs and specialised agents for employees, with the Data Analyst Agent as its core (rule P5: the platform, as the title names first and the screening used). The agents built on the platform (shop agent for missing products in shop-in-shop spaces, agent for store reviews) are coded as uses of the platform.
 
-Not coded (notes only): earlier predictive and generative AI projects (supply chain, GenAI webshop search, "Predictive Returns"; König, 2026, p. 2), personalised theme worlds for customers (test stage, hackathon; Giuri, 2025, p. 2; König, 2026, p. 3).
-
 ## 2 Sources
 
 | No. | Citation key | PDF file name | In workbook (yes/no) | Source type | Independent (yes/no) | Date of the source | Read and checked personally (date) |
@@ -25,13 +23,6 @@ Not coded (notes only): earlier predictive and generative AI projects (supply ch
 | 1 | König (2026) | 01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf | yes (citation key missing in the tab "Sources") | TP | yes; reports a talk by Tchibo's Director IT at the Hamburger IT-Strategietage | 2026-02-18 | *(Max)* |
 | 2 | Giuri (2025) | 02_Tchibo investiert in KI-Agenten.pdf | yes (the workbook URL is the Swiss Horizont edition; same article) | TP | yes; reports a talk by Tchibo's Head of Data & AI and Director IT at the Retail-Nxt congress; first published in Lebensmittel Zeitung (p. 3) | 2025-10-10 | *(Max)* |
 | 3 | codecentric AG (n.d.) | 03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf | yes | V (development partner) | no | n.d. (describes the state after launch) | *(Max)* |
-
-All three PDFs were made searchable with OCR (2026-12-14); page numbers are unchanged.
-
-**Source conflicts and how they were settled** *(Coding guide, rule P6)*:
-
-- **T2:** Giuri (2025, p. 2) quotes Tchibo's Head of Data & AI: nothing on the market fit, "Also haben wir uns entschlossen, die Plattform selbst zu bauen". codecentric (n.d., p. 4): "In close collaboration with Tchibo, an expert team from codecentric" developed the platform; Tchibo's Lead AI Platform & Engineering is quoted on the "partnership with codecentric" (p. 6). Chosen: **co-development**. No company source is involved, so implementation facts follow the source closest to the company, the partner (P6). The two statements are also compatible: "selbst bauen" contrasts building with buying a market product; it does not exclude a development partner.
-- **U3:** the dated sources show the platform "im Aufbau" with availability planned for H1 2026 (Giuri, 2025, pp. 1–2) and practical examples in February 2026 (König, 2026, p. 3). The latest state, after launch, is in the undated codecentric page. Chosen: that state (P8), with the date stated as n.d.; see question 1.
 
 ## 3 Taxonomy
 
@@ -64,15 +55,8 @@ All three PDFs were made searchable with OCR (2026-12-14); page numbers are unch
 | Results | Workforce effect | Not reported | – | |
 | Results | Direction of work change | Toward technical and data work: departments maintain documentation and configure the agent with their own KPIs | codecentric AG (n.d.), p. 5 | Vendor source only |
 
-## 6 Questions for the group
 
-1. **U3 with an undated latest source.** P8 asks for the latest state and its date, but the source that reports the launch (codecentric) has no date. Coded Live* from codecentric; the dated sources only show the platform under construction (Oct 2025) and first examples (Feb 2026). Is Live* acceptable, or partial rollout?
-2. **T2:** co-development (codecentric, P6) or in-house (Giuri's "selbst bauen")? The readings are compatible if "selbst bauen" means build instead of buy.
-3. **Champion and ambassador networks:** are Tchibo's AI Champions (and Otto's GenAI ambassadors) new roles (C2) or training and enablement (C4)? Coded C4. Is the board and director training part of the case or of Tchibo's AI programme overall?
-4. **U4:** both logics inferred (P2). Keep both, or only automation as in the screening?
-5. **Longlist correction (B8):** R26's "around 800 daily active users" is AI use in the workforce in general (Giuri, 2025, p. 3), not ROAST.
-
-## 7 Use of AI
+## 6 Use of AI
 
 | | |
 | --- | --- |
@@ -87,5 +71,5 @@ Tchibo built the agent platform ROAST together with codecentric because no marke
 ## 9 Summary row for `Coding_results.csv`
 
 ```
-01-Tchibo,1,Max,Tchibo,Agentic AI platform “ROAST” with Data Analyst Agent and knowledge assistants,R26,Analyze and explain,Co-development,Specialists and planners,AI informs,Live at scale,Automation; Complementarity of people and AI,Task level,Tasks shift within roles,Cross-functional or partner team; Training and enablement; Data and system foundation,own; third-party,yes,Other,DE,manual effort; strategic pressure,revenue and sales; employee productivity,employee productivity,accuracy and reliability; data quality and integration,2,"not reported; 2026",unchanged or no customer part,not reported,toward technical and data work,"main application: ROAST platform; T2: conflict: in-house / co-development, chosen: co-development (P6); U1: primary not stated; U3: Live* (scale not stated); U3: state as of n.d.; U4: U4 inferred",draft,
+01-Tchibo,1,Max,Tchibo,Agentic AI platform “ROAST” with Data Analyst Agent and knowledge assistants,R26,Analyze and explain,Co-development,Specialists and planners,AI informs,Live at scale,Automation; Complementarity of people and AI,Task level,Tasks shift within roles,Cross-functional or partner team; Training and enablement; Data and system foundation,own; third-party,yes,Other,DE,manual effort; strategic pressure,revenue and sales; employee productivity,employee productivity,accuracy and reliability; data quality and integration,2,"not reported; 2026",unchanged or no customer part,not reported,toward technical and data work,"main application: ROAST platform; T2: conflict: in-house / co-development, chosen: co-development (P6; U1: primary not stated; U3: Live* (scale not stated); U3: state as of n.d.; U4: U4 inferred",draft,
 ```

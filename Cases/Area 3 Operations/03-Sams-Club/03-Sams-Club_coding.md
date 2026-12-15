@@ -62,29 +62,19 @@ Not coded (notes, Chain Store Age p. 2): digital cake ordering; AI "Did You Forg
 | Results | Workforce effect | Not reported | – | Nothing on headcount. |
 | Results | Direction of work change | Toward judgment, empathy and advice | Silverstein (2024), p. 2; "to instead help people as they shop" | Confirmed by the full text (company statement). |
 
-## 5 Comparison with the screening values
-
-*Sushanth: compare with the 03-Sams-Club row in `3_Cases/Shortlist_screening_record.md`. Expect a difference in T2.*
-
-## 6 Questions for the group
-
-- Customer role: which value fits when the customer's exit changes but they take over no task?
-- C1: process level (customer interface) or task level for removing the receipt check?
-- C4 none reported and two sources repeating one press release. Is the case strong enough, or should it stay as the Area 3 example where staff move toward customer help?
-
-## 7 Use of AI
+## 5 Use of AI
 
 | | |
 | --- | --- |
 | Tool and model | Claude Opus 5.5 (Claude Code) |
 | What the AI did | 2026-12-14: first draft from web summaries. 2026-12-15: all values checked against the two PDFs, pages and quotes added; T2 changed to in-house |
-| Own check | *Sushanth: date and what was checked* |
+| Own check | *(Sushanth: which values and passages you checked against the PDFs, and when)* |
 
-## 8 The case in five sentences
+## 6 The case in five sentences
 
 Sam's Club built its own computer-vision system that checks carts at the exit against payments. In about 120 of 600 clubs, half of shoppers now leave without showing a receipt. The exit process changed, and the company says the door staff now help people as they shop. Sam's Club reports a 23% faster exit and planned all clubs by end of 2024. Both sources repeat the company's announcement.
 
-## 9 Summary row for `Coding_results.csv`
+## 7 Summary row for `Coding_results.csv`
 
 ```
 03-Sams-Club,3,Sushanth,Sam's Club (Walmart Inc.),AI exit technology – computer-vision receipt verification,R56,Recognize,In-house,Customers,"AI acts, human supervises or overrides",Partial rollout,Automation,Process level,Tasks shift within roles,none reported,own,no,General merchandise,US,customer experience gap,customer engagement and experience,customer engagement and experience,none reported,0,"120 stores; 2024",not reported,not reported,"toward judgment, empathy and advice","U1: primary not stated; U3: state as of 2024-05-02; U4: U4 inferred; C1: C1 boundary",draft,

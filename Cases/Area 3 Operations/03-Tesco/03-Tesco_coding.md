@@ -64,18 +64,7 @@ Not coded (notes, RTIH 2025, p. 2): Adobe personalisation for 13 million custome
 | Results | Workforce effect | Not reported | – | |
 | Results | Direction of work change | Not reported | – | +5% drops per hour could mean denser driver work; not stated as such. |
 
-## 5 Comparison with the screening values
-
-*To fill after checking (`3_Cases/Shortlist_screening_record.md`).*
-
-## 6 Questions for the group
-
-- T2: RTIH repeats Tesco's own results statement ("in-house tools"). Read strictly, P6 says implementation facts follow the company source, which would give in-house. Kept co-development because the use-case title names Satalia and Satalia reports a handover to Tesco's team, so the 2025 "in-house tools" may be Tesco's later development. Group to decide.
-- Satalia's page cannot be opened (2026-12-15). Try the archived copy: https://web.archive.org/web/2024*/satalia.com/clients/tesco. Paywalled alternative: IGD (2020), "Case study: Tesco and Satalia team up on last mile routing and scheduling". If neither can be saved, Satalia is "not obtained", and T1, T2, U1, U2, C1, C4 and the impact figures rest only on RTIH (2025, one sentence). The case would then be too thin for the shortlist (Open_decisions A8): consider replacing it.
-- C1: does "enabled same-day delivery" (vendor) carry offering and business model under P9, or is it process level?
-- Change evidence is vendor-only; is the case still strong enough for the shortlist?
-
-## 7 Use of AI
+## 5 Use of AI
 
 | | |
 | --- | --- |
@@ -83,11 +72,11 @@ Not coded (notes, RTIH 2025, p. 2): Adobe personalisation for 13 million custome
 | What the AI did | 2026-12-14: first draft from web summaries. 2026-12-15: RTIH values checked against the PDF, page and quotes added; Satalia values still unchecked |
 | Own check | *Sushanth: date and what was checked* |
 
-## 8 The case in five sentences
+## 6 The case in five sentences
 
 Tesco replaced its delivery scheduling system with one co-created with Satalia that plans van routes and shows customers only feasible slots. It was piloted in one catchment and rolled out across the UK. The vendor says it cut fuel per order by 8% and enabled same-day delivery. Tesco reports about 100,000 miles saved per week in 2025. Almost all evidence comes from the vendor, and nothing is said about drivers' or planners' work.
 
-## 9 Summary row for `Coding_results.csv`
+## 7 Summary row for `Coding_results.csv`
 
 ```
 03-Tesco,3,Sushanth,Tesco,AI vehicle routing and scheduling for online grocery delivery (with Satalia),R51,Recommend and optimize,Co-development,Front-line staff,AI acts without review,Live at scale,Automation,Offering and business model,none reported,Cross-functional or partner team,own,no,Grocery,GB,volume or capacity pressure; technology limitation,cost and efficiency; waste and sustainability,cost and efficiency,none reported,0,"UK online delivery; not stated",unchanged or no customer part,not reported,not reported,"T2: conflict: co-development / in-house, chosen: co-development (P6); U1: primary not stated; U2: primary not stated; U3: state as of 2025-10-02; U4: U4 inferred; C1: C1 boundary",draft,

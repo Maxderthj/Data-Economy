@@ -64,28 +64,21 @@ Coded: **Nomagic robots ("Richard")** that pick single items, scan them and indu
 | Results | Workforce effect | Not reported | – | |
 | Results | Direction of work change | Not reported | – | "Grow in their roles" names no direction. |
 
-## 5 Comparison with the screening values
-
-Screening (R49): T2 vendor, U3 partial, U4 automation, C1 task, C2 NR, C4 NR, failed S1 (b). Coded: C4 partner team (Nomagic CEO on joint project and warehouse team, 2026 release, p. 3); C2 tasks shift (thin); U4 adds complementarity. With C4 documented, the case now meets S1 (b).
-
-## 6 Questions for the group
-
-- Accept Zalando as the Area 3 fill for Tesco (not fully eligible in the screening, like 01-Otto in Area 1)?
-- Do a press-release statement on staff ("grow in their roles") and a vendor investment count as C2 and C4?
-
-## 7 Use of AI
+## 5 Use of AI
 
 | | |
 | --- | --- |
 | Tool and model | Claude Opus 5.5 (Claude Code) |
 | What the AI did | 2026-12-15: chose the replacement from the screening record, drafted all values, then checked them against the three PDFs (pages and quotes added; C4 confirmed, C2 kept as thin) |
-| Own check | *Sushanth: date and what was checked* |
+| Own check | *(Sushanth: which values and passages you checked against the PDFs, and when)* |
 
-## 8 The case in five sentences
+## 6 The case in five sentences
 
 Zalando bought AI-powered picking robots from the Polish start-up Nomagic and took a minority stake in it. The robots pick single items, scan them and feed them into pocket sorters, recognising materials and shapes with computer vision. After a pilot, ten robots run at three sites, with up to 50 planned across Europe. Zalando says the robots take over simple steps so staff can do other work. All evidence comes from company releases, and their throughput figures differ by a factor of ten.
 
-## 9 Summary row for `Coding_results.csv`
+## 7 Summary row for `Coding_results.csv`
+
+Replaces the prepared row `03-Tesco` (pending team confirmation).
 
 ```
 03-Zalando,3,Sushanth,Zalando,AI-powered picking and induction robots (Nomagic) in fulfilment centres,R49,Act physically,Vendor product,No direct user,AI acts without review,Partial rollout,Automation; Complementarity of people and AI,Task level,Tasks shift within roles,Cross-functional or partner team,third-party,no,Fashion & apparel,DE,volume or capacity pressure; technology limitation,cost and efficiency; employee productivity,cost and efficiency,accuracy and reliability,0,"10 robots, 3 sites; 2025",unchanged or no customer part,not reported,not reported,"U2: primary not stated; U3: state as of 2026-03-19; impact: conflict: 10,000 / 100,000 picks per day",draft,

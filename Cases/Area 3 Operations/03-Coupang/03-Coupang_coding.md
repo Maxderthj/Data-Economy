@@ -59,28 +59,19 @@ Coded: a **LightGBM model that predicts the number of trucks (dock slots)** an i
 | Results | Workforce effect | Not reported | – | |
 | Results | Direction of work change | Not reported | – | |
 
-## 5 Comparison with the screening values
-
-*Sushanth: compare with the 03-Coupang row in `3_Cases/Shortlist_screening_record.md`.*
-
-## 6 Questions for the group
-
-- U2: "informs the vendor" vs slots "allocated": proposes or acts without review?
-- One company source and no change in Coupang's own staff work. Is network redesign (vendor booking) enough to keep the case?
-
-## 7 Use of AI
+## 5 Use of AI
 
 | | |
 | --- | --- |
 | Tool and model | Claude Opus 5.5 (Claude Code) |
 | What the AI did | 2026-12-14: first draft from a web summary. 2026-12-15: all values checked against the PDF, pages and quotes added; date set to 2023-03-09 |
-| Own check | *Sushanth: date and what was checked* |
+| Own check | *(Sushanth: which values and passages you checked against the PDFs, and when)* |
 
-## 8 The case in five sentences
+## 6 The case in five sentences
 
 Coupang built a machine-learning model that predicts how many trucks a vendor's delivery to a fulfilment centre needs. The reservation system shows vendors this number when they book a dock slot, instead of vendors guessing. The acceptable level of underprediction was agreed with the departments involved. Coupang reports far fewer wrong estimates and 68% fewer rescheduled deliveries. The only source is Coupang's own engineering blog.
 
-## 9 Summary row for `Coding_results.csv`
+## 7 Summary row for `Coding_results.csv`
 
 ```
 03-Coupang,3,Sushanth,Coupang,ML prediction of truck slots for inbound deliveries to fulfilment centres,R58,Predict,In-house,Suppliers and partners,"AI drafts or proposes, human decides",Live at scale,Automation,Network redesign,none reported,Governance rules; Cross-functional or partner team,own,no,E-commerce,KR,volume or capacity pressure; cost or loss,cost and efficiency; availability and forecast quality,availability and forecast quality,accuracy and reliability,0,"not stated; 2023",unchanged or no customer part,not reported,not reported,"U3: Live* (scale not stated); U3: state as of 2023-03-09; U4: U4 inferred",draft,

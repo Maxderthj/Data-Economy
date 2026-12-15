@@ -61,29 +61,19 @@ Not coded (notes): digital bake plan (planned 2025, p. 5); AI for the hot counte
 | Results | Workforce effect | Not reported | – | |
 | Results | Direction of work change | Toward narrower, paced or monitored work | Klopsch (2024), p. 6; no prior knowledge needed; oven blocks wrong loading; "die Türen lassen sich im laufenden Programm nicht mehr öffnen"; p. 3: field staff see store data | The full text has no "may": the shortlist concern is resolved. Still an interpretation (deskilling + control); confirm in the group. |
 
-## 5 Comparison with the screening values
-
-*Sushanth: compare with the 03-REWE row in `3_Cases/Shortlist_screening_record.md`. Expect differences in C1 (task → process level).*
-
-## 6 Questions for the group
-
-- C1: does moving the baking decision from store staff to a central AI system count as process level (centralization), or is it task level?
-- T2: vendor product or co-development when the vendor's AI was trained on the retailer's products in years of joint trials?
-- Direction: do "keine Vorkenntnisse", locked doors and central data access count as narrower, monitored work? This would be the first case for that C→E characteristic.
-
-## 7 Use of AI
+## 5 Use of AI
 
 | | |
 | --- | --- |
 | Tool and model | Claude Opus 5.5 (Claude Code) |
 | What the AI did | 2026-12-14: first draft from a web summary. 2026-12-15: all values checked against the PDF, pages and German quotes added; C1 changed to process level, U2 confirmed |
-| Own check | *Sushanth: date and what was checked* |
+| Own check | *(Sushanth: which values and passages you checked against the PDFs, and when)* |
 
-## 8 The case in five sentences
+## 6 The case in five sentences
 
 REWE networked its store bake-off ovens and added camera-based AI from Precitaste: the oven recognises the load, starts the right program and refuses wrong loading. Before, baking quality depended on store staff, with a 65% error rate in loading. The decision now sits in a central system, and staff need no baking knowledge. REWE reports 20% fewer errors in the first month, higher sales in a test and time saved, in about 650 stores. Evidence is one trade-press article quoting REWE's project lead.
 
-## 9 Summary row for `Coding_results.csv`
+## 7 Summary row for `Coding_results.csv`
 
 ```
 03-REWE,3,Sushanth,REWE,Assisted baking – AI-controlled bake-off ovens,R7,Act physically,Vendor product,Front-line staff,"AI acts, human supervises or overrides",Partial rollout,Automation,Process level,Tasks shift within roles,Cross-functional or partner team; Data and system foundation,own; third-party,no,Grocery,DE,cost or loss; customer experience gap; strategic pressure,cost and efficiency; waste and sustainability; customer engagement and experience,waste and sustainability; revenue and sales; employee productivity,data quality and integration; accuracy and reliability,1,"650 stores; 2016",unchanged or no customer part,not reported,"toward narrower, paced or monitored work","T2: conflict: vendor product / co-development, chosen: vendor product (P6); U3: state as of 2024-10-10; U4: U4 inferred",draft,

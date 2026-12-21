@@ -1,6 +1,6 @@
 # Cross-case comparison – counts from `Coding_results.csv`
 
-Generated 2026-12-20 by `Cross_case/cross_case.py` from `00_Framework/2_Coding/Coding_results.csv`. Do not edit by hand: change the CSV and run the script again. Counting rules: `00_Framework/1_Taxonomy/Analysis_plan.md`.
+Generated 2026-12-21 by `Cross_case/cross_case.py` from `00_Framework/2_Coding/Coding_results.csv`. Do not edit by hand: change the CSV and run the script again. Counting rules: `00_Framework/1_Taxonomy/Analysis_plan.md`.
 
 The counts describe the shortlist, not how common something is in retail (`3_Cases/Final_shortlist.md`, "Limitations").
 

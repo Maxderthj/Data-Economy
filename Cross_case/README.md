@@ -6,6 +6,8 @@ This folder holds the counts for the cross-case comparison (course session of 20
 | --- | --- |
 | `cross_case.py` | The script. Python 3.9+, standard library only. |
 | `Cross_case_counts.md` | Its output. Do not edit by hand. |
+| `Cross_case_analysis.md` | The written cross-case analysis: findings per area and per relation, case-by-case workforce notes, five patterns for the presentation. Update it after each new run. |
+| `Discussion_points.md` | New points for the group from the comparison (decide, check, presentation). |
 
 **Run it again after every change to the CSV**, from the repository root:
 

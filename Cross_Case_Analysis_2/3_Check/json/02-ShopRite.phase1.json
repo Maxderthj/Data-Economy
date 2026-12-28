@@ -1,0 +1,239 @@
+{
+ "case_id": "02-ShopRite",
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Recognize"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ShopRite_Swedberg-2023.pdf",
+     "page": 1,
+     "quote": "using artificial intelligence to identify an out-of-stock event, misplaced items"
+    },
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+     "page": 1,
+     "quote": "scans shelves of product using AI to identify out-of-stock, misplaced"
+    },
+    {
+     "pdf": "02-ShopRite_Swedberg-2024.pdf",
+     "page": 1,
+     "quote": "to identify an out-of-stock event, misplaced items or incorrect pricing"
+    }
+   ],
+   "reason": "The AI output is computer-vision detection of shelf conditions (out-of-stock, misplaced, mispriced). The robot moves only to take images; it does not handle goods. Prioritized lists are derived from the detections.",
+   "alternative": "Act physically (autonomously driving robot), rejected because no goods are handled and the output is detection; Recommend and optimize (prioritized task lists, restock recommendations), rejected as secondary output."
+  },
+  "T2": {
+   "value": [
+    "Vendor product"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ShopRite_Swedberg-2023.pdf",
+     "page": 1,
+     "quote": "The Tally robotic system from Simbe Robotics employs its onboard"
+    },
+    {
+     "pdf": "02-ShopRite_Swedberg-2023.pdf",
+     "page": 1,
+     "quote": "we found Tally offered the complete intelligence system"
+    },
+    {
+     "pdf": "02-ShopRite_Swedberg-2024.pdf",
+     "page": 1,
+     "quote": "SpartanNash expanded their deployment with 60 new locations"
+    }
+   ],
+   "reason": "Ready product of Simbe, chosen after testing several systems and sold to other retailers too; early installations 'essentially worked right out of the box'.",
+   "alternative": "Co-development: Simbe tailored reports and workflows per store and planned the expansion with Wakefern, but this is configuration and rollout, not joint building of the AI."
+  },
+  "U1": {
+   "value": [
+    "Front-line staff"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+     "page": 1,
+     "quote": "real-time shelf condition data directly to retail associates’ handheld devices"
+    },
+    {
+     "pdf": "02-ShopRite_Swedberg-2023.pdf",
+     "page": 1,
+     "quote": "to provide store teams with insight into shelf conditions"
+    },
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+     "page": 1,
+     "quote": "The platform has become a foundational tool for store teams"
+    }
+   ],
+   "reason": "Store associates and night crews receive the alerts and worklists on handhelds and act on them.",
+   "alternative": "Specialists and planners (portal users with remote store walks, shrink analytics director), secondary users only."
+  },
+  "U2": {
+   "value": [
+    "AI informs"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+     "page": 1,
+     "quote": "Tally alerts us each time there is a low-stock item"
+    },
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+     "page": 1,
+     "quote": "Simbe then delivers high-quality, real-time actionable insights"
+    },
+    {
+     "pdf": "02-ShopRite_Swedberg-2023.pdf",
+     "page": 1,
+     "quote": "provide insight for store teams to prepare for the late"
+    }
+   ],
+   "reason": "The AI reports shelf conditions and alerts; associates act on them. The sources speak throughout of insights, visibility and alerts and describe no proposal that a person approves or rejects. The prioritized worklist is presented by Wakefern's own in-store app.",
+   "alternative": "AI drafts or proposes, human decides: 'provide recommendations on restock' (Swedberg 2023) and 'Generate prioritized daily task lists' (Simbe 2025) go beyond pure information. Close call."
+  },
+  "U3": {
+   "value": [
+    "Partial rollout"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+     "page": 1,
+     "quote": "127 stores across 16 member-owners"
+    },
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+     "page": 1,
+     "quote": "Fully deployed across 16 members; piloting across 4 more"
+    },
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+     "page": 1,
+     "quote": "Wakefern continues expanding Simbe across its cooperative"
+    },
+    {
+     "pdf": "02-ShopRite_Swedberg-2024.pdf",
+     "page": 1,
+     "quote": "48 member-companies operating 365 supermarkets"
+    }
+   ],
+   "reason": "State as of October 14, 2025: 127 stores of 16 of about 48 members, 4 more members piloting, expansion continues. A named limit to part of the stores makes it a partial rollout. Conflict: Swedberg 2023 says the solution was installed across most ShopRite stores, but the same article says this is a goal for the next 6 to 12 months; the later and more precise figures are used.",
+   "alternative": "Live at scale: regular daily use in 127 stores over several years and full coverage of 16 members."
+  },
+  "U4": {
+   "value": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ShopRite_Swedberg-2023.pdf",
+     "page": 1,
+     "quote": "reduce time spent on manual shelf audits"
+    },
+    {
+     "pdf": "02-ShopRite_Swedberg-2023.pdf",
+     "page": 1,
+     "quote": "carrying out the tedious yet important auditing and scanning processes"
+    },
+    {
+     "pdf": "02-ShopRite_Swedberg-2023.pdf",
+     "page": 1,
+     "quote": "Tally frees retail associates to do more impactful, customer-facing work"
+    },
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+     "page": 1,
+     "quote": "operating quietly alongside shoppers and in tandem with store associates"
+    }
+   ],
+   "reason": "Named goals: the robot takes over the manual shelf and price audits (automation), and associates use the time for customer work, with robot and staff working in tandem (complementarity).",
+   "alternative": "Automation only, if the freed time is read as an effect of automation and not as its own logic."
+  },
+  "C1": {
+   "value": [
+    "Internal integration"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+     "page": 1,
+     "quote": "it’s been able to roll right into our technology ecosystem"
+    },
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+     "page": 1,
+     "quote": "our in-store mobile application presents a prioritized aisle by aisle"
+    },
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+     "page": 1,
+     "quote": "integrate insights into daily routines, reinforce usage"
+    }
+   ],
+   "reason": "The robot's shelf data are coupled with Wakefern's own in-store mobile application, which turns them into a worklist on the associates' handhelds; detection and replenishment now share one coupled system. A redesigned process logic is not clearly reported: vendor and company stress that it needs no change to existing tools and worked out of the box. The link to computer-generated ordering is announced only (2023).",
+   "alternative": "Process level: restocking is now steered by data-based prioritized task lists instead of aisle walks, and the vendor mentions 'tailored workflows' and remote oversight. Task level would ignore the system coupling."
+  },
+  "C2": {
+   "value": [
+    "Tasks shift within roles"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ShopRite_Swedberg-2023.pdf",
+     "page": 1,
+     "quote": "saving hours that previously were spent by staff members walking"
+    },
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+     "page": 1,
+     "quote": "reallocating time to higher-value service"
+    },
+    {
+     "pdf": "02-ShopRite_Swedberg-2024.pdf",
+     "page": 1,
+     "quote": "tedious task of inventory counting manually is eliminated"
+    }
+   ],
+   "reason": "Store associates keep their job but drop manual shelf and price checks and spend more time on correcting issues and on customers. No new role and no transfer to other jobs is reported.",
+   "alternative": "Tasks shift within roles plus New roles: a 'scanning team' appears in one quote, but nothing says it is new."
+  },
+  "C4": {
+   "value": [
+    "Cross-functional or partner team",
+    "Training and enablement",
+    "Data and system foundation"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+     "page": 1,
+     "quote": "Simbe worked shoulder to shoulder with teams to integrate insights"
+    },
+    {
+     "pdf": "02-ShopRite_Swedberg-2023.pdf",
+     "page": 1,
+     "quote": "we worked with Simbe to create a comprehensive expansion plan"
+    },
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+     "page": 1,
+     "quote": "Training and onboarding focused on empowering store teams to act"
+    },
+    {
+     "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+     "page": 1,
+     "quote": "roll right into our technology ecosystem, sending real-time shelf condition"
+    }
+   ],
+   "reason": "Partner work: Simbe and Wakefern planned the expansion and fitted each deployment together with store teams. Training: onboarding for store teams (Simbe 2025; conflict with Simbe's 2023 statement that no training is needed, latest state chosen). Data foundation: the shelf data feed is integrated into Wakefern's in-store app and handhelds (same passage as C1).",
+   "alternative": "Without Data and system foundation, because Simbe says no new infrastructure or change to existing tools is needed (Swedberg 2023)."
+  }
+ }
+}

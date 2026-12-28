@@ -1,0 +1,468 @@
+{
+ "case_id": "04-Michaels",
+ "company": "Michaels",
+ "use_case": "GenAI-written, personalised marketing messages (email, SMS, Facebook)",
+ "main_application": "Generation of personalised marketing message wording for email, SMS and Facebook campaigns with the Persado Motivation AI Platform; second output of the same platform: insights on which language resonates with customers",
+ "other_applications": [],
+ "sources": [
+  {
+   "key": "McKinsey (2023)",
+   "pdf": "Michaels_1.pdf",
+   "type": "Cs",
+   "independent": false,
+   "date": "2023-12",
+   "note": "Harkness, Robinson, Stein, Wu: How generative AI can boost consumer marketing. One bullet on Michaels (pp. 2-3), which cites only the Persado article (footnote 2): repeats V for the figures; the statement that 'the company built' the platform differs from the cited article. Independent only for its general statements, which are not about Michaels."
+  },
+  {
+   "key": "Persado (2022)",
+   "pdf": "Michaels_2.pdf",
+   "type": "V",
+   "independent": false,
+   "date": "2022-03-30",
+   "note": "Vendor's own case story with quotes from two Michaels managers (Shroff, Turner). Printed 2026-12-15; print holds pages 1-4 of 8, article text appears complete, the linked 'full case study' is not in the folder."
+  }
+ ],
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Generate and converse"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 2,
+     "quote": "using Generative AI to create the right messaging",
+     "says": "GenAI creates the marketing messages"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "generates and predicts which words will perform best",
+     "says": "The platform generates wording and predicts its performance"
+    },
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 3,
+     "quote": "to help with copy development",
+     "says": "The platform supports writing copy"
+    }
+   ],
+   "rationale": "The main output is written message content; the prediction of the best wording serves the generation.",
+   "alternative": "Predict / Recommend and optimize: the platform predicts which words perform best and picks the message for future campaigns. Rejected because the title and both sources present the written message as the main output.",
+   "flags": []
+  },
+  "T2": {
+   "value": [
+    "Vendor product"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "put the Persado Motivation AI Platform to work",
+     "says": "An existing vendor platform is applied at Michaels."
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 4,
+     "quote": "Persado began by using the company’s content to build",
+     "says": "Persado builds a Michaels-specific language model."
+    },
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 3,
+     "quote": "The company built a content generation and decision-making platform",
+     "says": "Counter-evidence: McKinsey describes Michaels as the builder."
+    }
+   ],
+   "rationale": "Persado supplies its own named platform and adapts it to the Michaels brand voice; the sources show no development work by Michaels. The McKinsey wording 'the company built' cites only the Persado article.",
+   "alternative": "Co-development: 'partnered' and a custom language model. Rejected because Persado alone is named as doing the building. In-house (McKinsey wording) rejected under P6.",
+   "flags": [
+    "conflict: Vendor product (Persado 2022) / In-house (McKinsey 2023), chosen: Vendor product because no company source exists and the vendor is the source closest to the implementation"
+   ]
+  },
+  "U1": {
+   "value": [
+    "Customers"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 4,
+     "quote": "enabling Michaels to deliver more relevant content to its Makers",
+     "says": "End customers receive the messages"
+    },
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 3,
+     "quote": "personalized and frequent interactions with its",
+     "says": "The interactions are with shoppers"
+    }
+   ],
+   "rationale": "The main output, the message, is addressed to and received by end customers. The sources name no primary user.",
+   "alternative": "Specialists and planners: the marketing team uses the platform for copy development and insights. Rejected because the sources describe no marketer working with the generated text before it goes out, and the title names the messages.",
+   "flags": [
+    "primary not stated"
+   ]
+  },
+  "U2": {
+   "value": [
+    "not reported"
+   ],
+   "confidence": "medium",
+   "evidence": [],
+   "rationale": "Neither source says whether Michaels marketers review, choose or release the generated messages (Persado pp. 3-4, McKinsey pp. 2-3 checked). McKinsey's remarks on human review (pp. 4-5) are general advice or concern another company.",
+   "alternative": "AI drafts or proposes, human decides: 'to help with copy development' (McKinsey p. 3) hints at support. AI acts without review: 'generated and deployed language experiments' (Persado p. 4). Both rejected because no human step is described or excluded.",
+   "flags": []
+  },
+  "U3": {
+   "value": [
+    "Live at scale"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 4,
+     "quote": "went from personalizing 20% of their email campaigns to",
+     "says": "The share rose to 95% of email campaigns."
+    },
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 3,
+     "quote": "Michaels has gone from personalizing 20 percent of its email",
+     "says": "McKinsey repeats the coverage in December 2023."
+    }
+   ],
+   "rationale": "95% of email campaigns are personalised, without a market, user or test limit (V, 2022-03-30). Michaels found the partner in 2019; the start of use is not dated. The share of SMS and Facebook campaigns is not stated.",
+   "alternative": "Partial rollout: limited to three channels; rejected because the channels define the use case. Pilot: McKinsey lists Michaels first among examples of GenAI uses that 'mostly consist of off-the-shelf pilots' (p. 2); rejected because the wording is general and the vendor is closest to the implementation (P6).",
+   "flags": []
+  },
+  "U4": {
+   "value": [
+    "Hyper-personalization",
+    "Complementarity of people and AI"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "messages that would engage Makers on an individual level",
+     "says": "Goal: messages tailored to the individual customer."
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 2,
+     "quote": "personalize each individual’s experience",
+     "says": "Goal: personalisation for each customer."
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "Persado worked with Michaels with two goals in mind",
+     "says": "The source counts two goals."
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "insights that would allow Michaels to make creative, strategic",
+     "says": "Second goal: AI gives insights, people take creative and strategic decisions."
+    }
+   ],
+   "rationale": "Hyper-personalization is the explicit and dominant goal (high confidence). Complementarity rests only on the second stated goal, where the AI supplies language insight and people keep the creative decisions (low confidence).",
+   "alternative": "Hyper-personalization alone, if the insight goal is read as plain decision support. Automation rejected: 'efficiently' and 'takes the guesswork out' occur, but taking over staff tasks is not named as a goal; the task was called humanly impossible.",
+   "flags": [],
+   "decided_by": "Q5"
+  },
+  "C1": {
+   "value": [
+    "Task level"
+   ],
+   "confidence": "low",
+   "evidence": [
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 3,
+     "quote": "platform to help with copy development",
+     "says": "AI has entered the step of writing copy."
+    },
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 2,
+     "quote": "off-the-shelf pilots integrated into existing workflows",
+     "says": "General statement that Michaels is to illustrate: workflows stay."
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "our analysis of it was very subjective",
+     "says": "Before: customer data was analysed subjectively."
+    }
+   ],
+   "rationale": "The level is defined by steps inside an unchanged process. The sources show AI in two existing marketing steps, writing copy and learning which wording works. They describe no redesigned process, decision path or structure, and not what employees do differently.",
+   "alternative": "Not reported: about equally defensible, because no source describes how employees' work changed; that gap is recorded in C2. Process level: decision logic moves from subjective analysis to experiments and prediction, but the sources do not say who decides now or that the campaign process was redesigned.",
+   "flags": [],
+   "decided_by": "Q6"
+  },
+  "C2": {
+   "value": [
+    "none reported"
+   ],
+   "confidence": "high",
+   "evidence": [],
+   "rationale": "Neither source describes changed tasks, moved staff or new roles at Michaels (Persado pp. 1-4, McKinsey pp. 2-3 checked). McKinsey's remark on freeing employees (p. 2) is general.",
+   "alternative": "Tasks shift within roles: could be inferred from AI-written copy, rejected because no source reports it.",
+   "flags": []
+  },
+  "C4": {
+   "value": [
+    "none reported"
+   ],
+   "confidence": "medium",
+   "evidence": [],
+   "rationale": "The sources leave out what Michaels itself set up: no joint team, no data integration project, no rules, training, AI unit or changed KPIs. The described steps (custom language model from company content, language experiments, prediction; Persado 2022, p. 4) are all carried out by the vendor and are its delivery (T2) and work on the AI itself. Who owns the use case is not stated; a VP of CRM, Loyalty, and Marketing Technology and a Director of Targeted Marketing speak for it.",
+   "alternative": "The first coding had Cross-functional or partner team and Data and system foundation. Not kept: 'Persado worked with Michaels with two goals in mind' (p. 3) lists goals, not a team, and training a model is neither data integration nor data quality work. McKinsey's guardrails (pp. 4, 6) are general advice.",
+   "flags": [],
+   "changed_from": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "decided_by": "Q11, Q14"
+  }
+ },
+ "profile": {
+  "data_basis_origin": {
+   "value": [
+    "own",
+    "partner"
+   ],
+   "note": "Own company content and customer data; Persado's language knowledge base of over a million tagged words and phrases (V, 2022-03-30).",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 4,
+     "quote": "by using the company’s content to build a custom",
+     "says": "Own content"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "proprietary language knowledge base",
+     "says": "Vendor's language data"
+    }
+   ]
+  },
+  "genai": {
+   "value": [
+    "yes"
+   ],
+   "note": "Persado Motivation AI Platform: custom language model in the brand voice, language experiments and predictive models. No foundation model named. Phrases are mapped to human emotion, but no emotion recognition of customers is described.",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 2,
+     "quote": "they chose to bring in Generative AI",
+     "says": "GenAI use"
+    }
+   ]
+  },
+  "segment": {
+   "value": [
+    "Arts and crafts retail"
+   ],
+   "note": "Omnichannel chain; described by the vendor as the largest in North America.",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 2,
+     "quote": "arts and crafts retail chain in North America",
+     "says": "Segment"
+    }
+   ]
+  },
+  "country": {
+   "value": [
+    "US"
+   ],
+   "note": "Also Canada; more than 1,200 stores in both countries (V, 2022-03-30).",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 2,
+     "quote": "more than 1,200 stores in the U.S. and Canada",
+     "says": "Markets"
+    }
+   ]
+  },
+  "trigger_type": {
+   "value": [
+    "customer experience gap",
+    "volume or capacity pressure"
+   ],
+   "note": "Broad content did not speak to specific customers; individual communication with millions of customers could not be managed by hand.",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "speaking to the particular needs of specific audiences",
+     "says": "Content missed specific needs"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 2,
+     "quote": "This task was humanly impossible to manage",
+     "says": "Scale beyond manual work"
+    }
+   ]
+  },
+  "intended_outcome": {
+   "value": [
+    "customer engagement and experience",
+    "revenue and sales"
+   ],
+   "note": "Engagement and loyalty first, through more personal and more frequent contact; incremental revenue also named.",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "personalized language that would drive loyalty and incremental",
+     "says": "Loyalty and incremental revenue"
+    }
+   ]
+  },
+  "reported_impact": {
+   "value": [
+    "customer engagement and experience"
+   ],
+   "note": "Click-through rate +25% for email with the move from 20% to 95% personalised campaigns; +41% for SMS, share of personalised SMS campaigns not stated (V, 2022-03-30; McKinsey, 2023-12, repeats the figures but links both to the email share). Baseline, period and test design not stated; no revenue, loyalty or Facebook result.",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 4,
+     "quote": "41% CTR lift on SMS",
+     "says": "SMS result"
+    },
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 3,
+     "quote": "campaigns by 41 percent and email campaigns",
+     "says": "Repeats the vendor figures"
+    }
+   ]
+  },
+  "main_challenge": {
+   "value": [
+    "none reported"
+   ],
+   "note": "Sources name only difficulties before the AI (using rich data, personalising at scale), none of the implementation. McKinsey's risks are general.",
+   "evidence": []
+  },
+  "scale_outlook": {
+   "value": [
+    "95% of email campaigns personalised; three channels (email, SMS, Facebook); partner found in 2019, go-live not stated"
+   ],
+   "note": "State as of 2022-03-30 (V). No next steps, number of users or number of recipients named; 'millions of Makers' is the community size.",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "Michaels found that partner in 2019",
+     "says": "Start year of the partnership"
+    }
+   ]
+  },
+  "customer_role": {
+   "value": [
+    "not reported"
+   ],
+   "note": "Customers receive the messages; the sources do not say whether their role changes.",
+   "evidence": []
+  },
+  "workforce_effect": {
+   "value": [
+    "not reported"
+   ],
+   "note": "No statement on jobs, hires or hours.",
+   "evidence": []
+  },
+  "direction_of_work_change": {
+   "value": [
+    "not reported"
+   ],
+   "note": "No statement on how the remaining marketing work develops.",
+   "evidence": []
+  },
+  "independent_sources": {
+   "value": [
+    0
+   ],
+   "note": "McKinsey cites only the vendor article for the statements on Michaels.",
+   "evidence": []
+  }
+ },
+ "story": {
+  "before": "Michaels already used email and Facebook ads to announce promotions, products, classes and projects. The content was broad and missed specific audiences, gave few insights for other marketing activities, and analysis of customer data was 'very subjective' (Persado 2022, p. 3). The company decided to rethink its digital strategy and put personalisation at the forefront of marketing (p. 2). Who wrote and approved messages is not described.",
+  "ai": "Michaels found the vendor Persado in 2019. Its platform is applied to email, SMS and Facebook campaigns; the start of use is not dated. Persado built a language model in the Michaels brand voice, ran language experiments and predicts and generates the wording that should work best (pp. 3-4). Customers receive the messages; the marketing side also gets insights on language.",
+  "after": "The share of personalised email campaigns rose from 20% to 95%, and subject lines became less transactional (p. 4). AI entered the steps of writing copy and analysing reactions (McKinsey 2023, p. 3). What this changed for employees, roles or decision rights is not reported. Open are who reviews the texts, what copywriters do now, and which rules apply.",
+  "result": "Click-through rates rose by 25% for email and 41% for SMS according to the vendor (p. 4); McKinsey repeats these figures (p. 3). Effects on revenue, loyalty, cost or workload are not given."
+ },
+ "notable": [
+  "The learning about customer language (model, experiments, prediction) is carried out by the vendor; whether Michaels built up this know-how itself stays open.",
+  "The basis for wording is described as moving from subjective analysis to experiments and prediction, a shift in how decisions are justified rather than in formal structures.",
+  "The sources tell a marketing-results story: they are silent on the people who did the writing before.",
+  "Persado speaks of messages for each individual, but also of audiences; McKinsey speaks of customer segments. How fine the personalisation really is stays unclear."
+ ],
+ "questions": [
+  "No independent evidence: McKinsey cites only the Persado article for Michaels. Independent sources = 0 for the case statements.",
+  "U1: the rules do not settle whether messages written for customers but handled by marketers belong to customers or to specialists.",
+  "The Persado page is dated 2022-03-30 but was printed in December 2026; whether its wording was edited later cannot be seen."
+ ],
+ "corrections": [
+  {
+   "field": "C4",
+   "what": "Changed to none reported; rationale says what the sources leave out",
+   "applied": true,
+   "why": "Decided value (Q11, Q14)"
+  },
+  {
+   "field": "C1",
+   "what": "Flag C1 boundary removed, McKinsey passage on existing workflows added",
+   "applied": true,
+   "why": "P9 does not lead to task level"
+  },
+  {
+   "field": "main_application",
+   "what": "Language insights moved in from other applications",
+   "applied": true,
+   "why": "Second goal of the same platform; carries U4"
+  },
+  {
+   "field": "U1, U3, U4, T2 evidence",
+   "what": "Cut-off anchors replaced; tension with McKinsey on pilots noted",
+   "applied": true,
+   "why": "Checked in the PDFs"
+  },
+  {
+   "field": "sources, scale_outlook, intended_outcome, reported_impact",
+   "what": "Notes on McKinsey, go-live, frequency and SMS lift corrected",
+   "applied": true,
+   "why": "Checked in the PDFs"
+  },
+  {
+   "field": "independent_sources",
+   "what": "Field added: 0",
+   "applied": true,
+   "why": "McKinsey repeats V"
+  },
+  {
+   "field": "story",
+   "what": "20% no longer dated before the AI, start of use open, strategy decision added",
+   "applied": true,
+   "why": "Checked in the PDFs"
+  }
+ ]
+}

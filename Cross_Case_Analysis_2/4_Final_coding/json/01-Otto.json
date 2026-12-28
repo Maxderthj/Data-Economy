@@ -1,0 +1,536 @@
+{
+ "case_id": "01-Otto",
+ "company": "Otto",
+ "use_case": "Internal GenAI assistant “ogGPT” for employees",
+ "main_application": "ogGPT, the Otto Group's internal ChatGPT for text and image creation and for questions",
+ "other_applications": [
+  "Sales and returns forecasts",
+  "Image and text recognition for content compliance",
+  "GenAI product descriptions",
+  "Semantic search and personalization",
+  "AI shopping assistant and chatbot Clara",
+  "Customer review analysis",
+  "GenAI tools for software development",
+  "Product recommendation and dynamic product pricing (first bought from third parties)",
+  "AI bots for customer and partner communication (in development)"
+ ],
+ "sources": [
+  {
+   "key": "Müller-Wünsch, Brenner & Brenner (2025)",
+   "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+   "type": "Ac*",
+   "independent": false,
+   "date": "2025-09",
+   "note": "Interview in MIS Quarterly Executive 24(3); the interviewed OTTO CIO is first author. Only source: all statements are the company's own view. Day of publication not given."
+  }
+ ],
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Generate and converse"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "based prompts for text and image creation",
+     "says": "Employees prompt; the AI writes text and creates images."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "Employees can ask ogGPT questions and receive answers, based",
+     "says": "Employees ask questions and get answers from a secure database."
+    }
+   ],
+   "rationale": "The assistant writes text, creates images and answers questions in a dialogue.",
+   "alternative": "Analyze and explain (answers based on a secure database): only one of the functions; the sources describe the tool as the internal ChatGPT for text and image creation.",
+   "flags": []
+  },
+  "T2": {
+   "value": [
+    "In-house"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 3,
+     "quote": "to create an internal GenAI solution with “ogGPT,”",
+     "says": "OTTO states that it created the solution itself."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 3,
+     "quote": "runs within our own infrastructure",
+     "says": "The tool runs on the company's own infrastructure although it uses an external model."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "ogGPT is based on the OpenAI model",
+     "says": "External foundation model; belongs to the profile."
+    }
+   ],
+   "rationale": "The company says it created the solution and runs it itself; builds on external foundation models count as in-house.",
+   "alternative": "Vendor product / Co-development because of the OpenAI model: rejected, no ready product or joint development with a named partner is reported. The building unit within the group is not named.",
+   "flags": []
+  },
+  "U1": {
+   "value": [
+    "Specialists and planners"
+   ],
+   "confidence": "low",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "it is available to all employees",
+     "says": "No user group is excluded; no main user group is named."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "the heart of our business units",
+     "says": "AI now takes place in the business units."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "providing a secure infrastructure (such as our internal GenAI",
+     "says": "ogGPT is named as infrastructure provided for the business units."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "prompts for text and image creation",
+     "says": "The functions named are office work."
+    }
+   ],
+   "rationale": "The source names all employees, for which the list has no value, so the choice is forced. It places ogGPT in the business units and names texts, images and questions, which is office work; specialists and planners is the closest value. It is an approximation and must not be read as a finding.",
+   "alternative": "Front-line staff: also covered by 'all employees', but no service or warehouse use of ogGPT is described. The value list has no 'all employees'.",
+   "flags": [
+    "primary not stated"
+   ],
+   "decided_by": "S"
+  },
+  "U2": {
+   "value": [
+    "AI drafts or proposes, human decides"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "based prompts for text and image creation",
+     "says": "Employees prompt; the AI writes text and creates images."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "Employees can ask ogGPT questions and receive answers, based",
+     "says": "Employees ask questions and get answers from a secure database."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "supports our employees in their everyday work",
+     "says": "The tool supports employees; they keep the task."
+    }
+   ],
+   "rationale": "The AI only acts on an employee's prompt and hands text, images or answers back to that employee. Two modes fit (drafting, answering questions); by rule P4 text and image creation is named first. That the employee decides about the use is inferred; no review step is described.",
+   "alternative": "AI informs: fits the question-and-answer function but not text and image creation. Acts without review: no output taking effect by itself is reported.",
+   "flags": [
+    "primary not stated"
+   ],
+   "decided_by": "Q3"
+  },
+  "U3": {
+   "value": [
+    "Live at scale"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "it is available to all employees",
+     "says": "No user group is excluded; no main user group is named."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "The AI processes over 3,000 queries every day",
+     "says": "Regular use as of September 2025 (C)."
+    }
+   ],
+   "rationale": "In regular daily use and open to all employees without a named limit.",
+   "alternative": "Partial rollout: no limit is named. How many employees actually use the tool is not reported.",
+   "flags": []
+  },
+  "U4": {
+   "value": [
+    "Complementarity of people and AI"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "supports our employees in their everyday work",
+     "says": "ogGPT supports employees in their daily work."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 6,
+     "quote": "motivate them to consistently use AI in their work",
+     "says": "Stated goal: employees use AI consistently."
+    }
+   ],
+   "rationale": "The source itself says that the tool supports employees who keep doing their work; it does not use the word complementarity.",
+   "alternative": "Automation: scaling processes without scaling the workforce is said about AI at OTTO in general (p. 6), not ogGPT. Innovation: employees should be able to develop new solutions (p. 5), but that is an aim of the GenAI program and no new product or service from ogGPT is named.",
+   "flags": []
+  },
+  "C1": {
+   "value": [
+    "Task level"
+   ],
+   "confidence": "low",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 3,
+     "quote": "this was the start of a new way of working",
+     "says": "CIO: for many employees ogGPT started a new way of working."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "prompts for text and image creation",
+     "says": "The work steps the AI has entered."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 6,
+     "quote": "use the tool naturally in their everyday work",
+     "says": "Expected use in everyday work."
+    }
+   ],
+   "rationale": "The level is defined by steps inside an unchanged process, and the source names the steps the AI has entered: writing texts, creating images, asking questions. The depth of the change is not described and no redesigned or coupled process is reported for ogGPT; the value is a minimum that rests on general statements by the CIO.",
+   "alternative": "not reported: close second, because the source gives no concrete changed task. Internal integration: the connectors to group apps are a tool feature, no coupling of functions is described. Process level: processes being 'reshaped by AI' (p. 5) refers to AI in general.",
+   "flags": [],
+   "decided_by": "Q6"
+  },
+  "C2": {
+   "value": [
+    "none reported"
+   ],
+   "confidence": "medium",
+   "evidence": [],
+   "rationale": "The source leaves out which tasks changed. It says only that ogGPT was for many 'the start of a new way of working' (p. 3); no task that employees gave up or took on is named. The additional tasks of over 80 GenAI ambassadors (p. 5) belong to a company-wide program that is not linked to ogGPT, so section 5 excludes them. Chief AI officer and chief tech transformation officer (pp. 3, 5) also belong to the company's AI program.",
+   "alternative": "Tasks shift within roles: the first coding, on the basis of the general sentence and the ambassador program; rejected because no concrete task is named and the program is company-wide.",
+   "flags": [],
+   "changed_from": [
+    "Tasks shift within roles"
+   ],
+   "decided_by": "Q7"
+  },
+  "C4": {
+   "value": [
+    "Governance rules",
+    "Training and enablement",
+    "Data and system foundation"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "providing clear governance guidelines and a data protection-compliant framework",
+     "says": "Guidelines for GenAI use, named in one sentence with ogGPT."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 3,
+     "quote": "compliance with our data-protection regulations",
+     "says": "ogGPT itself is tied to the data-protection rules."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "such as by offering prompt training",
+     "says": "Prompt training for the business units."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "ogGPT has connectors to the Otto Group’s apps too",
+     "says": "The assistant is connected to the group's applications."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "based on a secure database",
+     "says": "Answers rest on a secure database."
+    }
+   ],
+   "rationale": "Governance: guidelines and a data-protection framework for generative AI are named together with ogGPT. Training: prompt training follows in the next sentence. Data and system foundation: connectors to group apps and a secure database (weakest of the three; connecting the AI to existing systems counts).",
+   "alternative": "Dedicated AI unit: a central AI hub develops overarching AI products (p. 5) and there is a chief AI officer (p. 3), but the source does not link them to ogGPT, and a job title is not a team. Cross-functional team: the teams on p. 3 concern the start of AI in general, the ambassador program (p. 5) is company-wide. Changed criteria: the expectation of natural daily use (p. 6) is not a KPI or appraisal rule.",
+   "flags": [],
+   "decided_by": "Q9, Q10, Q13, Q15"
+  }
+ },
+ "profile": {
+  "data_basis_origin": {
+   "value": [
+    "not reported"
+   ],
+   "note": "Answers rest on a secure database, and the tool has connectors to group apps (p. 4); the source does not say what the database holds or whose data it is. The language model comes from outside (OpenAI and other models).",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "based on a secure database",
+     "says": "Content and origin of the database are not described."
+    }
+   ]
+  },
+  "genai": {
+   "value": [
+    "yes"
+   ],
+   "note": "Large language model by OpenAI, other models can be used too; text and image generation. Runs in own infrastructure in line with data-protection rules.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "ogGPT is based on the OpenAI model",
+     "says": "Model basis."
+    }
+   ]
+  },
+  "segment": {
+   "value": [
+    "Online retail, general merchandise (platform)"
+   ],
+   "note": "Clothing, kitchenware, electrical appliances; more than 18 million stock keeping units.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 2,
+     "quote": "from clothing to kitchenware to electrical appliances",
+     "says": "Assortment."
+    }
+   ]
+  },
+  "country": {
+   "value": [
+    "DE"
+   ],
+   "note": "OTTO employs around 5,300 people across Germany; the tool is described as the Otto Group's, which works worldwide.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 2,
+     "quote": "OTTO employs around 5,300 people across Germany",
+     "says": "Main market and workforce (C, September 2025)."
+    }
+   ]
+  },
+  "trigger_type": {
+   "value": [
+    "not reported"
+   ],
+   "note": "The source names the spread of ChatGPT and the optimism it created (p. 3); no list value fits. The demand of top management and owner to push AI-based services (p. 5) concerns AI in the group in general.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 3,
+     "quote": "We used this spirit of optimism to create",
+     "says": "What led to ogGPT according to the CIO."
+    }
+   ]
+  },
+  "intended_outcome": {
+   "value": [
+    "employee productivity"
+   ],
+   "note": "Second stated aim, without a list value: GenAI use that is secure and in line with data protection (p. 3). The productivity aim is worded for GenAI training in general; for ogGPT the source names support in everyday work.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "To boost the potential of individual productivity",
+     "says": "GenAI training aims at individual productivity; tool training alone is not enough."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 6,
+     "quote": "to familiarize employees with the use of ogGPT",
+     "says": "Stated goal: employees get used to ogGPT and use AI consistently."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 3,
+     "quote": "This enabled our employees to use GenAI securely and in",
+     "says": "Stated purpose of ogGPT."
+    }
+   ]
+  },
+  "reported_impact": {
+   "value": [
+    "not reported"
+   ],
+   "note": "The CIO says it is too early to show productivity gains or cost reductions (p. 6). Only usage is reported: over 3,000 queries a day and up to 1,700 images (C, September 2025). Effects are reported only for other applications (software development, relief of call center agents, Advertising Services Division; pp. 4, 6).",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 6,
+     "quote": "It is still too early",
+     "says": "CIO says productivity gains or cost reductions cannot be demonstrated yet."
+    }
+   ]
+  },
+  "main_challenge": {
+   "value": [
+    "none reported"
+   ],
+   "note": "Asked about challenges and resistance, the CIO names none and points to an open culture (p. 5). Data protection is described as achieved by ogGPT (p. 3), use by all employees as a goal (p. 6), not as difficulties.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "This culture of being open to new",
+     "says": "Answer to the question about challenges and resistance."
+    }
+   ]
+  },
+  "scale_outlook": {
+   "value": [
+    "Available to all employees; over 3,000 queries a day, up to 1,700 images (C, September 2025); start year not stated"
+   ],
+   "note": "Number of users not reported. Context: Otto Group 36,300 employees, OTTO around 5,300. The tool followed the GenAI wave that began at the end of 2022. At the start employees used it at least once a week; now natural everyday use is expected.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 6,
+     "quote": "employees used the tool at least once a week",
+     "says": "Early use."
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 6,
+     "quote": "we expect them to use the tool naturally",
+     "says": "Current expectation."
+    }
+   ]
+  },
+  "customer_role": {
+   "value": [
+    "unchanged or no customer part"
+   ],
+   "note": "Internal tool for employees; customers do not appear in it.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "it is available to all employees",
+     "says": "No user group is excluded; no main user group is named."
+    }
+   ]
+  },
+  "workforce_effect": {
+   "value": [
+    "not reported"
+   ],
+   "note": "Scaling processes without scaling the workforce to the same extent (p. 6) is said about AI in the company as a whole, not about ogGPT.",
+   "evidence": []
+  },
+  "direction_of_work_change": {
+   "value": [
+    "not reported"
+   ],
+   "note": "The source speaks of a new way of working without saying in which direction.",
+   "evidence": []
+  },
+  "independent_sources": {
+   "value": [
+    0
+   ],
+   "note": "Only source is written with the interviewed CIO (Ac*).",
+   "evidence": []
+  }
+ },
+ "story": {
+  "before": "How the work was done before ogGPT is not described. OTTO had worked with AI for over ten years when ChatGPT made AI tangible for non-experts (Müller-Wünsch et al. 2025, p. 3).",
+  "ai": "ogGPT is the Otto Group's internal ChatGPT. It is based on an OpenAI model, runs in the company's own infrastructure and has connectors to group apps. It was created so that employees could use GenAI securely and in line with data-protection rules. All employees can use it to create text and images and to ask questions (pp. 3-4).",
+  "after": "For many employees it was the start of a new way of working (p. 3); which tasks changed is not said. Around GenAI use the company set up guidelines, a data-protection framework and prompt training (p. 5). In a company-wide program over 80 ambassadors from different departments build expertise, share practices and pass business needs to the development group (p. 5). AI is increasingly built with and by the departments; this refers to AI in general (p. 5). Changes to processes, jobs or structures caused by ogGPT are not reported, nor whether outputs are checked.",
+  "result": "The tool handles over 3,000 queries a day and generates up to 1,700 images (p. 4). At the start employees used it at least once a week; now natural everyday use is expected. The CIO says it is too early to show productivity gains or cost reductions (p. 6). There is no independent confirmation."
+ },
+ "notable": [
+  "The CIO describes a cultural change: AI is no longer built for specialist departments but with them and increasingly by them (p. 5). This shifts development activity towards the business units; stated for AI in general.",
+  "At the start employees used ogGPT at least once a week; today the company expects them to use it naturally in their everyday work. Productivity gains cannot be shown yet (p. 6).",
+  "Access is meant to be equal: every employee, regardless of prior knowledge or role, should be able to use AI (p. 5).",
+  "Company-wide AI structures outside the case: central AI hub with decentralized spoke teams, chief AI officer (created the year before publication), chief tech transformation officer, 'Pushing AI' team (pp. 3, 5).",
+  "Business units also get standardized tools to develop their own GenAI applications (p. 5); stated for GenAI in general.",
+  "The ambassadors are a feedback link from departments to the development group, not only a training measure (p. 5); company-wide program."
+ ],
+ "questions": [
+  "U1 has no value for a tool open to all employees; 'Specialists and planners' is a forced choice. Proposal for the group: add a value 'All employees'.",
+  "C1 rests on general statements; a stricter coder could choose 'not reported'.",
+  "Governance and training are described for GenAI in general. They count because ogGPT is named in the same passage; the ambassador program, the hub, the chief officers and 'Pushing AI' are company-wide and were left out.",
+  "trigger_type has no value for a technology push (new technology becomes available)."
+ ],
+ "corrections": [
+  {
+   "field": "C2",
+   "what": "Changed to none reported; ambassador program moved to story and notable",
+   "applied": true,
+   "why": "Decided value (Q7); no concrete task named"
+  },
+  {
+   "field": "U1, U2, U4, C1, C4 evidence",
+   "what": "Passages replaced as the checker proposed; ambassador passage dropped from C4",
+   "applied": true,
+   "why": "Company-wide program is treated the same way in C2 and C4"
+  },
+  {
+   "field": "trigger_type",
+   "what": "'strategic pressure' changed to not reported",
+   "applied": true,
+   "why": "The passage concerns AI in the group; for ogGPT no pressure is named"
+  },
+  {
+   "field": "main_challenge",
+   "what": "Changed to none reported",
+   "applied": true,
+   "why": "Asked directly, the CIO names no challenge; aims are not challenges (same standard in all cases)"
+  },
+  {
+   "field": "data_basis_origin",
+   "what": "'own' changed to not reported",
+   "applied": true,
+   "why": "Owner of the database is not stated; same standard as JD.com parts-to-picker"
+  },
+  {
+   "field": "intended_outcome, other_applications",
+   "what": "Page 3 passage and three applications added",
+   "applied": true,
+   "why": "Checked in the PDF"
+  },
+  {
+   "field": "reported_impact",
+   "what": "Contrast to other applications added to the note",
+   "applied": true,
+   "why": "pp. 4, 6"
+  },
+  {
+   "field": "story, notable",
+   "what": "Purpose of ogGPT, tasks of the ambassadors and the weekly-use statement corrected",
+   "applied": true,
+   "why": "Checked in the PDF"
+  }
+ ]
+}

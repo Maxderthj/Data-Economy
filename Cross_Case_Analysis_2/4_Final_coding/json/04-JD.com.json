@@ -1,0 +1,474 @@
+{
+ "case_id": "04-JD.com",
+ "company": "JD.com",
+ "use_case": "Emotion-aware AI customer service (chatbot JIMI and successors)",
+ "main_application": "AI customer service chatbot that answers JD customers' queries, detects their emotion and replies in a matching tone",
+ "other_applications": [
+  "Voice shopping (named as a further capability offered as API)",
+  "Chatbot technology in the municipal resident hotline 12345 of the city of Datong (external deployment)"
+ ],
+ "sources": [
+  {
+   "key": "JD.com / Kidron (2021)",
+   "pdf": "JD.com_1.pdf",
+   "type": "Co",
+   "independent": false,
+   "date": "2021-04-21",
+   "note": "Report on JD's own website by a JD employee (ella@jd.com), based on an interview with the JD vice president whose team built the system. All statements are company statements; no independent source in the folder."
+  }
+ ],
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Generate and converse"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "but also detect emotion and respond to consumers",
+     "says": "JD's own chatbot answers consumers."
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "respond with a tone that matches or acknowledges the tone",
+     "says": "The output is a reply in an emotionally fitting tone."
+    }
+   ],
+   "rationale": "The main application is a chatbot that holds the service conversation and answers queries. Empathetic: it recognizes emotions and answers them.",
+   "alternative": "Recognize (emotion detection): rejected because detection serves the reply and is not the main output.",
+   "flags": []
+  },
+  "T2": {
+   "value": [
+    "In-house"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "built a highly complex and sophisticated AI chatbot system",
+     "says": "JD's own AI team built the system"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "emotion detection system that JD has developed",
+     "says": "JD developed the emotion detection itself"
+    }
+   ],
+   "rationale": "The source names JD's own AI team as builder; no vendor or development partner appears.",
+   "alternative": "",
+   "flags": []
+  },
+  "U1": {
+   "value": [
+    "Customers"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "detect emotion and respond to consumers",
+     "says": "Consumers receive the answers directly"
+    }
+   ],
+   "rationale": "End customers put the queries and receive the output directly.",
+   "alternative": "Front-line staff (the Life Channel team receives redirected queries): rejected because this concerns exceptional cases only.",
+   "flags": []
+  },
+  "U2": {
+   "value": [
+    "AI acts without review"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "efficiently handle customer queries",
+     "says": "The chatbot handles queries itself."
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "the system redirected it to",
+     "says": "The system itself routes an abnormal query to a human team."
+    }
+   ],
+   "rationale": "The bot answers and routes on its own; the source mentions no person who checks or approves replies. Handing over a case is a routing step of the AI, not a review of its output.",
+   "alternative": "AI acts, human supervises or overrides: humans take over the special cases (Life Channel; in Datong 'as necessary'), but nobody is described as monitoring or overriding the bot. The source never states explicitly that there is no review.",
+   "flags": [],
+   "decided_by": "Q2, Q4"
+  },
+  "U3": {
+   "value": [
+    "Live at scale"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 2,
+     "quote": "real-world application scenario of having over 471 million",
+     "says": "The technology is applied to JD's customer base (C, Dec 2020)."
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "last year a customer asked how many sleeping pills",
+     "says": "Use with real customers by 2020."
+    }
+   ],
+   "rationale": "Regular use in JD's customer service without a named limit counts as live at scale (rule P1). The 471 million are JD's active customers, not counted chatbot users.",
+   "alternative": "Partial rollout: rejected because no limit is named. Start date and share of queries handled are missing.",
+   "flags": [
+    "Live* (scale not stated)"
+   ]
+  },
+  "U4": {
+   "value": [
+    "Automation",
+    "Innovation"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 4,
+     "quote": "lowering costs, increasing efficiency and enhancing experience",
+     "says": "Value the technology is meant to create."
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "efficiently handle customer queries",
+     "says": "The AI takes over query handling (automation)."
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "transforming this into a product which is widely commercialized",
+     "says": "The aim is a product for other businesses (innovation)."
+    }
+   ],
+   "rationale": "Innovation: turning the system into a product for other organizations is a stated aim. Automation: the source names cost, efficiency and experience as targets; under rule P2 the logic follows what the AI does, and it takes over service queries.",
+   "alternative": "Hyper-personalization: the first coding had it. Not kept, because matching the user's tone is described as a capability ('is able to'), not as a goal; it is recorded as 'empathetic' in T1. Complementarity: robot-first handling with handover to people is described, but not named as a goal. Selling data: rejected, JD sells technology, not data.",
+   "flags": [
+    "U4 inferred (Automation)",
+    "same passage as C1"
+   ],
+   "changed_from": [
+    "Automation",
+    "Hyper-personalization",
+    "Innovation"
+   ],
+   "decided_by": "Q5"
+  },
+  "C1": {
+   "value": [
+    "Offering and business model"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "broken up into modular APIs which business can directly use",
+     "says": "The chatbot and emotion detection are offered to other businesses."
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "transforming this into a product which is widely commercialized",
+     "says": "The service system itself is turned into a product."
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "This is what Dr. He’s team has done",
+     "says": "Reported as having happened."
+    }
+   ],
+   "rationale": "The source presents the chatbot technology as a new product of JD for third parties, which rule P9 counts as offering, and says that the team has done this. The city of Datong uses it (recently announced, p. 4). Whether JD earns revenue from it is not stated. Nothing is reported on change in JD's own service work.",
+   "alternative": "Process level (customer interface; robot first, then humans): that sequence is described only for the Datong hotline, not for JD's own service. If the external offering were ruled out as a separate application, JD's own work change would be 'not reported'.",
+   "flags": [
+    "C1 boundary",
+    "same passage as U4"
+   ]
+  },
+  "C2": {
+   "value": [
+    "none reported"
+   ],
+   "confidence": "low",
+   "evidence": [],
+   "rationale": "The source leaves out how the tasks, jobs or number of JD's customer service staff changed. The changed hotline work in Datong (robot first, staff as necessary, p. 4) concerns staff of another organization. The growth of the AI team is work on the AI itself and goes to C4.",
+   "alternative": "Redeployment and reskilling or New roles for the 'Life Channel' suicide hotline team (p. 3: staff with years of front-line service, trained in psychological counseling, receive queries the AI redirects). Rejected because the source does not say that the team was set up or retrained because of the AI.",
+   "flags": [],
+   "decided_by": "Q8"
+  },
+  "C4": {
+   "value": [
+    "Dedicated AI unit"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "to be 10 people and has since expanded to 300",
+     "says": "The team behind the chatbot grew from 10 to 300 people (C, 2021)"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "deputy managing director of JD AI Research",
+     "says": "The team's head belongs to JD's own AI research unit"
+    }
+   ],
+   "rationale": "A dedicated AI team of 300 people built the system and turns it into a product; the unit appears to own the use case. The source does not say whether it sets processes for the service units or only supplies them.",
+   "alternative": "Cross-functional or partner team: the developers studied top service professionals on the front line (p. 2), but this is observation, not a joint team. Training and enablement: the counseling training of the hotline team is not training to work with the AI. Governance rules: redirecting suicidal queries is described as system behavior, not as a rule JD set. Data foundation: customizing and training the system is work on the AI itself.",
+   "flags": [],
+   "decided_by": "Q9, Q12, Q14"
+  }
+ },
+ "profile": {
+  "data_basis_origin": {
+   "value": [
+    "own"
+   ],
+   "note": "Implied: the technology learned from real queries of JD's own customers. The training data are not described.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 2,
+     "quote": "has done wonders for JD's conversational AI technology",
+     "says": "Real use by JD's own customers improved the technology"
+    }
+   ]
+  },
+  "genai": {
+   "value": [
+    "not reported"
+   ],
+   "note": "Techniques named: conversational AI (NLP, natural language understanding, speech recognition, machine learning, deep learning). How the replies are produced is not said. GPT-3 is mentioned only as general technical background, not as part of the system.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "natural language processing (NLP), natural language understanding, speech recognition",
+     "says": "Techniques named"
+    }
+   ]
+  },
+  "segment": {
+   "value": [
+    "Online retail (segment not stated explicitly)"
+   ],
+   "note": "The source speaks only of 'JD's retail business', active customers and voice shopping; the online segment is inferred from this.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "suit the unique needs of JD's retail business",
+     "says": "JD runs a retail business"
+    }
+   ]
+  },
+  "country": {
+   "value": [
+    "CN"
+   ],
+   "note": "Customers across the country, office in Beijing, external use in the city of Datong.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 2,
+     "quote": "active customers from all regions across the country",
+     "says": "National customer base"
+    }
+   ]
+  },
+  "trigger_type": {
+   "value": [
+    "not reported"
+   ],
+   "note": "No trigger is named for JD's own service. For the external client Datong, missed calls and vague answers are named (p. 4).",
+   "evidence": []
+  },
+  "intended_outcome": {
+   "value": [
+    "cost and efficiency",
+    "customer engagement and experience"
+   ],
+   "note": "Lower cost, more efficiency, better experience; also more trust in the communication (p. 1).",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 4,
+     "quote": "lowering costs, increasing efficiency and enhancing experience",
+     "says": "Stated target effects"
+    }
+   ]
+  },
+  "reported_impact": {
+   "value": [
+    "customer engagement and experience"
+   ],
+   "note": "JD's own service: early intervention 'has saved tens of lives' (C, 2021-04-21), a loose fit to the value; no KPI is given. At the external client Datong: daily calls +31.7%, pickup rate 100%, reduced costs without a figure (C, 2021-04-21); not an effect of the main application. No independent confirmation.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "response has saved tens of lives",
+     "says": "Effect of redirecting suicidal customers to the hotline team."
+    }
+   ]
+  },
+  "main_challenge": {
+   "value": [
+    "cost, ROI and scalability",
+    "accuracy and reliability"
+   ],
+   "note": "Turning a system tailored to JD into an affordable, reproducible product; robustness in diverse scenarios and real queries that cannot be simulated in a lab (pp. 2-4).",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "great technical challenge comes in transforming this into a product",
+     "says": "The main challenge is commercialization"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 4,
+     "quote": "robustness and diverse scenario application",
+     "says": "Higher technical requirement of the product."
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 2,
+     "quote": "scenarios which cannot be simulated virtually",
+     "says": "Real use needed to find the right solution."
+    }
+   ]
+  },
+  "independent_sources": {
+   "value": [
+    0
+   ],
+   "note": "The only source is a company text.",
+   "evidence": []
+  },
+  "scale_outlook": {
+   "value": [
+    "471 million active customers of JD (Dec 2020, C); chatbot users not stated; in use with customers by 2020 at the latest, start year not stated"
+   ],
+   "note": "Deployment in the resident hotline of Datong recently announced (April 2021). Next steps: wider commercialization, further industries (municipal services, finance), a vision of personal smart agents (pp. 4-5).",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 2,
+     "quote": "over 471 million (as of Dec 2020) active customers",
+     "says": "Size of the customer base"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "last year a customer asked how many sleeping pills",
+     "says": "Customer use dated to 2020."
+    }
+   ]
+  },
+  "customer_role": {
+   "value": [
+    "takes over tasks"
+   ],
+   "note": "Coded because section 7 of the rules names routine questions via a bot as the customer taking over tasks. The source itself does not describe a change in the customer's part.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "efficiently handle customer queries",
+     "says": "Customers put queries to the bot."
+    }
+   ]
+  },
+  "workforce_effect": {
+   "value": [
+    "not reported"
+   ],
+   "note": "No statement on jobs, hires or working time in customer service. The AI team grew from 10 to 300, which is not attributed to the effect on service work.",
+   "evidence": []
+  },
+  "direction_of_work_change": {
+   "value": [
+    "not reported"
+   ],
+   "note": "The source does not describe how the remaining service work changed. Redirected suicidal queries hint at empathy work, but no change is reported.",
+   "evidence": []
+  }
+ },
+ "story": {
+  "before": "The source does not describe how JD's customer service was organized before the AI. It reports what the developers saw on the front line: top service professionals first establish emotional resonance and only then solve the technical problem (Kidron 2021, p. 2).",
+  "ai": "A chatbot built by JD's AI team answers customer queries, detects emotion and replies in a matching tone (pp. 1, 3). Customers use it directly. Abnormal queries, such as signs of suicidal intent, are redirected by the system to the human 'Life Channel' team (p. 3).",
+  "after": "The AI team grew from 10 to 300 people (p. 1). The system, tailored to JD's retail business, was turned into modular APIs that other businesses can use (p. 3). The city of Datong uses the technology in its resident hotline: before, staff relied on standard replies and many calls were missed; now the robot answers first and passes queries to people as necessary (p. 4). The source leaves open what changed for JD's own service staff: tasks, roles, numbers and the share of queries the bot handles. It does not say whether the 'Life Channel' team was created because of the AI.",
+  "result": "JD reports that early intervention saved tens of lives (p. 3). For Datong it reports 31.7% more daily calls, a pickup rate of 100% and lower costs (p. 4). There is no figure for JD's own service. All statements come from the company."
+ },
+ "notable": [
+  "Developers studied top service professionals, who establish emotional resonance before the technical issue; JD calls this observation instrumental for the product (p. 2).",
+  "Dr. He moved from pure research to extensive commercial applications when joining JD (p. 1); he expects the field to move from 'Art and Science' to engineering (p. 5).",
+  "An internal service tool became a product for other sectors, so the retailer acts as a technology supplier (p. 3-4).",
+  "The AI hands emotionally critical cases to specially trained people with front-line experience (p. 3).",
+  "The product is designed so that users need no knowledge of technology (p. 4): effort goes into the product instead of training."
+ ],
+ "questions": [
+  "The source never uses the name JIMI; I assume that the chatbot system described is the main application of the title.",
+  "C1 depends on whether offering the chatbot to third parties belongs to the main application. If not, C1 would be 'not reported'.",
+  "C2: does the 'Life Channel' team count as a role change if the source does not say when or why it was set up?",
+  "customer_role: the rule example (routine questions via a bot) fits, but the source does not report a change for the customer.",
+  "The case rests on one company text of 2021; no independent source."
+ ],
+ "corrections": [
+  {
+   "field": "U4",
+   "what": "'Hyper-personalization' removed, flag U4 inferred added for Automation",
+   "applied": true,
+   "why": "Decided value (Q5): capability, not a goal"
+  },
+  {
+   "field": "T1, U3, C1 evidence",
+   "what": "General sentence, outlook quote and Datong quote replaced",
+   "applied": true,
+   "why": "Checked in the PDF"
+  },
+  {
+   "field": "reported_impact",
+   "what": "'cost and efficiency' removed",
+   "applied": true,
+   "why": "Effect of an external client, not of the main application"
+  },
+  {
+   "field": "main_challenge",
+   "what": "'accuracy and reliability' added",
+   "applied": true,
+   "why": "Robustness is named as requirement (p. 4)"
+  },
+  {
+   "field": "scale_outlook, customer_role",
+   "what": "Use by 2020 and passage added",
+   "applied": true,
+   "why": "Checked in the PDF"
+  },
+  {
+   "field": "story, notable",
+   "what": "State before in Datong added; two misreadings on research and front-line knowledge corrected",
+   "applied": true,
+   "why": "Checked in the PDF"
+  }
+ ]
+}

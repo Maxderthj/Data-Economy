@@ -1,0 +1,572 @@
+{
+ "case_id": "02-Kotsovolos",
+ "company": "Kotsovolos",
+ "use_case": "AI-driven inventory forecasting and replenishment",
+ "main_application": "Probabilistic demand forecasting that drives inventory targets, daily store replenishment and supplier order proposals, including a nightly check of on-shelf conditions with electronic shelf labels and store digital twins (ToolsGroup planning suite)",
+ "other_applications": [],
+ "sources": [
+  {
+   "key": "ToolsGroup (2026)",
+   "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+   "type": "V",
+   "independent": false,
+   "date": "n.d.",
+   "note": "Vendor customer story, the only source. No publication date; page footer says (c) 2026, PDF saved 2026-12-13. Contains one quote by a Kotsovolos manager (Head of Demand & Supply Planning) and one by the implementation partner THellas. All photos are missing in the PDF, only their captions are visible."
+  }
+ ],
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Recommend and optimize"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "dynamically optimizes inventory targets to meet service-level objectives",
+     "says": "The system itself computes inventory targets."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Daily replenishment and supplier order proposals",
+     "says": "The output is order quantities, not only a forecast."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "the solution recommends suitable alternatives to avoid empty shelves",
+     "says": "The system also selects substitute items."
+    }
+   ],
+   "rationale": "The system itself computes inventory targets, replenishment and supplier orders from the forecast; under the T1 rule this is recommend and optimize.",
+   "alternative": "Predict: probabilistic forecasting is called the heart of the solution, but it feeds quantities that the system computes itself, not people or fixed ERP rules.",
+   "flags": []
+  },
+  "T2": {
+   "value": [
+    "Vendor product"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Kotsovolos implemented ToolsGroup's supply chain planning suite",
+     "says": "A ready vendor suite was implemented."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "ToolsGroup partner THellas",
+     "says": "A local partner of the vendor supported the implementation."
+    }
+   ],
+   "rationale": "An existing planning suite of a named vendor was introduced with the vendor's local partner.",
+   "alternative": "Co-development: THellas, the vendor's local partner, says models, data and ways of working were refined together. This describes configuring a vendor product, not a joint build; the cooperation is recorded in C4.",
+   "flags": [],
+   "decided_by": "Q1"
+  },
+  "U1": {
+   "value": [
+    "Specialists and planners"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "allows planners to focus on root cause analysis",
+     "says": "Planners are the ones working with the system."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "vast majority of planning activities executed within ToolsGroup's solution",
+     "says": "Planning work takes place in the tool."
+    }
+   ],
+   "rationale": "Demand and supply planners at headquarters work in the system; the commercial team adds input on events and defines the assortment rules.",
+   "alternative": "Front-line staff: stores receive the goods and call headquarters less often, but are not described as users of the system.",
+   "flags": []
+  },
+  "U2": {
+   "value": [
+    "AI acts, human supervises or overrides"
+   ],
+   "confidence": "low",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "With AI-Driven Forecasting and Autonomous Replenishment",
+     "says": "The title calls the replenishment autonomous."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "automating store replenishment for Major Domestic Appliances (MDA)",
+     "says": "Store replenishment was automated in the focus category."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "detect incorrect shelf usage and halt unnecessary replenishment",
+     "says": "The system stops replenishment by itself."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "This exception-driven planning approach allows planners to focus",
+     "says": "Planners handle exceptions instead of each calculation."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Daily replenishment and supplier order proposals",
+     "says": "Counter-evidence: the output is also called proposals."
+    }
+   ],
+   "rationale": "The only source calls the same output autonomous and also speaks of proposals. The definitions in section 6 fit both, so P4 decides: the title names autonomous replenishment first. The system switches items and halts replenishment by itself, and planners work by exception, which is read as supervision. Who approves orders is not stated.",
+   "alternative": "AI drafts or proposes, human decides: about equally defensible; the passage on the platform's output for all categories says 'recommendations' and 'supplier order proposals', close to the rule's own example. Automation is stated outright only for large appliances.",
+   "flags": [
+    "conflict: autonomous/automated replenishment / recommendations and proposals, chosen: AI acts, human supervises or overrides because the title names autonomous first (P4) and planning is exception-driven",
+    "primary not stated"
+   ],
+   "decided_by": "S"
+  },
+  "U3": {
+   "value": [
+    "Live at scale"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "The solution now serves as the intelligent core",
+     "says": "The system is in regular use in planning operations."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "planning for nine product categories",
+     "says": "Beside MDA, nine more categories are planned with it."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "A unified, network-wide view of on-shelf availability",
+     "says": "Visibility covers the whole network."
+    }
+   ],
+   "rationale": "In daily use for MDA plus nine further categories, with most planning activities done in the system and no limit named. The number of stores covered and the start date are not stated (state: undated page, copyright 2026).",
+   "alternative": "Partial rollout: store replenishment automation is reported explicitly only for MDA, and it is not said whether the ten categories are the full range; but the source does not present this as a limit.",
+   "flags": [
+    "Live* (scale not stated)"
+   ]
+  },
+  "U4": {
+   "value": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "need for a more automated, data-driven planning solution",
+     "says": "Automation is named as the need behind the project."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "reacting to issues instead of focusing on strategic analysis",
+     "says": "Need before the project: planners should analyze instead of react."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "freed our people to focus on higher-value work",
+     "says": "The Kotsovolos manager links automation to freeing people for other work."
+    }
+   ],
+   "rationale": "The source names automation as the need. It also names as a problem that planners react 'instead of focusing on strategic analysis and coordination', so the division of work between system and planners is part of the aim, not only an effect.",
+   "alternative": "Automation only: possible, because the division of work is described mostly as an effect.",
+   "flags": [],
+   "decided_by": "Q5"
+  },
+  "C1": {
+   "value": [
+    "Process level"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "to overhaul its demand forecasting, replenishment, and inventory optimization processes",
+     "says": "The processes themselves were overhauled."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "This exception-driven planning approach",
+     "says": "The planning logic changed from manual calculation to handling exceptions."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "store-to-HQ communications related to stock issues dropped by 95%",
+     "says": "The reporting route from stores to headquarters largely disappeared."
+    }
+   ],
+   "rationale": "The decision logic of planning was redesigned: quantities per store are computed centrally by the system under enforced assortment rules, planners work by exception, and store reports to headquarters on stock issues have mostly ended. A shift of decisions between units is not stated; planning was already central before.",
+   "alternative": "Internal integration: SAP, shelf label and digital twin data and a single view of availability are clearly evidenced, but the change in planning logic goes further and the highest level counts. Network redesign: supplier order proposals exist, but no changed process with suppliers is reported.",
+   "flags": [
+    "same passage as U2"
+   ]
+  },
+  "C2": {
+   "value": [
+    "Tasks shift within roles"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "planners have moved from reactive firefighting to proactive",
+     "says": "Planners keep their job but do different tasks."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "working more closely with commercial teams",
+     "says": "Planners cooperate more with the commercial teams."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "freeing both store staff and central teams",
+     "says": "Store staff also spend less time on stock issues."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "With routine tasks automated and reliable insights available",
+     "says": "The vendor links the automation directly to the shift in planners' work."
+    }
+   ],
+   "rationale": "Planners stay planners, with less calculation and firefighting and more analysis and coordination. Their work changes most; store staff only lose the calls about stock issues.",
+   "alternative": "New roles or redeployment and reskilling: neither new positions nor moves or retraining are mentioned.",
+   "flags": [],
+   "decided_by": "Q7"
+  },
+  "C4": {
+   "value": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "in partnership with local ToolsGroup partner THellas",
+     "says": "A local partner took part in the implementation."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Working closely with Kotsovolos, we progressively refined models, data, and",
+     "says": "Partner and company refined the solution side by side."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "incorporating the commercial team's input on short-term and medium-term events",
+     "says": "The commercial team contributes to the forecast."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Automated daily data ingestion from SAP and connected systems",
+     "says": "Data from several systems were connected."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Integration with electronic shelf labels and store digital twin data",
+     "says": "Shelf data were connected to the planning system."
+    }
+   ],
+   "rationale": "Partner team: company and local partner refined models, data and ways of working together, and the commercial team contributes input. Data and system foundation: data from SAP, shelf labels and digital twins were connected to the planning system.",
+   "alternative": "Governance rules: the first coding had it. Not kept, because the partner's 'strong focus on governance' names no rule, and the product mix and planogram rules are commercial policy built into the system, not rules for AI use. Training, a dedicated AI unit and changed KPIs are not mentioned.",
+   "flags": [],
+   "changed_from": [
+    "Cross-functional or partner team",
+    "Governance rules",
+    "Data and system foundation"
+   ],
+   "decided_by": "Q11, Q13, Q15"
+  }
+ },
+ "profile": {
+  "data_basis_origin": {
+   "value": [
+    "own"
+   ],
+   "note": "Store-level sales, inventory positions, product master data, promotions, customer orders, shelf label and digital twin data.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "store-level sales, inventory positions, product master data, promotions",
+     "says": "Input data come from the company's own systems."
+    }
+   ]
+  },
+  "genai": {
+   "value": [
+    "no"
+   ],
+   "note": "Technique named: probabilistic forecasting and inventory optimization. GenAI is not mentioned; the source does not exclude it explicitly. Vendor ToolsGroup, implementation partner THellas.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "At the heart of the solution is probabilistic forecasting",
+     "says": "Names the technique."
+    }
+   ]
+  },
+  "segment": {
+   "value": [
+    "consumer electronics and domestic appliances"
+   ],
+   "note": "Physical stores, e-commerce, online marketplaces, B2B and B2G.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "consumer electrical and electronic goods in Greece",
+     "says": "Segment and main market."
+    }
+   ]
+  },
+  "country": {
+   "value": [
+    "GR"
+   ],
+   "note": "Also present in Cyprus (CY).",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "with a growing presence in Cyprus",
+     "says": "Second market."
+    }
+   ]
+  },
+  "trigger_type": {
+   "value": [
+    "manual effort",
+    "volume or capacity pressure",
+    "technology limitation"
+   ],
+   "note": "Spreadsheet planning by hand, no longer workable for more than 100 stores and tens of thousands of SKUs; no integrated planning system. Stockouts and duplicate shipments are named as consequences.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "relied heavily on Excel spreadsheets and manual effort",
+     "says": "Manual work was the starting point."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "a process that quickly became unsustainable at scale",
+     "says": "Volume exceeded the manual process."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "the lack of an integrated planning system",
+     "says": "Missing system."
+    }
+   ]
+  },
+  "intended_outcome": {
+   "value": [
+    "availability and forecast quality",
+    "customer engagement and experience",
+    "cost and efficiency"
+   ],
+   "note": "Availability and customer experience are named as aims; efficiency follows from the described problems (errors, inefficiencies) and the call for more automation.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "to sustain high availability and a consistently strong customer experience",
+     "says": "Names the aim of the project."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "this approach introduced frequent errors and inefficiencies",
+     "says": "Problem the project was meant to solve."
+    }
+   ]
+  },
+  "reported_impact": {
+   "value": [
+    "availability and forecast quality",
+    "cost and efficiency",
+    "employee productivity",
+    "customer engagement and experience"
+   ],
+   "note": "All figures (V), undated page, copyright 2026, no baseline or period: shelf out-of-stock instances -40% (main KPI); replenishment cycle one full day faster; wrong SKUs, duplicate orders and duplicate shipments reduced to zero, which the vendor attributes to automated rules and system checks; store-to-HQ communication on stock issues -95%. Gains rest on vendor figures only. Better planning accuracy, freed staff and better customer experience are claimed by the Kotsovolos manager in the vendor text, without figures.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Kotsovolos reduced shelf out-of-stock instances by 40%",
+     "says": "Main KPI, vendor figure."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "accelerated replenishment cycles by a full day",
+     "says": "Speed, vendor figure."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "store-to-HQ communications related to stock issues dropped by 95%",
+     "says": "Less coordination effort, vendor figure."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "ultimately elevating the customer experience",
+     "says": "Claim of the company manager, no figure."
+    }
+   ]
+  },
+  "main_challenge": {
+   "value": [
+    "none reported"
+   ],
+   "note": "No difficulty of introducing or running the AI is reported. The section 'The Challenge' describes the situation before the AI and is coded as trigger. The partner only says that models, data and ways of working were refined step by step.",
+   "evidence": []
+  },
+  "independent_sources": {
+   "value": [
+    0
+   ],
+   "note": "Only a vendor case study.",
+   "evidence": []
+  },
+  "scale_outlook": {
+   "value": [
+    "More than 100 stores and roughly 20,000 SKUs in the company; MDA plus nine further product categories planned in the system; start year not reported"
+   ],
+   "note": "Up to ~40,000 units replenished to stores every day, 2 central distribution centres, 10 regional hubs, 9 fulfilment centres (company data, not stated as system coverage). No next steps reported.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Operating more than 100 stores and roughly 20,000 SKUs",
+     "says": "Company size."
+    }
+   ]
+  },
+  "customer_role": {
+   "value": [
+    "unchanged or no customer part"
+   ],
+   "note": "Back-office planning; customers only notice availability.",
+   "evidence": []
+  },
+  "workforce_effect": {
+   "value": [
+    "not reported"
+   ],
+   "note": "The source says that staff are freed for other activities, but nothing about jobs, hires or working hours.",
+   "evidence": []
+  },
+  "direction_of_work_change": {
+   "value": [
+    "toward judgment, empathy and advice"
+   ],
+   "note": "Planners: more root cause analysis, decisions and coordination with commercial teams, fewer calculations. For store staff only 'more value-adding activities' without content.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "allows planners to focus on root cause analysis",
+     "says": "More analysis and decisions for planners."
+    }
+   ]
+  }
+ },
+ "story": {
+  "before": "Central planners gathered and reconciled sales, inventory and order data by hand in Excel and struggled to set the right quantities per store. Stockouts and duplicate shipments followed. No single view of on-shelf availability existed; store managers regularly contacted headquarters, and planners spent hours reacting instead of analyzing and coordinating (ToolsGroup 2026, p. 1).",
+  "ai": "ToolsGroup's planning suite, introduced with the partner THellas, forecasts demand per item and store as a range, optimizes inventory targets and generates daily replenishment and supplier order proposals. It enforces assortment rules, checks shelf conditions nightly, suggests substitutes and halts unnecessary replenishment. Planners use it; the commercial team supplies event input and rules (p. 1).",
+  "after": "Most planning now runs in the system and planners work by exception. They moved from calculation and firefighting to root cause analysis and closer work with commercial teams. Store staff report stock issues far less often (p. 1). New roles, training, job changes or changed reporting lines are not mentioned. Open: who approves orders, how many stores are covered, when the system started.",
+  "result": "The vendor reports 40% fewer shelf out-of-stocks, replenishment one day faster and 95% less store-to-headquarters communication on stock issues, without baseline or period. Wrong SKUs, duplicate orders and duplicate shipments fell to zero through automated rules and checks. In the same vendor text, Kotsovolos's head of demand and supply planning speaks of better planning accuracy and freed staff, without figures (p. 1)."
+ },
+ "notable": [
+  "Cultural shift: Kotsovolos is said to credit the project with a cultural shift in the supply chain organization toward a data-driven, customer-centric mindset (reported by the vendor, p. 1).",
+  "Changed standing of a function: supply chain is now described as a strategic enabler of growth rather than a back-office operation (p. 1).",
+  "Less coordination between stores and headquarters: the vendor explains the 95% drop with growing confidence in the replenishment process, so trust in the system seems to replace reporting by hand.",
+  "Knowledge of the commercial team enters the system as rules (assortment, planogram) and as input on events, so business knowledge is built into the automated process.",
+  "Stepwise introduction: models, data and ways of working were refined together over time as the business evolved.",
+  "The company's head of planning calls AI 'a strategic imperative', not just a technology choice (p. 1); a general statement."
+ ],
+ "questions": [
+  "U2: the single source calls the same output 'autonomous' and 'automated' as well as 'recommendations' and 'proposals'. The rules do not say how to code a system that automates store replenishment but only proposes supplier orders.",
+  "U3: it is not stated whether all stores and all categories are covered."
+ ],
+ "corrections": [
+  {
+   "field": "C4",
+   "what": "'Governance rules' removed, passages on joint work added",
+   "applied": true,
+   "why": "Decided value (Q15, Q11)"
+  },
+  {
+   "field": "U2",
+   "what": "Passages on own actions of the system and flag primary not stated added; basis P4 named",
+   "applied": true,
+   "why": "Decided value"
+  },
+  {
+   "field": "U4, C2 evidence",
+   "what": "Need for strategic analysis and link between automation and task shift added",
+   "applied": true,
+   "why": "Shows the aim, not only the effect"
+  },
+  {
+   "field": "reported_impact",
+   "what": "'customer engagement and experience' added, claimed without figure",
+   "applied": true,
+   "why": "The field does not require a figure; same standard in all cases"
+  },
+  {
+   "field": "main_application",
+   "what": "Nightly shelf check moved in from other applications",
+   "applied": true,
+   "why": "It was already treated as part of the main application"
+  },
+  {
+   "field": "story",
+   "what": "Pages, error effect and status of the manager quote corrected",
+   "applied": true,
+   "why": "Checked in the PDF"
+  }
+ ]
+}

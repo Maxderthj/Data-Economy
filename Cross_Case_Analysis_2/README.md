@@ -63,3 +63,4 @@ One Claude session coordinates the steps. It prepares the folders, starts the ag
 | 2026-12-28 | Step 1 finished: 20 of 20 cases coded | one agent per case, one after the other; every quote found on the stated page (four image-only quotes to be checked by eye); no agent opened files outside its case folder |
 | 2026-12-28 | Step 2 finished: 20 of 20 cases checked | the two blind codings agree in 168 of 180 values (93%); 22 values disputed, mostly C4 and U2 (`3_Check/Agreement.md`) |
 | 2026-12-28 | Step 3 finished: disputed values decided | 15 rule questions and 8 single points; 12 of 180 values change; C2 moves to the profile; REWE HOLMES stays as a pilot (`3_Check/Decisions.md`) |
+| 2026-12-28 | Step 4 finished: final coding of 20 cases | all decided values entered; evidence, profile and story corrected after the check, one standard per profile field; every correction is listed at the end of each sheet |

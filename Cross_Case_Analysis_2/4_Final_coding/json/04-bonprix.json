@@ -1,0 +1,522 @@
+{
+ "case_id": "04-bonprix",
+ "company": "bonprix",
+ "use_case": "AI size recommendation 'Size Advice'",
+ "main_application": "Size Advice: AI feature that shows existing customers a suitable clothing size on the product page of the German web shop and app",
+ "other_applications": [
+  "Planned only: automatic size filtering in product recommendations (closer integration with other personalisation products)"
+ ],
+ "sources": [
+  {
+   "key": "bonprix (2026)",
+   "pdf": "Bonprix_1.pdf",
+   "type": "Co",
+   "independent": false,
+   "date": "2026-03-12",
+   "note": "Press release. The PDF holds pages 1-4 of 7; the body text is complete, only the end of the press contacts/footer is missing."
+  },
+  {
+   "key": "Lehmann (2026)",
+   "pdf": "Bonprix_2.pdf",
+   "type": "TP",
+   "independent": false,
+   "date": "2026-03-13",
+   "note": "LOGISTIK HEUTE, repeats Co (cites the press release). The PDF holds pages 1-3 of 14; the article text appears complete. Contains the bonprix infographic (image only). Machine-translated print."
+  },
+  {
+   "key": "Weyermann (2026)",
+   "pdf": "Bonprix_3.pdf",
+   "type": "TP",
+   "independent": false,
+   "date": "2026-03-16",
+   "note": "onlinemarktplatz.de, repeats Co for the main facts and all figures; adds fabric elasticity as input, the login condition, general comments on return costs and speculation on next steps without naming a source. Machine-translated print."
+  }
+ ],
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Predict"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "capable of making accurate size predictions",
+     "says": "The company describes the model output as a size prediction."
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "if the forecast accuracy is sufficiently high",
+     "says": "A size is only shown when the forecast passes an accuracy threshold."
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 2,
+     "quote": "determines the statistically most probable fit for each user",
+     "says": "The output is a probability estimate of fit."
+    }
+   ],
+   "rationale": "The rules name size as an example of an estimate (predict). The model estimates the best-fitting size, a fixed threshold decides whether it is shown, and the customer decides on the order.",
+   "alternative": "Recommend and optimize: the sources call the output a recommendation of one size. Rejected because the rules list size under predict and the AI does not place or optimize an order.",
+   "flags": []
+  },
+  "T2": {
+   "value": [
+    "In-house"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "by a team of AI experts and programmers at bonprix",
+     "says": "The feature was developed inside the company."
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 3,
+     "quote": "developed internally by a specialized team of programmers",
+     "says": "Trade press repeats the internal development."
+    }
+   ],
+   "rationale": "The company source states in-house development and no source names a vendor or partner.",
+   "alternative": "",
+   "flags": []
+  },
+  "U1": {
+   "value": [
+    "Customers"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 1,
+     "quote": "recommends a suitable size to existing customers",
+     "says": "End customers receive the output directly."
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "then appears automatically on the product page",
+     "says": "The output is shown in the shop front end."
+    }
+   ],
+   "rationale": "Existing customers see the recommended size directly in the web shop and app; no employee works with the output.",
+   "alternative": "",
+   "flags": []
+  },
+  "U2": {
+   "value": [
+    "AI drafts or proposes, human decides"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 1,
+     "quote": "recommends a suitable size to existing customers",
+     "says": "The AI proposes a size."
+    },
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 1,
+     "quote": "Passende Größe wird vorgeschlagen",
+     "says": "The bonprix infographic shows the fitting size being proposed to the customer.",
+     "image_only": true
+    },
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 1,
+     "quote": "designed to help Bonprix customers order the correct clothing size",
+     "says": "The tool supports the customer, who places the order."
+    }
+   ],
+   "rationale": "The AI proposes one size and the customer, the human in the task, orders. That the customer can choose another size is implied by 'recommends', not stated.",
+   "alternative": "AI acts without review: the recommendation appears automatically and no employee checks it, only an automatic accuracy check. Rejected because the output takes effect only when the customer orders.",
+   "flags": [],
+   "decided_by": "Q3"
+  },
+  "U3": {
+   "value": [
+    "Partial rollout"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "for all existing customers in October 2025",
+     "says": "Rolled out to all existing customers in Germany after the test."
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "existing customers in Germany who have already placed multiple orders",
+     "says": "Limited to a market and a user group."
+    },
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 2,
+     "quote": "a new tool for determining sizes in women's outerwear",
+     "says": "Limited to one range."
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 4,
+     "quote": "With online shops in 16 European countries",
+     "says": "The company sells in more markets than the one covered."
+    }
+   ],
+   "rationale": "In regular use, but with named limits: Germany only (bonprix has shops in 16 European countries), repeat existing customers with cookie consent, women's outerwear. The rules code a limit in market, range or users as partial rollout.",
+   "alternative": "Live at scale: the roll-out to all existing customers in Germany is finished. Rejected because the limits are named and extension is only planned.",
+   "flags": [
+    "state as of 2026-03-16"
+   ]
+  },
+  "U4": {
+   "value": [
+    "Hyper-personalization"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 3,
+     "quote": "strategic focus on data-driven personalisation",
+     "says": "The company places the feature in its personalisation strategy."
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "purchase and return history with detailed item data",
+     "says": "The size is computed from each customer's own history."
+    }
+   ],
+   "rationale": "The sources name personalisation as the logic and the output is specific to each customer.",
+   "alternative": "Automation: customers need not enter data, but no source presents taking over a task as a goal. Innovation: 'new standard' is a claim about the feature, not a new service or business model.",
+   "flags": [],
+   "decided_by": "Q5"
+  },
+  "C1": {
+   "value": [
+    "not reported"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "then appears automatically on the product page",
+     "says": "The output reaches the customer without any employee step."
+    },
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 2,
+     "quote": "has introduced a new tool for determining sizes",
+     "says": "The tool is new; what it replaces is not said."
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 3,
+     "quote": "tie up personnel resources in quality control and product",
+     "says": "General statement on returns work, linked to the feature without details."
+    }
+   ],
+   "rationale": "The sources leave out how customers were advised on sizes before and whether staff work changed. Section 5 allows 'no direct work change' only if the process is described in full, no employee appears in it and the AI does something nobody did before. The first two hold; for the third there is no passage. One article says that the feature 'helps optimize' returns processes that tie up personnel (Weyermann 2026, p. 3), without evidence or a described change.",
+   "alternative": "No direct work change: the first coding; the flow from search to displayed size is shown without staff and the tool is new, but that nobody did this before is only inferred. Process level (customer interface): needs changed staff work, which no source reports.",
+   "flags": [
+    "C1 boundary"
+   ],
+   "changed_from": [
+    "No direct work change"
+   ],
+   "decided_by": "S"
+  },
+  "C2": {
+   "value": [
+    "none reported"
+   ],
+   "confidence": "high",
+   "evidence": [],
+   "rationale": "All three PDFs were read in full. The sources leave out staff altogether apart from the developers: no change in tasks, positions, training or roles is mentioned.",
+   "alternative": "",
+   "flags": []
+  },
+  "C4": {
+   "value": [
+    "Dedicated AI unit"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "by a team of AI experts and programmers at bonprix",
+     "says": "A team of AI experts built the feature."
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "Domain Lead AI & Data Science Services at bonprix",
+     "says": "AI and data science is a domain with its own lead, who speaks for the feature."
+    }
+   ],
+   "rationale": "The company says that a team of AI experts and programmers built the feature, and AI and data science is a domain with its own lead. The rule defines the unit by its main job and does not ask whether it was set up for the case; the job title alone would not be enough. When the unit was set up and whether it sets processes or advises is not said.",
+   "alternative": "None reported: the unit is not described as set up for the case. Also rejected: governance rules (the accuracy threshold is a technical limit in the model, cookie consent a standard safeguard), data and system foundation (existing data are used to build the model, no integration work reported), cross-functional team (only technical experts named).",
+   "flags": [
+    "same passage as T2"
+   ],
+   "decided_by": "Q9, Q10, Q13, Q14, Q15"
+  }
+ },
+ "profile": {
+  "data_basis_origin": {
+   "value": [
+    "own"
+   ],
+   "note": "Individual purchase and return history plus item data (material specifications, product measurements). Customers enter no measurements or photos.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "Based on existing article and transaction data",
+     "says": "Own existing data are used."
+    }
+   ]
+  },
+  "genai": {
+   "value": [
+    "not reported"
+   ],
+   "note": "Only 'AI model' with size predictions in real time; no technique, base model or vendor named. Nothing points to GenAI.",
+   "evidence": []
+  },
+  "segment": {
+   "value": [
+    "Fashion e-commerce (mainly womenswear), Otto Group"
+   ],
+   "note": "About 10 million active customers a year, EUR 1.24bn revenue in Europe in 2024/2025 (C, 2026-03-12).",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 4,
+     "quote": "approximately 10 million active customers annually",
+     "says": "Company size."
+    }
+   ]
+  },
+  "country": {
+   "value": [
+    "DE"
+   ],
+   "note": "The feature is live in the German web shop and app only; the company has shops in 16 European countries.",
+   "evidence": []
+  },
+  "trigger_type": {
+   "value": [
+    "customer experience gap"
+   ],
+   "note": "Finding the right size online is described as one of the biggest challenges for customers, to which the feature responds. Returns as a cost factor are named only as an effect and aim (bonprix 2026, p. 2).",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 1,
+     "quote": "one of the biggest challenges when shopping online",
+     "says": "Size finding as customer problem."
+    }
+   ]
+  },
+  "intended_outcome": {
+   "value": [
+    "customer engagement and experience",
+    "cost and efficiency",
+    "waste and sustainability"
+   ],
+   "note": "Customer satisfaction is named first.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 1,
+     "quote": "With a clear focus on customer satisfaction",
+     "says": "Main aim."
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 3,
+     "quote": "efficient processes, sustainable business practices and responsible use of data",
+     "says": "Further aims."
+    },
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 1,
+     "quote": "help Bonprix customers order the correct clothing size",
+     "says": "Aim, with avoided returns."
+    }
+   ]
+  },
+  "reported_impact": {
+   "value": [
+    "cost and efficiency",
+    "waste and sustainability"
+   ],
+   "note": "Main KPI: return rate for women's outerwear down by more than two percentage points among customers who used Size Advice, since the rollout in October 2025 (C, 2026-03-12; both trade-press texts repeat it). Baseline, absolute rate and comparison group are not given. 'Women's outerwear' translates DOB, that is women's clothing such as dresses, trousers and jackets, without lingerie and swimwear. The Logistik Heute teaser says 'two percent', its body text 'more than two percentage points'. Fewer transport routes are claimed without a figure; stronger loyalty is stated only as a general effect of avoided returns.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "fell by more than two percentage points",
+     "says": "Return rate effect among users of the feature."
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "Fewer additional transport routes are required",
+     "says": "Claimed, no figure (C)."
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 4,
+     "quote": "Reduction of > 2 percentage points in DOB",
+     "says": "Range the KPI refers to."
+    }
+   ]
+  },
+  "main_challenge": {
+   "value": [
+    "none reported"
+   ],
+   "note": "No difficulty is reported. Accuracy and privacy appear as design goals: a size is shown only above an accuracy threshold, customers enter no sensitive data, cookie consent is required (standard safeguard); the test phase served to check accuracy (Weyermann 2026, p. 3). New customers without a purchase history are not served yet.",
+   "evidence": []
+  },
+  "scale_outlook": {
+   "value": [
+    "Test from May 2025 with 20% of existing customers in Germany; since October 2025 all existing customers in Germany who meet the criteria"
+   ],
+   "note": "Criteria: several orders, maintained sizes, purchases mainly for themselves, consent to personalised cookies (bonprix 2026, p. 2); logged in (Weyermann 2026, p. 3). User numbers not reported. Planned: lingerie and swimwear, a solution for new customers, automatic size filtering in product recommendations.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "went live in May 2025 for 20 per cent",
+     "says": "Start of the test phase."
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "maintain their sizes, purchase items primarily for themselves",
+     "says": "Criteria for users."
+    }
+   ]
+  },
+  "customer_role": {
+   "value": [
+    "not reported"
+   ],
+   "note": "Customers use the feature, but the sources do not say whether their part changes compared with the earlier process at bonprix. They give no input and still order themselves; the source contrasts this with other tools.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 1,
+     "quote": "Many solutions require customers to actively provide data",
+     "says": "Contrast with other tools, not with the earlier process."
+    }
+   ]
+  },
+  "workforce_effect": {
+   "value": [
+    "not reported"
+   ],
+   "note": "No statement on jobs or working time. Weyermann (2026, p. 3) only says in general that returns tie up personnel.",
+   "evidence": []
+  },
+  "direction_of_work_change": {
+   "value": [
+    "not reported"
+   ],
+   "note": "No statement on staff work.",
+   "evidence": []
+  },
+  "independent_sources": {
+   "value": [
+    0
+   ],
+   "note": "Both trade-press texts repeat the press release.",
+   "evidence": []
+  }
+ },
+ "story": {
+  "before": "The sources do not describe how bonprix customers found their size before. They only say that finding the right size is one of the biggest challenges in online shopping and that many tools ask for height and weight (bonprix 2026, p. 1). Returns are called one of the biggest cost factors in e-commerce (p. 2).",
+  "ai": "Size Advice combines a customer's purchase and return history with item data and predicts the fitting size in real time. If the forecast is reliable enough, the size appears automatically on the product page. Its users are existing customers of the German web shop and app who have ordered several times, buy mainly for themselves and accepted personalised cookies. An internal team of AI experts and programmers built it (pp. 1-2).",
+  "after": "Customers now see a proposed size without entering data (p. 1). No source reports changed tasks, processes, roles or structures for staff. One article claims that the feature helps optimize returns processes that tie up personnel, without evidence or a described change in work (Weyermann 2026, p. 3). Whether customer service or product data work changed stays open.",
+  "result": "bonprix reports that the return rate for women's outerwear fell by more than two percentage points among customers who used the feature (p. 2, company figure, 2026-03-12). The trade press repeats this. Baseline and comparison group are missing."
+ },
+ "notable": [
+  "Staged introduction: a test with 20% of existing customers in Germany for about five months came before the roll-out (bonprix 2026, p. 2).",
+  "The feature shows no size when the forecast is not reliable enough (bonprix 2026, p. 2); how often the displayed sizes are right is not reported.",
+  "The effect may lie downstream: Weyermann (2026, p. 3) claims that the feature helps optimize quality control and product preparation of returns at bonprix, without evidence or a described change in work.",
+  "All figures and the main facts go back to one press release; Weyermann adds details and comments without a source."
+ ],
+ "questions": [
+  "T1: the rules list size under predict, while all sources and the title call the output a recommendation. The boundary needs a group decision.",
+  "U2: the rules do not say whether the customer counts as the deciding human; assumed yes."
+ ],
+ "corrections": [
+  {
+   "field": "C1",
+   "what": "not reported: evidence, rationale and alternative rewritten; flag (n/a?) removed from C2",
+   "applied": true,
+   "why": "Decided value; no passage that nobody did this before"
+  },
+  {
+   "field": "C4",
+   "what": "Rationale based on the team of AI experts, not on the job title; value kept",
+   "applied": true,
+   "why": "Decided value (Q9, Q10); the checker had recommended 'none reported'"
+  },
+  {
+   "field": "customer_role",
+   "what": "Changed to not reported",
+   "applied": true,
+   "why": "Customer part exists, change not stated; same standard as Kroger and Michaels"
+  },
+  {
+   "field": "main_challenge",
+   "what": "Changed to none reported",
+   "applied": true,
+   "why": "Design goals are not challenges; same standard as Otto. The checker had kept the values"
+  },
+  {
+   "field": "trigger_type",
+   "what": "'cost or loss' removed",
+   "applied": true,
+   "why": "Returns are named as effect and aim, not as reason"
+  },
+  {
+   "field": "reported_impact",
+   "what": "Period and meaning of DOB added; 'waste and sustainability' added as claimed",
+   "applied": true,
+   "why": "Checked in the PDFs; claims without a figure count in all cases"
+  },
+  {
+   "field": "scale_outlook, sources",
+   "what": "Criteria for users and note on Weyermann completed",
+   "applied": true,
+   "why": "Checked in the PDFs"
+  },
+  {
+   "field": "independent_sources",
+   "what": "Field added: 0",
+   "applied": true,
+   "why": "Both texts repeat Co"
+  },
+  {
+   "field": "story, notable",
+   "what": "Reliability, returns processes and origin of the facts corrected",
+   "applied": true,
+   "why": "Checked in the PDFs"
+  }
+ ]
+}

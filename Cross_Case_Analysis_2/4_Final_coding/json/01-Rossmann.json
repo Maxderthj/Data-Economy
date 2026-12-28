@@ -1,0 +1,620 @@
+{
+ "case_id": "01-Rossmann",
+ "company": "Rossmann",
+ "use_case": "AI knowledge base for store support, RossmannGPT and “Chat with your Data”",
+ "main_application": "AI knowledge base for store support (2024 store chatbot; 2026 agentic app and voice agent on ServiceNow RSM)",
+ "other_applications": [
+  "RossmannGPT: privacy-compliant company assistant based on ChatGPT, over 3,000 requests per day (C, 2024-08-15)",
+  "Chat with your Data: natural-language queries on company data, based on Databricks, productive in logistics, further functions planned (C via retail-news.de, 2026-10-15)"
+ ],
+ "sources": [
+  {
+   "key": "Rossmann (2024)",
+   "pdf": "01_ki-bei-rossmann.pdf",
+   "type": "Co",
+   "independent": false,
+   "date": "2024-08-15",
+   "note": "Press release on the company-wide AI program; one paragraph on the store chatbot."
+  },
+  {
+   "key": "Bremmer (2026)",
+   "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+   "type": "TP",
+   "independent": true,
+   "date": "2026-05-26",
+   "note": "CIO.de feature by an editor, based on an interview with the Rossmann managing director for IT and HR at a ServiceNow customer event. Hit rates, plans and aims are statements of the managing director (repeats Co for those); the time saving on p. 2 is stated by the article without a source."
+  },
+  {
+   "key": "Retail-News (2026)",
+   "pdf": "03_ROSSMANN erleichtert Datenanalysen mit KI-gestützter Abfrageplattform.pdf",
+   "type": "TP",
+   "independent": false,
+   "date": "2026-10-15",
+   "note": "Editorial news item; only on Chat with your Data, not on the main application. Content consists of company statements (repeats Co)."
+  }
+ ],
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Generate and converse"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "auf dieser Basis eine natürliche Konversation",
+     "says": "The voice agent uses the knowledge articles and holds a natural conversation."
+    },
+    {
+     "pdf": "01_ki-bei-rossmann.pdf",
+     "page": 2,
+     "quote": "per Text- oder Sprachbefehl in Sekundenschnelle abrufbar",
+     "says": "The 2024 store chatbot makes manuals and instructions retrievable by text or voice command."
+    }
+   ],
+   "rationale": "The application answers store staff from a knowledge base in dialogue, asks back when a request is ambiguous, and passes on prepared cases. Conversation is the interface and main output in both documented states.",
+   "alternative": "Recognize: the app also scans images, recognizes products and routes cases (CIO, p. 2). Rejected because this is one step of the support dialogue, and the fixed main application is the knowledge base.",
+   "flags": [
+    "state as of 2026-05-26"
+   ]
+  },
+  "T2": {
+   "value": [
+    "Vendor product"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "auf Basis von ServiceNow Retail Service Management",
+     "says": "The app that replaced phone support is based on ServiceNow RSM."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "das RSM-Modul von Now Assist nach",
+     "says": "The RSM module of Now Assist went live in mid-2025 after about nine months of introduction."
+    },
+    {
+     "pdf": "01_ki-bei-rossmann.pdf",
+     "page": 2,
+     "quote": "Chatbot für die Filialen hat ROSSMANN bereits programmiert",
+     "says": "In 2024 the company says it programmed the store chatbot itself."
+    }
+   ],
+   "rationale": "The latest documented state runs on a ready vendor platform that Rossmann configured and filled with its own content. The two sources describe an earlier and a later state, so P8 decides.",
+   "alternative": "In-house: the 2024 press release says Rossmann programmed the store chatbot itself. Rejected because the 2026 source describes the later, ServiceNow-based state. Co-development: ServiceNow appears as platform supplier, not as joint developer.",
+   "flags": [
+    "state as of 2026-05-26"
+   ]
+  },
+  "U1": {
+   "value": [
+    "Front-line staff"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "Filialmitarbeiter melden Probleme jetzt in Sekunden statt in Minuten",
+     "says": "Store staff report problems directly via smartphone."
+    },
+    {
+     "pdf": "01_ki-bei-rossmann.pdf",
+     "page": 2,
+     "quote": "für die Mitarbeiterinnen und Mitarbeiter in den Filialen",
+     "says": "The 2024 chatbot was made for store employees."
+    }
+   ],
+   "rationale": "Store employees are the users in both sources; the human service agents who receive the prepared cases are service staff as well.",
+   "alternative": "",
+   "flags": [
+    "state as of 2026-05-26"
+   ]
+  },
+  "U2": {
+   "value": [
+    "AI acts without review"
+   ],
+   "confidence": "low",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "führe auf dieser Basis eine natürliche Konversation",
+     "says": "The voice agent answers staff directly from the knowledge articles."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 3,
+     "quote": "automatisch den passenden Wissensartikel finden",
+     "says": "The agent is meant to find the matching article by itself."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "Weiterleitung vollständig aufbereiteter Fälle an menschliche Servicekräfte",
+     "says": "The system prepares cases and forwards them to human service agents."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "führten sie aus - je nach Anwendungsfall sequenziell oder parallel",
+     "says": "The agents split tasks into steps, coordinate them and carry them out."
+    }
+   ],
+   "rationale": "The assistant answers staff in conversation without a check, recognizes the problem, prepares the case and forwards it; no source mentions a review before the output takes effect. Section 6 places routing here even if people then work on the routed items. How many cases the AI closes alone is not reported.",
+   "alternative": "AI informs: fits the pure knowledge lookup (2024 chatbot, article retrieval). Rejected because the 2026 state settles requests in conversation and routes cases. AI acts, human supervises: human agents work on forwarded cases, but no supervision of the AI is described. The 2024 statement that final decisions stay with people (Rossmann 2024, p. 2) is company-wide.",
+   "flags": [
+    "state as of 2026-05-26",
+    "same passage as C1/C2 (CIO, p. 2)"
+   ],
+   "decided_by": "Q2, Q4"
+  },
+  "U3": {
+   "value": [
+    "Partial rollout"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "Nachdem der Rollout zunächst in Deutschland erfolgt ist",
+     "says": "Rollout has taken place in Germany first; Switzerland and then Spain are to follow."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 3,
+     "quote": "AI Voice Agent, der sich gerade im Rollout",
+     "says": "The voice agent that supports the modules is still being rolled out."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "ging das RSM-Modul von Now Assist nach",
+     "says": "The RSM module has been live since mid-2025."
+    }
+   ],
+   "rationale": "Regular use, but with named limits: one country so far, and the voice agent still in rollout. P1 makes a named limit a partial rollout.",
+   "alternative": "Live at scale: the app has replaced phone support, the article speaks of scaling, and Germany has over 2,340 stores. Rejected because of the named country limit and the voice agent still in rollout; the share of German stores covered is not stated.",
+   "flags": [
+    "state as of 2026-05-26"
+   ]
+  },
+  "U4": {
+   "value": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 1,
+     "quote": "Um Servicemitarbeiter zu entlasten, übernehmen KI-Agenten",
+     "says": "AI agents take over store support in order to relieve service staff."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "könnten mehr Zeit für den direkten Kundenkontakt aufbringen",
+     "says": "Store staff would be relieved and could spend more time on direct customer contact."
+    }
+   ],
+   "rationale": "Automation: agents take over intake and answers in store support. Complementarity: the stated aim is that people gain time for customer contact, and human agents handle the prepared cases.",
+   "alternative": "Innovation: management wants to redefine what being a service provider to the stores means (CIO, p. 2). Rejected because it is an improved internal service, not a new offer or business model.",
+   "flags": [
+    "state as of 2026-05-26",
+    "same passage as U2 (CIO, p. 1)"
+   ],
+   "decided_by": "Q5"
+  },
+  "C1": {
+   "value": [
+    "Process level"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "telefonbasierten Filial-Support durch eine agentische",
+     "says": "Rossmann replaced phone-based store support with an agentic AI mobile app on ServiceNow RSM."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "Weiterleitung vollständig aufbereiteter Fälle an menschliche Servicekräfte",
+     "says": "The system works from image scan and product recognition to forwarding fully prepared cases to human service agents."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 3,
+     "quote": "einen zentralen Voice Agent zu arbeiten",
+     "says": "Aim: one central entry point for support instead of many agents."
+    }
+   ],
+   "rationale": "The support process has a new channel and sequence: self-service report by app, AI recognition and case preparation, then handover to a human, instead of a phone call. The internal support process was redesigned, not a customer interface.",
+   "alternative": "Internal integration: support, ITSM and HR modules now sit on one ServiceNow platform. Rejected because the replaced phone support shows a higher level. Task level: staff merely report faster; rejected because intake and routing changed too.",
+   "flags": [
+    "state as of 2026-05-26",
+    "same passage as U2 (CIO, p. 2)"
+   ]
+  },
+  "C2": {
+   "value": [
+    "Tasks shift within roles",
+    "New roles"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 3,
+     "quote": "drei sogenannte Wissensmanager, die sich ausschließlich darum kümmern",
+     "says": "Three knowledge managers now work only on creating and optimizing content for the agent."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "spezialisierte Context Engineers eingesetzt",
+     "says": "Specialized context engineers reworked the service descriptions for about two weeks."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "Weiterleitung vollständig aufbereiteter Fälle an menschliche Servicekräfte",
+     "says": "The system works from image scan and product recognition to forwarding fully prepared cases to human service agents."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "von den Mitarbeitern im Filial-Support überprüft und gezielt",
+     "says": "Store-support staff checked and optimized the AI-written knowledge articles within 14 days."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 1,
+     "quote": "Um Servicemitarbeiter zu entlasten, übernehmen KI-Agenten",
+     "says": "AI agents take over support tasks from service staff."
+    }
+   ],
+   "rationale": "New roles: three knowledge managers working only on content for the agent (type: enabler / AI trainer), plus context engineers, whose novelty and permanence the source does not state. Tasks shift: support staff receive prepared cases instead of phone reports, and they reviewed AI-written articles.",
+   "alternative": "New roles only: the source does not itself comment on the support staff's job, so the task shift is read from the described process. Kept because replaced phone intake and the article review are reported facts.",
+   "flags": [
+    "state as of 2026-05-26",
+    "same passage as C1 (CIO, p. 2)",
+    "same passage as C4 (CIO, p. 5)"
+   ],
+   "decided_by": "Q7"
+  },
+  "C4": {
+   "value": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "Metzner und sein Team analysierten",
+     "says": "The IT director and his team worked through old tickets and had AI write the articles."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "von den Mitarbeitern im Filial-Support überprüft und gezielt optimiert",
+     "says": "Store-support staff checked and improved the articles."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "musste Rossmann die Datenbasis deutlich verbessern",
+     "says": "The company had to improve its data basis substantially."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "rund 3.000 Tickets aus dem alten Matrix-System",
+     "says": "About 3,000 old tickets were turned into structured knowledge articles."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 3,
+     "quote": "Wissensmanager, die sich ausschließlich darum kümmern",
+     "says": "Three knowledge managers work only on content."
+    }
+   ],
+   "rationale": "Cross-functional team: the IT director's team, context engineers and store-support staff contributed to the knowledge base; the definition asks for people from several functions, not for a named team, and the source names none. Data foundation: service descriptions were revised, knowledge articles built from old tickets, and three knowledge managers keep the content up to date. Owner as far as stated: the managing director for IT and HR.",
+   "alternative": "Governance rules: staff reviewed the AI-written articles once, not under a standing rule. Dedicated AI unit and training: the AI team and prompt training (Rossmann 2024, pp. 1-2) belong to the company-wide program. ServiceNow delivers the platform; no joint team with the vendor is described.",
+   "flags": [
+    "state as of 2026-05-26",
+    "same passage as C2 (CIO, p. 5)"
+   ],
+   "changed_from": [
+    "Data and system foundation"
+   ],
+   "decided_by": "Q9, Q11, Q12, Q13"
+  }
+ },
+ "profile": {
+  "data_basis_origin": {
+   "value": [
+    "own"
+   ],
+   "note": "Old support tickets, service descriptions, manuals and instructions of the company.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "rund 3.000 Tickets aus dem alten Matrix-System",
+     "says": "About 3,000 old tickets were analyzed and AI turned them into structured knowledge articles."
+    },
+    {
+     "pdf": "01_ki-bei-rossmann.pdf",
+     "page": 2,
+     "quote": "tausende Seiten digitaler Handbücher und Handlungsanweisungen",
+     "says": "The chatbot uses the company's own manuals."
+    }
+   ]
+  },
+  "genai": {
+   "value": [
+    "yes"
+   ],
+   "note": "ServiceNow Now Assist (RSM), voice agent as interface to several agents; AI also wrote the knowledge articles. Underlying model not named. RossmannGPT (secondary) is based on ChatGPT.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "führe auf dieser Basis eine natürliche Konversation",
+     "says": "The voice agent holds a natural conversation."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "setzten dann KI ein, um daraus strukturierte Wissensartikel",
+     "says": "AI wrote the knowledge articles."
+    }
+   ]
+  },
+  "segment": {
+   "value": [
+    "Drugstore"
+   ],
+   "note": "Family-run drugstore chain.",
+   "evidence": [
+    {
+     "pdf": "01_ki-bei-rossmann.pdf",
+     "page": 2,
+     "quote": "ROSSMANN ist ein Drogeriekonzern und kein Technologieunternehmen",
+     "says": "The company calls itself a drugstore group."
+    }
+   ]
+  },
+  "country": {
+   "value": [
+    "DE"
+   ],
+   "note": "Over 2,340 stores in Germany (C, 2026-05-26); Switzerland and Spain planned.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "in über 2.340 Rossmann-Filialen in Deutschland",
+     "says": "Main market."
+    }
+   ]
+  },
+  "trigger_type": {
+   "value": [
+    "not reported"
+   ],
+   "note": "No source names a trigger. Relief of service staff and easier work in the stores are stated as aims (Bremmer 2026, pp. 1-2) and recorded under intended outcome.",
+   "evidence": []
+  },
+  "intended_outcome": {
+   "value": [
+    "employee productivity",
+    "customer engagement and experience"
+   ],
+   "note": "Relief and faster processes for staff; customers are to benefit indirectly through more time for contact.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "Wir hoffen, dass Prozesse dadurch deutlich schneller werden",
+     "says": "Hope for faster processes through the voice agent."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "davon profitieren am Ende auch unsere Kunden",
+     "says": "Customers should benefit in the end."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "den Mitarbeitern vor Ort den Arbeitsalltag zu erleichtern",
+     "says": "Aim: make daily work easier for store staff."
+    }
+   ]
+  },
+  "reported_impact": {
+   "value": [
+    "employee productivity"
+   ],
+   "note": "Problems reported in seconds instead of minutes, stated by the article without a source and without a measured value (TP, 2026-05-26). System quality: hit rate 54% to 94% in just under three weeks, now about 95% (C, 2026-05-26); how it is measured is not stated.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "Filialmitarbeiter melden Probleme jetzt in Sekunden statt in Minuten",
+     "says": "Reporting is faster."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "Wochen von 54 auf 94 Prozent zu steigern",
+     "says": "Hit rate rose from 54 to 94 percent."
+    }
+   ]
+  },
+  "main_challenge": {
+   "value": [
+    "data quality and integration",
+    "accuracy and reliability"
+   ],
+   "note": "Weak articles and service descriptions, ambiguous requests ('Tür kaputt'), first hit rate about 54%. Collecting know-how from staff in writing was stopped after three days as too time-consuming.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "zunächst bei etwa 54 Prozent Trefferquote",
+     "says": "Initial hit rate about 54 percent."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "nach drei Tagen wieder gestoppt",
+     "says": "The attempt to have staff write down their know-how was stopped."
+    }
+   ]
+  },
+  "scale_outlook": {
+   "value": [
+    "over 2,340 stores and over 35,000 people in Germany (size of the chain; exact coverage not stated); store chatbot reported in 2024, ServiceNow RSM live since mid-2025"
+   ],
+   "note": "Earlier state: self-programmed store chatbot (C, 2024-08-15). First phase of ITSM and HR with employee portal live since end of February 2026. Planned as of 2026-05-26: Switzerland within four to six weeks, then Spain; in 2026 also ITOM and RSO (task management for store managers). Announced company-wide: upskilling and reskilling so that business units can use technology themselves (p. 6).",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "über 35.000 Personen in über 2.340 Rossmann-Filialen",
+     "says": "Size of the German store network."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "Ebenfalls noch 2026 sollen die Module ITOM",
+     "says": "Further modules planned for 2026."
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 6,
+     "quote": "Möglichkeiten wie Upskilling, Reskilling oder Events sollen Mitarbeiter",
+     "says": "Announced, company-wide."
+    }
+   ]
+  },
+  "customer_role": {
+   "value": [
+    "unchanged or no customer part"
+   ],
+   "note": "Internal application for store staff; the start was deliberately internal.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "Deshalb starten wir bewusst intern",
+     "says": "Deliberately internal start."
+    }
+   ]
+  },
+  "workforce_effect": {
+   "value": [
+    "not reported"
+   ],
+   "note": "No statement on jobs, hires or hours in store support. The remark about hiring 'a thousand people' concerns IT backlogs in general; the 2024 statement that AI is not meant to replace people is company-wide.",
+   "evidence": []
+  },
+  "direction_of_work_change": {
+   "value": [
+    "not reported"
+   ],
+   "note": "More time for customer contact is an expectation (conditional), not a reported change. The new knowledge managers do content and data work, but this is not the dominant direction of the remaining work.",
+   "evidence": []
+  },
+  "independent_sources": {
+   "value": [
+    1
+   ],
+   "note": "Bremmer (2026); its hit rates are company statements, the time saving has no named source. Retail-News (2026) covers only Chat with your Data and repeats Co.",
+   "evidence": []
+  }
+ },
+ "story": {
+  "before": "Store staff reported problems by phone, which took minutes (Bremmer 2026, p. 2). Solutions sat in tickets of an old system (p. 5) and in thousands of pages of digital manuals (Rossmann 2024, p. 2). A self-programmed chatbot already searched these manuals in 2024.",
+  "ai": "Store staff use a mobile app on ServiceNow RSM. It scans images, recognizes products and forwards prepared cases to human service agents (Bremmer 2026, p. 2). A voice agent, still in rollout, is meant to identify the concern and find the knowledge article, and converses on this basis (pp. 3-4).",
+  "after": "The app replaced phone-based support; management wants to redefine what it means to be a service provider for the stores (p. 2). Service agents receive prepared cases. Three knowledge managers work only on content (p. 3); context engineers reworked service descriptions. AI wrote knowledge articles from about 3,000 tickets, and support staff checked them within 14 days (p. 5). Open: how many stores use it, how many cases the AI closes alone, and what happened to jobs in support.",
+  "result": "Reporting takes seconds instead of minutes; CIO.de states this without a source (p. 2). The hit rate rose from about 54% to 94% in just under three weeks and is now about 95%, according to the IT and HR director (p. 5). Neither was measured independently. More time for customers is an expectation (p. 4)."
+ },
+ "notable": [
+  "The company attributes the jump in accuracy to a better data basis, reworked descriptions and targeted rework; tacit knowledge was recovered from old tickets after asking staff to write it down had failed (p. 5).",
+  "AI was used to build the knowledge base for the AI, with support staff as reviewers.",
+  "One person heads both IT and HR and sees this as an opportunity to bring technology skills into the business units.",
+  "The rollout followed the largest expected impact (stores first) and was kept internal first to learn without external risk.",
+  "Management expects a 'hybrid organization' with bookable and personal agents and a democratization of IT; both are announcements.",
+  "Helping users to phrase better requests has limits, so the agent has to resolve ambiguity itself (p. 5): the system adapts to the staff."
+ ],
+ "questions": [
+  "The sources do not say whether the 2024 store chatbot and the 2026 ServiceNow app are the same system line. If the group means the 2024 chatbot, T2 would be In-house and U2 AI informs.",
+  "U3: it is unclear whether 'Germany first' is a limit in the sense of P1 when Germany is the main market.",
+  "C4: it is unclear whether a one-off human review of AI-written content counts as a governance rule."
+ ],
+ "corrections": [
+  {
+   "field": "C4",
+   "what": "'Cross-functional or partner team' added with passages",
+   "applied": true,
+   "why": "Decided value (Q12)"
+  },
+  {
+   "field": "U2, C1, C2 evidence",
+   "what": "Aim passage replaced by passages on conversation, execution and routing; relief of service staff added",
+   "applied": true,
+   "why": "Section 6 looks at the output, not at aims"
+  },
+  {
+   "field": "T2 flags",
+   "what": "Conflict flag removed",
+   "applied": true,
+   "why": "Earlier and later state, no source conflict (P8)"
+  },
+  {
+   "field": "trigger_type",
+   "what": "'manual effort' changed to not reported",
+   "applied": true,
+   "why": "Sources state aims only; the coder had inferred it"
+  },
+  {
+   "field": "reported_impact, sources",
+   "what": "Time saving marked as unattributed statement of the article",
+   "applied": true,
+   "why": "Checked, p. 2"
+  },
+  {
+   "field": "sources: Retail-News",
+   "what": "independent set to false",
+   "applied": true,
+   "why": "Only company statements; same standard as other news items that repeat Co"
+  },
+  {
+   "field": "genai, country, scale_outlook",
+   "what": "Better or missing passages and announced change added",
+   "applied": true,
+   "why": "Checked in the PDF"
+  },
+  {
+   "field": "story, notable",
+   "what": "Attribution, voice agent as intended state and reason for the accuracy corrected",
+   "applied": true,
+   "why": "Checked in the PDF"
+  }
+ ]
+}

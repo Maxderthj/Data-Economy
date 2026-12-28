@@ -1,0 +1,303 @@
+{
+ "case_id": "03-Coupang",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Predict"
+   ],
+   "own_phase1": [
+    "Predict"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Predict"
+   ],
+   "reason": "Both quotes exist, concern the main application and carry the value. The output is an estimate of slot need, the example the T1 rule gives for predict. Nothing in the source shows the AI choosing among options (dates, docks, allocations).",
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "Trained a machine learning model to predict an adequate number"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "In-house"
+   ],
+   "own_phase1": [
+    "In-house"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "In-house"
+   ],
+   "reason": "Value is right; SageMaker is only the platform. The coder's first quote ('Trained a machine learning model', p. 4) does not itself show who did the work; the sentence on p. 3 with 'we' as the developer is the better anchor.",
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 3,
+     "quote": "we have worked on developing a system that predicts"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "The model is deployed on SageMaker"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Suppliers and partners"
+   ],
+   "own_phase1": [
+    "Suppliers and partners"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Suppliers and partners"
+   ],
+   "reason": "Both quotes exist and show that the vendors receive the number in the reservation system. No passage shows Coupang staff working with the output.",
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "informs the vendor of the appropriate number of trucks"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI drafts or proposes, human decides"
+   ],
+   "own_phase1": [
+    "AI drafts or proposes, human decides"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "AI drafts or proposes, human decides"
+   ],
+   "reason": "Both blind codings chose the same value, but the source does not carry its second half ('human decides'): nowhere does it say that the vendor confirms, chooses or can change the number. For 'AI acts without review' speak: 'too few slots are allocated to them' (p. 6); the vendors' own estimate appears only in the past (p. 7); the before/after table compares vendor estimates with model output as if one replaced the other (p. 7); the goal of fewer unnecessarily reserved slots is to be reached by reducing the model's overprediction, so the number seems to drive the reservation (p. 6); in Figure 3 (image only, p. 6) vendors send 'delivery info.' and get back '# of slots', with no step in which they set a number. The coder names the first and the third of these, but not the goal on p. 6 or Figure 3. For 'proposes' speak: the number is 'displayed' (p. 4) and the system 'informs the vendor' (p. 6). The two readings remain equally defensible. Rule P6 leads to rule P4, and the wording named first (p. 4, 'displayed ... when vendors make a request') favours the proposal, so the coder's value and the flag 'primary not stated' can stand until a person decides. 'Not reported' is weaker, because the source does describe how the output reaches the user.",
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "displayed on the system right away when vendors make"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "too few slots are allocated to them"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "minimize the number of slots that are unnecessarily reserved"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 7,
+     "quote": "when vendors had predicted the appropriate number of"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Live at scale"
+   ],
+   "own_phase1": [
+    "Live at scale"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Live at scale"
+   ],
+   "reason": "Both quotes exist and show regular operation; no limit is named, so rule P1 and the flag 'Live* (scale not stated)' apply. Two points belong in the rationale: the disclaimer on p. 7 that the content reflects research activities (the coder mentions it only in the source note), and the scope of goods Coupang buys directly from vendors (p. 2). Neither is a limit of the rollout, since p. 4 and 6 describe the integrated system in the present tense.",
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "We run this process on a monthly basis"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 7,
+     "quote": "As a result of using this learning model"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Automation"
+   ],
+   "own_phase1": [
+    "Automation"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Automation"
+   ],
+   "reason": "Quotes exist and carry the value under rule P2: the AI takes over the estimate that vendors made. There is a tension with U2: if vendors really 'decide', P2 would also allow complementarity. Automation still holds under both U2 readings, because the task taken over is the estimate and the source calls the prediction automated. The flag 'U4 inferred' is correct.",
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "adding this new automated prediction to the inbound reservation system"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 7,
+     "quote": "when vendors had predicted the appropriate number of"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Network redesign"
+   ],
+   "own_phase1": [
+    "Network redesign"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Network redesign"
+   ],
+   "reason": "The first two quotes exist and carry the value: in a process between vendors and Coupang, the estimate moved from the vendor to Coupang's model. The U2 rule sends cases in which the AI links organizations to this level, and C1 takes the highest level evidenced. The third quote ('they can supply their', p. 7) shows an effect, not a redesign, and adds nothing. Remaining doubt: the source speaks of 'adding' a prediction to an existing system and never of a redesigned process, so task level is a serious second reading; the coder names this openly.",
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 7,
+     "quote": "when vendors had predicted the appropriate number of"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "Integrated the trained model with the reservation system"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "none reported"
+   ],
+   "own_phase1": [
+    "Tasks shift within roles"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "Tasks shift within roles"
+   ],
+   "reason": "The coder codes a gap because the source speaks of vendors as firms and names no staff. The source is not silent on tasks, though: vendors used to predict the number of trucks and register it themselves (p. 7), now the system gives it to them on request (p. 4). That is a reported change that belongs to the main application and fits 'same job, different tasks'. The coder already reads 'vendor' as people elsewhere: U1 'Suppliers and partners' is defined as staff of other organizations, and U4 and C1 rest on the same taken-over task. The rules do not limit C2 to the retailer's own employees. In favour of the coder: no role is named, no change for Coupang staff is described, and rule P9 speaks of 'the organization's work'. The case therefore turns on a scope question the rules leave open: does a task taken over from supplier staff count in C2? If the group limits C2 to the retailer's own staff, 'none reported' is right. If the value is changed, note that only vendor staff are affected and add the flag 'same passage as C1'; direction of work change stays not reported.",
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 7,
+     "quote": "when vendors had predicted the appropriate number of"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 7,
+     "quote": "trucks by themselves and registered it on the reservation system"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "displayed on the system right away when vendors make"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "own_phase1": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "reason": "All four quotes exist and carry the two values. Logistics managers supplied the domain knowledge and the relevant departments agreed the error balance, which meets 'people from several functions working on the use case', although no team is named. Data were joined and the model coupled to the reservation system for the case. Governance rules is rightly left out: the agreed level of underprediction shaped the final model once and is not described as a rule for its use.",
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "interviews with the Coupang logistics managers"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "After discussing with relevant departments, we agreed"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "Integrated the trained model with the reservation system"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "reported_impact",
+   "problem": "The value 'cost and efficiency' is backed only by a sentence on expenses that states a possibility ('can reduce'), not an achieved saving; the note calls it 'claimed'. The value itself is right, but the passage that reports the efficiency effect as achieved is missing.",
+   "correction": "Keep the value, add the passage on p. 4, and word the note as 'says it can reduce unnecessary expenses, no figure'.",
+   "evidence": {
+    "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+    "page": 4,
+    "quote": "achieved our project’s goal which is the efficiency in"
+   }
+  },
+  {
+   "field": "intended_outcome",
+   "problem": "The source introduces the improvement work with 'To this end' after naming faster sale and faster delivery to more customers. The coder mentions this in the note but does not code it. Arguable, because it is the aim of the inbound work in general and not of the model alone.",
+   "correction": "Consider adding 'customer engagement and experience', or state in the note why it is left out.",
+   "evidence": {
+    "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+    "page": 2,
+    "quote": "more timely fashion and deliver them to more customers faster"
+   }
+  },
+  {
+   "field": "data_basis_origin",
+   "problem": "The value 'own' is right, but the first anchor is the single word 'massive', which proves nothing about the origin of the data.",
+   "correction": "Use the anchor on data accumulated at Coupang.",
+   "evidence": {
+    "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+    "page": 4,
+    "quote": "logistics data accumulated at Coupang"
+   }
+  },
+  {
+   "field": "sources (note)",
+   "problem": "The note says pages 8-16 are not evidence, but the segment field quotes page 8. It also shortens the disclaimer to 'not product plans'; the text says that the content does not necessarily indicate investment plans or product development directions.",
+   "correction": "Say that pages 9-16 hold no evidence and that page 8 holds the blog profile; quote the disclaimer with 'not necessarily'.",
+   "evidence": {
+    "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+    "page": 7,
+    "quote": "necessarily indicate our actual investment plans or product development directions"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "It also claims lower expenses, without a figure.",
+   "problem": "Slightly overstated: the source says Coupang 'can reduce unnecessary expenses' (p. 7), which is a possibility and not a reported saving.",
+   "correction": "It also says it can now reduce unnecessary expenses, without a figure."
+  },
+  {
+   "text": "The company reports overprediction of 5.04%, underprediction of 2.53% and 67.9% fewer delivery-date changes caused by missing slots",
+   "problem": "Correct, but the reported benefit for the vendors is missing, although it is part of the effect across the company boundary.",
+   "correction": "Add: according to the company, vendors can now deliver on the schedule they want (p. 7, C)."
+  }
+ ],
+ "missed": [
+  "Figure 3 (p. 6, image only): vendors send delivery information to the slot reservation system and receive the number of slots back. No step shows a vendor setting or confirming a number; relevant for U2 and C1.",
+  "p. 6: the goal of fewer unnecessarily reserved slots is pursued by reducing the model's overprediction, which suggests that the predicted number drives the reservation; relevant for U2.",
+  "p. 3: the model uses the characteristics vendors show when reserving slots, so the suppliers' own booking behaviour becomes an input for the capacity Coupang assigns or suggests to them. The coder mentions vendor characteristics only in T1, not as part of the changed relationship.",
+  "p. 4: the company states that the project goal, efficient slot operations, has been achieved by adding the prediction to the reservation system; the coder uses this passage only for the intended outcome."
+ ]
+}

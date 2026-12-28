@@ -1,0 +1,182 @@
+{
+ "case_id": "03-Coupang",
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Predict"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "Trained a machine learning model to predict an adequate number"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 1,
+     "quote": "How we predict the adequate number of delivery trucks needed"
+    }
+   ],
+   "reason": "The LightGBM model outputs an estimate of the slot need (number of trucks) of an inbound request; the coding rule names 'slot need' as an example of Predict.",
+   "alternative": "Recommend and optimize (the number is shown to the vendor as the 'adequate' number to book). Weaker: the AI computes a need, not a choice among options such as dates or docks."
+  },
+  "T2": {
+   "value": [
+    "In-house"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 3,
+     "quote": "we have worked on developing a system that predicts the appropriate"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "The model is deployed on SageMaker"
+    }
+   ],
+   "reason": "Coupang engineers describe their own development; SageMaker is only the cloud platform, which the rule counts as in-house. No vendor or partner is named as developer.",
+   "alternative": "None with support in the source; Co-development would need a named partner."
+  },
+  "U1": {
+   "value": [
+    "Suppliers and partners"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "informs the vendor of the appropriate number of trucks"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "displayed on the system right away when vendors make a request"
+    }
+   ],
+   "reason": "The vendors that request a delivery slot receive the output in the reservation system; Figure 3 shows '# of slots' going to the vendors.",
+   "alternative": "Specialists and planners (Coupang's logistics managers use the slot capacity). Weaker: they appear only as interview partners, not as receivers of the output."
+  },
+  "U2": {
+   "value": [
+    "AI drafts or proposes, human decides"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "informs the vendor of the appropriate number of trucks"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "displayed on the system right away when vendors make a request"
+    }
+   ],
+   "reason": "The system answers a slot request with a concrete number of trucks to book, which goes beyond insight without a proposal, and the vendor makes the reservation. The source does not say whether the vendor can deviate from the number. Medium to low confidence.",
+   "alternative": "AI acts without review: p. 6 says vendors might feel 'too few slots are allocated to them', which reads as if the number took effect directly. AI informs is the third reading (wording 'informs the vendor')."
+  },
+  "U3": {
+   "value": [
+    "Live at scale"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "We run this process on a monthly basis with new data"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 7,
+     "quote": "As a result of using this learning model, the number of cases"
+    }
+   ],
+   "reason": "The model runs in the reservation system, is updated monthly and has before/after results in operation; no limit to sites or vendors is named. Rule P1, flag 'Live* (scale not stated)'. State as of 2023-03-09.",
+   "alternative": "Partial rollout: the scope is goods Coupang buys directly from vendors (p. 2), and new product types and home-appliance centers still need better prediction (p. 7). Neither is stated as a limit of the rollout."
+  },
+  "U4": {
+   "value": [
+    "Automation"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "By adding this new automated prediction to the inbound reservation system"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 7,
+     "quote": "when vendors had predicted the appropriate number of"
+    }
+   ],
+   "reason": "The source names only an efficiency goal for slot operations. Under rule P2 U4 follows what the AI does: it takes over the estimate vendors made themselves. Flag 'U4 inferred'.",
+   "alternative": "Complementarity of people and AI, if the number is read as support for vendors who still decide. The source does not name a division of work between people and AI."
+  },
+  "C1": {
+   "value": [
+    "Network redesign"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 7,
+     "quote": "when vendors had predicted the appropriate number of"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "Integrated the trained model with the reservation system"
+    }
+   ],
+   "reason": "The booking process between vendors and Coupang changes: vendors used to estimate and register the number of trucks themselves, now Coupang's model sets the number shown when they request a slot. This is a process with suppliers, with the estimate moved from the vendor to the retailer; the U2 rule also points to network redesign when the AI mainly links organizations. Same passage as U4 and C2.",
+   "alternative": "Task level: only one step (the estimate) inside the existing reservation process is replaced, and the source does not speak of a redesigned process."
+  },
+  "C2": {
+   "value": [
+    "Tasks shift within roles"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 7,
+     "quote": "when vendors had predicted the appropriate number of"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "displayed on the system right away when vendors make a request"
+    }
+   ],
+   "reason": "Whoever books on the vendor side no longer estimates the number of trucks but receives it; the rest of the job stays. The change concerns vendors, not Coupang staff. Medium to low confidence, because the source speaks of vendors as firms and names no role.",
+   "alternative": "None reported: no role or employee change at Coupang is described, and logistics managers appear only as interview partners."
+  },
+  "C4": {
+   "value": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "interviews with the Coupang logistics managers"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "After discussing with relevant departments, we agreed"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "prepared training data by incorporating them with the data on"
+    }
+   ],
+   "reason": "Engineers worked with logistics managers on the features and agreed the error trade-off with the relevant departments. For the use case, logistics data, inbound requests and actual truck numbers were joined and the model was coupled to the reservation system. No standing team is named, so the team value rests on cooperation, not on a formal unit.",
+   "alternative": "Add Governance rules: the departments agreed to keep underprediction at an appropriate level (p. 6), which could count as an agreed limit. Not ticked, because it is described as a one-time design choice for the model, not as a rule for its use."
+  }
+ }
+}

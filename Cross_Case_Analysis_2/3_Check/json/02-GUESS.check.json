@@ -1,0 +1,302 @@
+{
+ "case_id": "02-GUESS",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Recommend and optimize"
+   ],
+   "own_phase1": [
+    "Recommend and optimize"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Recommend and optimize"
+   ],
+   "reason": "All three quotes exist and concern the main application. The system computes allocation quantities per SKU, store and day; no source says that people or fixed rules turn a forecast into orders, so Predict does not fit section 6.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "optimize allocation quantities with greater accuracy"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "leverage granular SKU-store-day calculations"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "Vendor product"
+   ],
+   "own_phase1": [
+    "Vendor product"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Vendor product"
+   ],
+   "reason": "The quotes carry the value: build or buy was decided for an external, ready, fashion-specific solution. 'Partnered' and 'collaboration' are not tied to any joint development.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "solutions are designed specifically for fashion retail"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "externalizing replenishment in this way has spoken for itself"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Specialists and planners"
+   ],
+   "own_phase1": [
+    "Specialists and planners"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Specialists and planners"
+   ],
+   "reason": "The value is right, by function: the tool is used for merchandise planning and allocation, and no source describes store staff using it. One of the three passages should go: 'above all, how your team works' is the closing line of the advice section ('you have to change ...'). It is general advice, not a report that the GUESS team works with the tool. The passage about regional teams who had to adopt it is the better third quote.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "more data-driven approach to merchandise planning via Nextail"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "we didn’t involve these teams from the beginning"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI acts without review"
+   ],
+   "own_phase1": [
+    "AI acts without review"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "AI acts without review"
+   ],
+   "reason": "The value follows from the wording: 'fully automated' (vendor headline) and 'automated inventory decisions' (VP quote on the vendor page), with no check, approval or override mentioned. It is the weakest confirmed value of the case: both passages are promotional, neither says that nobody checks the output, and the Gartner texts in the folder do not use 'fully automated'. 'Not reported' is the stricter reading; 'AI acts, human supervises or overrides' has no passage at all. My agreement in phase 1 rests on the same two phrases and adds no evidence. Worth a human check.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "fully automated, AI replenishment"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "automated inventory decisions"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Partial rollout"
+   ],
+   "own_phase1": [
+    "Partial rollout"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Partial rollout"
+   ],
+   "reason": "EMEA is the only region with a documented go-live, and the only region named for results; rule P1 treats a regional limit as partial rollout. Residual doubt: no source says 'EMEA only', and the July 2025 interview speaks of adoption in one region and resistance 'in others' without naming the tool or the regions. That is not enough for live at scale. The flag should read 'state as of 2025-09-09': the coder's own third quote comes from that later source, and P8 asks for the latest state.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "months to go live across EMEA"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "year-over-year sales in the EMEA region"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "own_phase1": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "Automation"
+   ],
+   "reason": "Automation is certain: the collaboration aimed to resolve manual inventory adjustments. Complementarity is open. Section 6 ticks logics the sources 'name as a goal', but the only passage is a result in the present perfect ('has empowered us to ...') below the heading 'Impact'; the stated aims (rigid clustering, high first allocations, manual adjustments) contain no such goal. The coder concedes this in the alternative. The passage already counts as reported change under C2. I ticked both in phase 1 and now find the literal rule stronger. Both values remain defensible if the group lets a reported benefit count as value logic, since the wording fits the definition 'each do what they do best'. This is a rule question that should be decided the same way for all cases.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "manual inventory adjustments"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "empowered us to dedicate our energy to what really matters"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Process level"
+   ],
+   "own_phase1": [
+    "Process level"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Process level"
+   ],
+   "reason": "The decision logic of allocation changed from rigid store clusters, high first allocations and manual adjustment to a calculation per SKU, store and day with each store as its own cluster; the Gartner note reports this as having happened ('This shift enabled GUESS to'). The third quote ('Each region was working differently') shows only the starting point and carries nothing for the change, as the coder's note indicates.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "each store as a unique ‘cluster’"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "rigid store clustering, high initial stock allocations"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "Tasks shift within roles"
+   ],
+   "own_phase1": [
+    "Tasks shift within roles"
+   ],
+   "verdict": "evidence weak",
+   "recommended": [
+    "Tasks shift within roles"
+   ],
+   "reason": "The value is right but thinly supported. The second quote ('above all, how your team works') is general advice to retail leaders and does not report a change at GUESS; I used it in phase 1 as well, wrongly. What remains is one promotional sentence of the VP that names no role and no task. It becomes sufficient only together with the passage on the manual processes that the initiative aimed to remove, which the coder does not cite here. 'None reported' would be the strict reading, but the source is not silent. New roles is rightly left out: the inventory organization 'from scratch' is described as the VP's original mission, neither linked to the tool nor reported as completed.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "empowered us to dedicate our energy to what really matters"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "inefficient and time-consuming manual processes"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Data and system foundation"
+   ],
+   "own_phase1": [
+    "Data and system foundation"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Data and system foundation"
+   ],
+   "reason": "The first quote reports data readiness as part of the implementation and carries the value; the second is phrased generally ('forces you to') but introduced with 'what we learned was', and the following sentence on which product goes to which store ties it to allocation. A cross-functional or partner team is not reported: the passages on partners, co-creation and the project manager are opinion, lesson learned or advice. No training, governance rules, incentives or AI unit are mentioned.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "making sure that our data was ready"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "forces you to professionalize it and keep it clean"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "direction_of_work_change",
+   "problem": "'Toward judgment, empathy and advice' is overread. The rule defines it as more customer advice, exceptions, decisions or oversight; the only passage names 'the art of the fashion business' and upholding the brand, none of which is on that list.",
+   "correction": "not reported (the sources describe a change without a codable direction); keep the quote in the note",
+   "evidence": {
+    "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+    "page": 1,
+    "quote": "the art of the fashion business"
+   }
+  },
+  {
+   "field": "reported_impact",
+   "problem": "The value 'availability and forecast quality' has no evidence entry; the three quotes cover stock, sales and costs. The only figure for it (stock-outs in full-price stores -1%) comes from the vendor's text alone and is not flagged as vendor-only.",
+   "correction": "Value stays. Add the VP's statement on availability as evidence and flag the -1% as a vendor-only figure.",
+   "evidence": {
+    "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+    "page": 1,
+    "quote": "improved the availability of our offering to"
+   }
+  },
+  {
+   "field": "intended_outcome",
+   "problem": "The single quote describes the state of the company when the VP joined, not the aim of this use case. The Gartner note states the aim explicitly ('The initiative aimed to resolve these challenges') and is not cited.",
+   "correction": "Values stay; cite the Gartner note (manual processes, suboptimal forecasting and allocation, stock-outs in the distribution center).",
+   "evidence": {
+    "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+    "page": 1,
+    "quote": "frequent distribution center (DC) stock-outs for top-selling products"
+   }
+  },
+  {
+   "field": "main_application",
+   "problem": "Minor: 'in-season DC-to-store allocation' merges two things the source keeps apart, the in-season solutions and a seasonal first-push allocation from DC to store.",
+   "correction": "ML-based demand forecasting with automated in-season replenishment and a seasonal first-push DC-to-store allocation (Nextail)",
+   "evidence": {
+    "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+    "page": 1,
+    "quote": "a seasonal first-push DC-to-store allocation"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "The sources place it in merchandise planning; they call replenishment fully automated.",
+   "problem": "Only one source does: the headline of the vendor's customer page. The Gartner abstract, the Gartner note and the interview do not. The sentence makes the U2 basis look broader than it is.",
+   "correction": "The vendor's customer page calls replenishment fully automated."
+  },
+  {
+   "text": "notable 1: an organizational restructuring accompanied the AI and was not caused by it (Nextail 2025a, p. 1)",
+   "problem": "'Was not caused by it' is the coder's inference with a page reference; the interview says nothing about cause. It also treats the restructuring as done, while the story itself says that completion is not reported.",
+   "correction": "The VP named team, tools and processes as three areas of transformation; how the new organization relates to the AI tool, and whether it was completed, is not said."
+  },
+  {
+   "text": "Data upkeep became more professional and gained top management attention. / notable 3: top management started to care about data quality",
+   "problem": "Slightly overstated: the VP phrases this as a general lesson in the present tense ('forces you to', 'top management starts to pay attention'), not as a reported result at GUESS.",
+   "correction": "The VP's lesson: a tool that depends on data forces a company to keep it clean, and top management starts to pay attention."
+  },
+  {
+   "text": "Excess stock and best-seller stock-outs followed.",
+   "problem": "No source reference, and the cause is documented only for the stock-outs (Gartner note: forecasting and allocation practices led to them), not for the excess stock.",
+   "correction": "GUESS had excess stock and best-seller stock-outs (Nextail 2025a, p. 1); Gartner attributes the stock-outs to forecasting and allocation practices (Nextail 2025b, p. 1)."
+  }
+ ],
+ "missed": [
+  "Interview, p. 1: 'partners who can accompany you through the change management process' - GUESS chose its partners also for support with the change itself. Not enough for C4 (no team reported), but it belongs in the C4 alternative or under notable.",
+  "Gartner note, p. 1: 'inefficient and time-consuming manual processes' - cited only as trigger; it is also needed for C2, because it names the work that was to disappear.",
+  "Interview, p. 1: 'taking on a combination of solutions' - GUESS uses several merchandising tools, and the answer on resistance concerns 'advanced technology' in general. The adoption problems may therefore not concern Nextail alone; coder.json states them without this caveat.",
+  "Source types and dates are correct; no error found there."
+ ]
+}

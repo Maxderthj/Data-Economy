@@ -23,4 +23,5 @@ What this second analysis leaves for the group to decide or correct. Points on t
 ## For the report
 
 10. **Agreement:** the two blind codings of this analysis agree in 168 of 180 values (`3_Check/Agreement.md`). Both come from the same AI model, and the group's sheets of Areas 1 and 3 were also drafted with Claude. The figure shows that the rules work in a stable way; it is not agreement between people.
-11. **Personal check:** five values are drawn at random for a check by a person (`3_Check/Personal_sample.md`). The coding guide (section 3) asks for a check of every value.
+11. **Personal check:** a person checked five values drawn at random; all five fit (`3_Check/Personal_sample.md`). The coding guide (section 3) asks for a check of every value, so this is not enough to call the coding final.
+12. **Codes of the group:** 27 of 180 values differ from the group's draft (`6_Comparison/Codes_vs_group.md`). They are a good list for the group's own check.

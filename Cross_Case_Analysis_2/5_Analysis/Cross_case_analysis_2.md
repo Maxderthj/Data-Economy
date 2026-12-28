@@ -1,6 +1,6 @@
 # Cross-case analysis 2: How do organizations in B2C retail change due to the adoption of AI & data science?
 
-Second, independent analysis of the 20 coded cases · as of 2026-12-28 · written and checked by two separate Claude agents (`Analysis_check.md`), 35 corrections applied · status: draft until the personal sample is checked and the group has confirmed the decisions behind the coding
+Second, independent analysis of the 20 coded cases · as of 2026-12-28 · written and checked by two separate Claude agents (`Analysis_check.md`), 35 corrections applied · personal sample checked, 5 of 5 values fit · status: draft until the group has confirmed the decisions behind the coding
 
 Cases are named by their ID (`01-REWE` is the HOLMES pilot, `03-REWE` the AI ovens, `03-JD.com` the warehouse robots, `04-JD.com` the service chatbot). "x of n" counts cases in this sample only. (C) marks a company figure, (V) a vendor figure.
 
@@ -338,7 +338,7 @@ For finding 4, 11 of 16 cases still show shifting tasks without low-confidence v
 
 - *Selection.* Five cases per area, chosen for variety and documented change. Failures are missing, and no statement about frequency in retail is possible.
 - *Sources.* Twelve cases have no independent source, and "independent" describes only the author: the articles on 03-REWE and 02-ShopRite repeat managers and vendors. Silence still shapes patterns: in four of the five task-level cases the sources do not describe the earlier work (6.9). The number of sources is no measure of this, because cases with one or two sources are coded deeper, not shallower (7.7).
-- *Coding.* One AI model produced both blind codings, and the human check is not finished. U1 of 01-Otto is a forced value and was not interpreted.
+- *Coding.* One AI model produced both blind codings. A person decided the disputed values and checked only five of the others. U1 of 01-Otto is a forced value and was not interpreted.
 - *Scope.* Only change that belongs to the application is coded. Company-wide change appears only in 7.4.
 - *Time.* The sources range from 2016 to 2026, mostly show one moment, and tell "before" in hindsight.
 - *Cause.* The sources attribute effects to the AI; this analysis cannot test that. New databases, targets and reorganizations often came at the same time.

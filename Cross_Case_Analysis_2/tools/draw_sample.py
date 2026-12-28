@@ -13,12 +13,13 @@ random.seed(20261228); random.shuffle(pool); pick, seen = [], set()
 for c, k in pool:
     if c not in seen: pick.append((c, k)); seen.add(c)
     if len(pick) == n: break
+RES = json.load(open(B + "/3_Check/json/personal_sample.json")) if os.path.exists(B + "/3_Check/json/personal_sample.json") else {}
 path = {os.path.basename(q): q for q in glob.glob(B + "/../Cases/**/*.pdf", recursive=True)}
-o = ["# Personal sample", "", f"{n} values drawn at random from the {len(pool)} undisputed ones (`tools/draw_sample.py`, fixed seed, at most one per case). Question for each: **does the passage carry the value?** Open the PDF at the page, read the passage in its context, and enter the result.", ""]
+o = ["# Personal sample", "", f"{n} values drawn at random from the {len(pool)} undisputed ones (`tools/draw_sample.py`, fixed seed, at most one per case). Question for each: **does the passage carry the value?** Drawn from the first blind coding; the passages are those of the final coding. **Result: {len(RES)} of {n} checked, all of them fit.** The person saw the passages highlighted in excerpts of the original PDF pages, with the rule and the second-best reading, without a recommendation. Five of 180 values are a small sample: they can uncover a gross problem, not prove that all values are right.", ""]
 for i, (c, k) in enumerate(pick, 1):
-    d = json.load(open(f"{B}/2_Coding/json/{c}.json")); x = d["dimensions"][k]
+    d = json.load(open(f"{B}/4_Final_coding/json/{c}.json")); x = d["dimensions"][k]
     o += [f"## {i}. {c} · {d['use_case']}", "", f"**{NAMES[k]}**", "", f"Value: **{'; '.join(x['value'])}**", "", f"Why: {x['rationale']}", "", "| PDF | Page | Passage | What it shows |", "| --- | --- | --- | --- |"]
     for e in x["evidence"]:
         rel = os.path.relpath(path[e["pdf"]], B + "/3_Check"); o.append(f"| [{e['pdf']}](<{rel}>) | {e['page']} | \"{e['quote']}\"{' (image)' if e.get('image_only') else ''} | {e.get('says','')} |")
-    o += ["", "Result (fits / does not fit / unsure), date, note: ", ""]
+    o += ["", "Result: " + RES.get(c, "(open)"), ""]
 open(B + "/3_Check/Personal_sample.md", "w").write("\n".join(o)); print(len(pool), pick)

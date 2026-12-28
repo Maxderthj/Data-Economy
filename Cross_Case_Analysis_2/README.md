@@ -27,7 +27,7 @@ Started 2026-12-28 · Group 2, AI and data science in B2C retail · Branch `clau
 | 4 Final coding | decided values entered by script; a new agent corrects evidence, profile and story after the check | high | `4_Final_coding/` |
 | 5 Cross-case analysis | a new agent; counts by script | xhigh | `5_Analysis/` |
 | 6 Check of the analysis | a new agent recounts and tests every claim | xhigh | `5_Analysis/` |
-| 7 Comparison with the first analysis | a new agent, after the freeze | open | open |
+| 7 Comparison with the first analysis | codes by script; a new agent compares the findings, after the freeze | xhigh | `6_Comparison/` |
 
 One Claude session coordinates the steps. It prepares the folders, starts the agents, runs the scripts and commits after every case. It codes nothing.
 
@@ -67,3 +67,5 @@ One Claude session coordinates the steps. It prepares the folders, starts the ag
 | 2026-12-28 | Step 4 finished: final coding of 20 cases | all decided values entered; evidence, profile and story corrected after the check, one standard per profile field; every correction is listed at the end of each sheet |
 | 2026-12-28 | Steps 5 and 6 finished: analysis written and checked | the checker reran every count and confirmed them, found 8 errors and 27 weaker points in the wording, and looked up more than 25 statements in the PDFs; all 35 corrections applied |
 | 2026-12-28 | **Analysis frozen** for the comparison | nobody involved has seen the first analysis; later changes are listed here |
+| 2026-12-28 | Personal sample checked | 5 of 5 values fit (`3_Check/Personal_sample.md`) |
+| 2026-12-28 | Step 7 started: codes compared with the group's draft | 153 of 180 values are the same (`6_Comparison/Codes_vs_group.md`); the comparison of the findings waits for the Word document of the first analysis |

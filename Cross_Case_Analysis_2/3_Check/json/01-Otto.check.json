@@ -1,0 +1,338 @@
+{
+ "case_id": "01-Otto",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Generate and converse"
+   ],
+   "own_phase1": [
+    "Generate and converse"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Generate and converse"
+   ],
+   "reason": "All quoted passages exist, concern ogGPT and carry the value: it writes text, creates images and answers questions. 'Analyze and explain' would need insight on own data as the main output; the 'secure database' is mentioned once and its content is not described.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "prompts for text and image creation"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "Employees can ask ogGPT questions and receive answers"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "In-house"
+   ],
+   "own_phase1": [
+    "In-house"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "In-house"
+   ],
+   "reason": "The company says it created the tool on an external model; the rule counts such builds as in-house. The coder's note is right that the building unit is not named: page 3 speaks of OTTO ('we'), page 4 of the Otto Group. Both readings stay in-house.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 3,
+     "quote": "to create an internal GenAI solution with “ogGPT,”"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "The Otto Group’s own generative AI tool"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Specialists and planners"
+   ],
+   "own_phase1": [
+    "Specialists and planners"
+   ],
+   "verdict": "evidence weak",
+   "recommended": [
+    "Specialists and planners"
+   ],
+   "reason": "The value is the least wrong of the list and I coded the same, but no passage names this group. 'Available to all employees' speaks against any single group. The coder's second quote describes GenAI support for business units in general, not users of ogGPT. A better passage is on the same page: it names ogGPT as infrastructure provided so that AI can take place in the business units. That still does not exclude front-line staff. Keep the low confidence and the flag 'primary not stated', and do not count this value as a finding in the cross-case comparison.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "the heart of our business units"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "providing a secure infrastructure (such as our internal GenAI"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "it is available to all employees"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI drafts or proposes, human decides"
+   ],
+   "own_phase1": [
+    "AI drafts or proposes, human decides"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "AI drafts or proposes, human decides"
+   ],
+   "reason": "ogGPT acts on a prompt and hands the result to the employee. Two modes fit (drafting, and answering questions = AI informs) and the source names no primary one. By rule P4 text and image creation is named first, so drafting stands. The flag 'primary not stated' is missing. That a human decides about the output is inferred, as the coder says; a passage on support for employees should be added.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "prompts for text and image creation"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "supports our employees in their everyday work"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Live at scale"
+   ],
+   "own_phase1": [
+    "Live at scale"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Live at scale"
+   ],
+   "reason": "Open to all employees, used daily, no limit named. The aim to familiarize employees with ogGPT (page 6) concerns adoption, not a rollout limit. The number of users is not reported.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "it is available to all employees"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "The AI processes over 3,000 queries every day"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Complementarity of people and AI"
+   ],
+   "own_phase1": [
+    "Complementarity of people and AI"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Complementarity of people and AI"
+   ],
+   "reason": "The first passage carries the value. The second one gives the aim of GenAI training, not of ogGPT; the page 6 passage directly after the naming of ogGPT is the better second anchor. The flag 'U4 inferred' (rule P2) is arguable, because the source names support for employees and not only a business target. Automation and Innovation are rightly left out: both rest on statements about AI or the GenAI program as a whole.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "supports our employees in their everyday work"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 6,
+     "quote": "motivate them to consistently use AI in their work"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Task level"
+   ],
+   "own_phase1": [
+    "Task level"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Task level"
+   ],
+   "reason": "The sentence follows directly on ogGPT, so a change in work is reported for the case and 'not reported' would ignore it. The depth is not described; the only functions named touch single steps, and no redesigned or coupled process is reported for ogGPT. The value is a minimum and rests on one general sentence by the CIO: keep the low confidence. The coder's anchor stops before the decisive word; the full anchor has exactly 10 words.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 3,
+     "quote": "this was the start of a new way of working"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 6,
+     "quote": "use the tool naturally in their everyday work"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "Tasks shift within roles"
+   ],
+   "own_phase1": [
+    "none reported"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "none reported"
+   ],
+   "reason": "The value rests on two passages, and neither carries it under the rules. (1) 'New way of working' says that people work differently, not that tasks move within a role; the coder writes that the source names no concrete shifted task. C2 asks for 'same job, different tasks', and gaps are not to be filled. (2) The ambassador passage does name additional tasks of over 80 colleagues, but the source calls the program company-wide and never links it to ogGPT; section 5 excludes change that belongs to the company's AI program. The value 'Tasks shift within roles' becomes defensible only if the group decides that the ambassador program belongs to the case. The coder treats the program as part of the case here and under training (C4). My phase 1 file has the same inconsistency: it cites the train-the-trainer passage under C4 but keeps the ambassadors out of C2. New roles is rightly rejected: chief AI officer and chief tech transformation officer belong to the AI strategy and the GenAI transformation of the company.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 3,
+     "quote": "this was the start of a new way of working"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "are also involved in our company-wide GenAI ambassador program"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "best practices and actively channeling business needs"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Governance rules",
+    "Training and enablement",
+    "Data and system foundation"
+   ],
+   "own_phase1": [
+    "Governance rules",
+    "Training and enablement",
+    "Data and system foundation"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Governance rules",
+    "Training and enablement",
+    "Data and system foundation"
+   ],
+   "reason": "Governance: the framework for generative AI stands in the same sentence as ogGPT, and page 3 ties ogGPT itself to the data-protection regulations; that direct passage is missing under C4. Training: prompt training stands in the next sentence and carries the value alone, so the ambassador passage is not needed. Data and system foundation: connectors and the secure database fit the rule (integration for the use case); own infrastructure alone would not. Dedicated AI unit is rightly left out, because the hub is not linked to ogGPT. Dependency on C2: if the group counts the ambassador program to the case, Cross-functional or partner team must be added, because colleagues from different departments feed business needs into development. Calling the program only training would then be too narrow.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "providing clear governance guidelines and a data protection-compliant framework"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 3,
+     "quote": "compliance with our data-protection regulations"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "such as by offering prompt training"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "ogGPT has connectors to the Otto Group’s apps too"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "Over 80 colleagues from different departments"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "trigger_type",
+   "problem": "'strategic pressure' does not rest on a passage about the case. The owner's demand came 'very early on' and concerns AI-based services in all group companies. For ogGPT the source names the opposite of pressure: an innovation boost and a spirit of optimism after ChatGPT appeared.",
+   "correction": "not reported, with the note: trigger named in the source is the spread of ChatGPT and the optimism it created; no list value fits. If the group wants to keep 'strategic pressure', mark it as inferred from the AI program.",
+   "evidence": {
+    "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+    "page": 3,
+    "quote": "We used this spirit of optimism to create"
+   }
+  },
+  {
+   "field": "main_challenge",
+   "problem": "'privacy, regulation and trust' is not reported as a challenge. The passage describes what ogGPT achieved (secure and compliant use). Asked directly about challenges and resistance, the CIO names none and points to a culture of openness.",
+   "correction": "Drop 'privacy, regulation and trust' (it belongs to intended outcome and governance rules). 'employee acceptance and skills' can stay with low confidence, because getting employees used to ogGPT is a stated, unfinished goal; the strict reading is 'none reported'.",
+   "evidence": {
+    "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+    "page": 3,
+    "quote": "This enabled our employees to use GenAI securely and in"
+   }
+  },
+  {
+   "field": "data_basis_origin",
+   "problem": "'own' is inferred. The source mentions a secure database and connectors to group apps, but not whose data the answers use. The value carries no mark of this uncertainty beyond the note.",
+   "correction": "Keep 'own' with the note 'inferred, content of the database not described', or code 'not reported'. The better anchor is the database passage.",
+   "evidence": {
+    "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+    "page": 4,
+    "quote": "based on a secure database"
+   }
+  },
+  {
+   "field": "intended_outcome",
+   "problem": "Value acceptable, but the first quote states the aim of the GenAI training. The aim of ogGPT itself, secure and compliant use for all employees, appears only as a note without evidence.",
+   "correction": "Keep 'employee productivity' and add the page 3 passage as evidence for the second aim.",
+   "evidence": {
+    "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+    "page": 3,
+    "quote": "This enabled our employees to use GenAI securely and in"
+   }
+  },
+  {
+   "field": "other_applications",
+   "problem": "Incomplete: the first two AI applications (product recommendation tool and dynamic pricing, first bought from third parties) and the AI bots in development for customer and partner communication are missing. Minor.",
+   "correction": "Add 'dynamic product pricing', 'product recommendation' and 'bots for customer and partner communication (in development)'.",
+   "evidence": {
+    "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+    "page": 3,
+    "quote": "product-pricing tool using machine learning"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "before: 'It only says that OTTO had worked with AI for over ten years and that ChatGPT made AI tangible for non-experts (p. 3).'",
+   "problem": "Incomplete. The next sentences give the purpose of ogGPT: it enabled employees to use GenAI securely and in line with the data-protection regulations. The story mentions this purpose nowhere.",
+   "correction": "Add to 'before' or 'ai': ogGPT was created so that employees could use GenAI securely and in compliance with the company's data-protection regulations (p. 3)."
+  },
+  {
+   "text": "notable: 'Adoption is steered by expectation instead of measured benefit: from use at least once a week to natural use in everyday work (p. 6).'",
+   "problem": "The source reports weekly use as what employees did at the start, not as an expectation. Only today's natural use is an expectation. 'Instead of measured benefit' is the coder's interpretation.",
+   "correction": "At the start employees used ogGPT at least once a week; today the company expects them to use it naturally in their everyday work. Productivity gains cannot be shown yet (p. 6)."
+  },
+  {
+   "text": "after: 'a program with over 80 ambassadors from different departments (p. 5)'",
+   "problem": "The figure is right, and the sentence says 'around GenAI use'. It omits what the ambassadors do and that the source calls the program company-wide, which matters for C2 and C4.",
+   "correction": "Add: company-wide program; ambassadors build expertise, share best practices and channel business needs into the development group (p. 5)."
+  }
+ ],
+ "missed": [
+  "p. 5: business units also receive standardized tools for developing custom GenAI applications, so departments can build their own solutions. The coder quotes the words but does not evaluate them. Stated for GenAI in general.",
+  "p. 5: the ambassadors channel business needs into the development group. This is a feedback link between departments and development, not only training. The coder reduces it to 'passing on needs' (C2) and 'coded as training' (C4).",
+  "p. 5: several mandatory AI training courses and workshops with all managers, begun a few years ago. AI program, not ogGPT, but useful context for training and enablement.",
+  "p. 5: AI applications must be developed continuously, and this must be reflected in budget and organization. A statement on organizational change at program level.",
+  "p. 5: the 'Pushing AI' program also coordinates strategic partnerships with other companies and universities. Program level.",
+  "p. 4 and p. 6: OTTO reports effects for other applications (efficiency gains in software development, relief of call center agents, revenue growth in the Advertising Services Division). For ogGPT it reports none. This contrast is missing under reported impact."
+ ]
+}

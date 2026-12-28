@@ -1,0 +1,468 @@
+{
+  "case_id": "03-Sams-Club",
+  "company": "Sam's Club (Walmart Inc.)",
+  "use_case": "AI exit technology – computer-vision receipt verification",
+  "main_application": "Computer vision at the store exit that identifies the items in a cart and matches them with the payment, replacing the manual receipt check",
+  "other_applications": [
+    "Scan & Go mobile self-scanning and payment (since 2016; the exit technology is described as extending it)",
+    "Automated digital cake ordering system",
+    "AI-powered 'Did You Forget' prompt in the shopper app",
+    "Employee apps such as 'Own Your Inventory' (inventory actions and reports from the scanning tower)"
+  ],
+  "sources": [
+    {
+      "key": "Chain Store Age (2024)",
+      "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+      "type": "TP",
+      "independent": false,
+      "date": "2024-04-30",
+      "note": "Author Dan Berthiaume. Repeats Co: facts, figures and quote are attributed to Sam's Club; no own investigation visible."
+    },
+    {
+      "key": "Silverstein (2024)",
+      "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+      "type": "TP",
+      "independent": false,
+      "date": "2024-05-02",
+      "note": "Retail Dive, first published on Grocery Dive. Repeats Co: reports the company announcement; no own investigation visible."
+    }
+  ],
+  "dimensions": {
+    "T1": {
+      "value": [
+        "Recognize"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "vision to identify the items in people’s shopping carts",
+          "says": "Computer vision identifies the items and matches them with payments"
+        },
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "captures images of carts and verifies",
+          "says": "The system captures cart images and verifies payment for all items"
+        }
+      ],
+      "rationale": "The AI detects the items in the cart and matches them with the payment record. The main output is a detection and classification result.",
+      "alternative": "Act physically: rejected, no source describes the AI controlling hardware such as gates.",
+      "flags": []
+    },
+    "T2": {
+      "value": [
+        "In-house"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "in-house-developed computer vision and digital technology",
+          "says": "The technology was developed in-house"
+        },
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "Sam’s Club developed the equipment",
+          "says": "The retailer is named as developer"
+        }
+      ],
+      "rationale": "Both sources name Sam's Club as developer; no vendor or partner is mentioned.",
+      "alternative": "Co-development: rejected, no partner is named.",
+      "flags": []
+    },
+    "U1": {
+      "value": [
+        "Customers"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 1,
+          "quote": "walk out without needing to show proof to an employee",
+          "says": "About half of customers at equipped locations leave without an employee check (C, 2024)"
+        },
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "half of shoppers are experiencing friction-free exit",
+          "says": "More than half of shoppers at equipped stores exit friction-free (C, 2024)"
+        },
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "deploy this member experience technology at scale",
+          "says": "The company presents it as a technology for members"
+        }
+      ],
+      "rationale": "The shopper passes the system at the exit and receives its result directly by leaving without a receipt check. The sources describe no staff member who works with the output.",
+      "alternative": "Front-line staff: door staff are relieved of the check, but no source says they receive or act on the AI result. No direct user: rejected, because the shopper experiences the result directly.",
+      "flags": [
+        "primary not stated"
+      ]
+    },
+    "U2": {
+      "value": [
+        "AI acts without review"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 1,
+          "quote": "walk out without needing to show proof to an employee",
+          "says": "About half of customers at equipped locations leave without an employee check (C, 2024)"
+        },
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "captures images of carts and verifies",
+          "says": "The system captures cart images and verifies payment for all items"
+        }
+      ],
+      "rationale": "The AI verifies the payment itself, and for about half of the customers the result takes effect without an employee checking it. This is the mode the technology is described with.",
+      "alternative": "AI acts, human supervises or overrides: plausible, because the other half of the customers apparently still meet some check, but the sources describe neither supervision, override nor what staff do when the AI cannot clear a cart.",
+      "flags": []
+    },
+    "U3": {
+      "value": [
+        "Partial rollout"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "to about 120 of its almost 600 locations",
+          "says": "Rolled out to about a fifth of locations since January 2024"
+        },
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "more than 120 stores, or over 20% of its total",
+          "says": "More than 120 stores, over 20% of the fleet, since January 2024"
+        },
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "rest of its stores by the end of the year",
+          "says": "Intended chain-wide rollout by the end of 2024 (announced, not reported as done)"
+        }
+      ],
+      "rationale": "In use at about 120 of almost 600 stores, with a decision to roll out to all. The named limit makes it a partial rollout.",
+      "alternative": "Live at scale: rejected; the company speaks of 'at scale', but only a fifth of the stores is equipped and the chain-wide rollout is only announced.",
+      "flags": [
+        "state as of 2024-05-02"
+      ]
+    },
+    "U4": {
+      "value": [
+        "Automation"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 1,
+          "quote": "automated receipt-verification technology at exits",
+          "says": "The receipt check is automated"
+        },
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "top complaint from shoppers",
+          "says": "Developed to address waiting in line to present a paper receipt to a worker"
+        }
+      ],
+      "rationale": "The sources name a customer experience target (quicker, easier exit). Under P2 the value logic follows what the AI does: it takes over the receipt check from staff.",
+      "alternative": "Complementarity of people and AI: the freed workers can help shoppers, but the sources report this as a side benefit, not as the goal. Innovation: 'revolutionizing the checkout experience' is promotional wording; no new service or business model is described.",
+      "flags": [
+        "U4 inferred"
+      ]
+    },
+    "C1": {
+      "value": [
+        "Process level"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "free workers who otherwise might be stationed at the door",
+          "says": "Company says the systems free door staff from checking carts so that they can help people as they shop"
+        },
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 1,
+          "quote": "walk out without needing to show proof to an employee",
+          "says": "About half of customers at equipped locations leave without an employee check (C, 2024)"
+        },
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 1,
+          "quote": "streamlining the process of exiting its stores",
+          "says": "The exit process itself is named as what changes"
+        }
+      ],
+      "rationale": "The customer interface at the exit is redesigned: the check moves from a worker with a paper receipt to an automated verification, and staff work around it changes. Under P9 this is process level, customer interface.",
+      "alternative": "Task level: one step (the receipt check) in an otherwise unchanged store visit; rejected because the exit process is redesigned for customers and staff. Offering and business model: rejected, not presented as a new service or revenue stream.",
+      "flags": [
+        "C1 boundary",
+        "same passage as C2"
+      ]
+    },
+    "C2": {
+      "value": [
+        "Tasks shift within roles"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "free workers who otherwise might be stationed at the door",
+          "says": "Company says the systems free door staff from checking carts so that they can help people as they shop"
+        }
+      ],
+      "rationale": "Staff who would examine carts at the door can instead help people as they shop: different tasks, with no new job named. Work of door staff changes most. The statement is general, comes from the company and has no numbers.",
+      "alternative": "Redeployment and reskilling: rejected, no move to another role and no retraining is mentioned. None reported: rejected, as the company states the effect of the installed systems in the present tense.",
+      "flags": [
+        "same passage as C1"
+      ]
+    },
+    "C4": {
+      "value": [
+        "none reported"
+      ],
+      "confidence": "medium",
+      "evidence": [],
+      "rationale": "Both PDFs were read completely. They mention no AI unit, partner team, rules, training, data work or changed KPIs for the case. 'Our team' in the Garner quote is unspecified.",
+      "alternative": "Data and system foundation: the AI improves with exit transaction data as the rollout goes on, but this is refinement of the AI itself, not data integration or system work set up for the case.",
+      "flags": []
+    }
+  },
+  "profile": {
+    "data_basis_origin": {
+      "value": [
+        "own"
+      ],
+      "note": "Cart images, payments and exit transactions from its own stores. Origin of the initial training data is not reported.",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "captures images of carts and verifies",
+          "says": "The system captures cart images and verifies payment for all items"
+        },
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "thousands of exit transactions at multiple locations",
+          "says": "The AI learns from exit transactions"
+        }
+      ]
+    },
+    "genai": {
+      "value": [
+        "no"
+      ],
+      "note": "Technique named: computer vision, combined with unspecified 'digital technology'. No generative model is mentioned; no source rules it out explicitly. No vendor or partner is named.",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "vision to identify the items in people’s shopping carts",
+          "says": "Computer vision identifies the items and matches them with payments"
+        }
+      ]
+    },
+    "segment": {
+      "value": [
+        "Warehouse club"
+      ],
+      "note": "Division of Walmart Inc., general merchandise and groceries.",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "The warehouse club retailer, a division of Walmart Inc.",
+          "says": "Segment and parent company"
+        }
+      ]
+    },
+    "country": {
+      "value": [
+        "US"
+      ],
+      "note": "Nearly 600 stores in the U.S. and Puerto Rico.",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "nearly 600 stores in the U.S. and Puerto Rico",
+          "says": "Main market"
+        }
+      ]
+    },
+    "trigger_type": {
+      "value": [
+        "customer experience gap"
+      ],
+      "note": "Waiting in line to show a paper receipt is described as a top complaint. Loss prevention is not named as a trigger.",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "top complaint from shoppers",
+          "says": "Developed to address waiting in line to present a paper receipt to a worker"
+        }
+      ]
+    },
+    "intended_outcome": {
+      "value": [
+        "customer engagement and experience"
+      ],
+      "note": "Quicker and easier exit. Freed staff time is mentioned as an additional benefit, not as the aim.",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 1,
+          "quote": "to make it quicker and easier for shoppers to",
+          "says": "Aim: quicker and easier exit"
+        }
+      ]
+    },
+    "reported_impact": {
+      "value": [
+        "customer engagement and experience"
+      ],
+      "note": "Main KPI: exit 23% faster (C, 2024-04-30, via TP). About half / more than half of shoppers leave without a manual check (C, 2024). Higher member satisfaction is claimed without a figure (C). conflict: 23% applies to all shoppers compared with before (Silverstein) / to friction-free shoppers compared with traditional verification (Chain Store Age), chosen: none, both reported because neither source is independent.",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "leave 23% faster than they were before",
+          "says": "All shoppers at equipped stores leave 23% faster than before installation (C, 2024)"
+        },
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "leaving the store 23% faster",
+          "says": "Friction-free shoppers leave 23% faster than customers with traditional receipt verification (C, 2024)"
+        },
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "half of shoppers are experiencing friction-free exit",
+          "says": "More than half of shoppers at equipped stores exit friction-free (C, 2024)"
+        }
+      ]
+    },
+    "main_challenge": {
+      "value": [
+        "none reported"
+      ],
+      "note": "No difficulties, error rates, privacy or employee concerns are mentioned.",
+      "evidence": []
+    },
+    "independent_sources": {
+      "value": [
+        "0"
+      ],
+      "note": "Two trade-press articles; both repeat company statements for the content used here.",
+      "evidence": []
+    },
+    "scale_outlook": {
+      "value": [
+        "about 120 of almost 600 stores; start January 2024"
+      ],
+      "note": "Announced: all stores by the end of 2024, further refinement of the technology with more transaction data. Whether this happened is not covered by the sources.",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "to about 120 of its almost 600 locations",
+          "says": "Rolled out to about a fifth of locations since January 2024"
+        },
+        {
+          "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+          "page": 2,
+          "quote": "more than 120 stores, or over 20% of its total",
+          "says": "More than 120 stores, over 20% of the fleet, since January 2024"
+        },
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "rest of its stores by the end of the year",
+          "says": "Intended chain-wide rollout by the end of 2024 (announced, not reported as done)"
+        }
+      ]
+    },
+    "customer_role": {
+      "value": [
+        "unchanged or no customer part"
+      ],
+      "note": "Closest value: the customer takes over no task from staff and customizes nothing. One step falls away for about half of the shoppers (showing the receipt); no listed value covers this. Self-scanning belongs to Scan & Go, not to this case.",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 1,
+          "quote": "walk out without needing to show proof to an employee",
+          "says": "About half of customers at equipped locations leave without an employee check (C, 2024)"
+        }
+      ]
+    },
+    "workforce_effect": {
+      "value": [
+        "kept, staff redeployed"
+      ],
+      "note": "Low confidence. The company says freed door staff can help shoppers instead; no numbers on jobs, hires or hours, and no explicit statement that jobs are kept.",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "free workers who otherwise might be stationed at the door",
+          "says": "Company says the systems free door staff from checking carts so that they can help people as they shop"
+        }
+      ]
+    },
+    "direction_of_work_change": {
+      "value": [
+        "toward judgment, empathy and advice"
+      ],
+      "note": "From checking carts at the door to helping customers while they shop (company statement).",
+      "evidence": [
+        {
+          "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+          "page": 2,
+          "quote": "free workers who otherwise might be stationed at the door",
+          "says": "Company says the systems free door staff from checking carts so that they can help people as they shop"
+        }
+      ]
+    }
+  },
+  "story": {
+    "before": "Shoppers waited in line at the exit to present a paper receipt to a worker, who examined the cart. The company calls this a top complaint (Silverstein 2024, p. 2). Scan & Go had let shoppers skip the checkout line since 2016 (Chain Store Age 2024, p. 2).",
+    "ai": "In-house computer vision in the exit area captures images of carts, identifies the items and matches them with the payment, whether made at a register or via Scan & Go. Shoppers simply pass through; no staff user of the output is described.",
+    "after": "About half of the customers at equipped stores leave without showing proof of payment to an employee. According to the company, this frees workers from the door to help people as they shop. The sources leave open how the other half is checked, who handles mismatches, how many staff are affected, whether anyone was trained and whether working hours changed. No change in structures or responsibilities is reported. As of May 2024, about 120 of almost 600 stores were equipped; the remaining rollout was only announced.",
+    "result": "The company reports a 23% faster exit and higher member satisfaction, the latter without a figure. Both trade articles repeat company statements and relate the 23% to different groups. No independent evaluation, cost figure, error rate or effect on theft is given."
+  },
+  "notable": [
+    "The case extends an earlier digital step: Scan & Go removed the checkout line, while the exit check remained manual until the AI (sequence of automation along the customer journey).",
+    "The company combines rollout and learning: the AI is refined with transaction data from a growing number of stores.",
+    "The chief product officer speaks for the technology and frames it as member experience, not as loss prevention or labor saving.",
+    "The staff side appears in one sentence of one article; the other article does not mention any effect of the exit technology on staff."
+  ],
+  "questions": [
+    "U1: does a shopper who passes an automated check count as receiving the output, or is this 'No direct user'? The rules do not say.",
+    "U2: about half of the customers are cleared without staff. The rules do not say how to code a case where the AI acts alone only for part of the transactions.",
+    "Customer role has no value for 'a customer step falls away'.",
+    "Workforce effect and C2 rest on the same single company sentence; 'kept' is implied, not stated.",
+    "Independence: both sources are trade press without company authorship, but all their relevant statements repeat the company; coded as not independent."
+  ]
+}

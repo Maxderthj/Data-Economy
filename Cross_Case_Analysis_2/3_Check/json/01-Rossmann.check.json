@@ -1,0 +1,350 @@
+{
+ "case_id": "01-Rossmann",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Generate and converse"
+   ],
+   "own_phase1": [
+    "Generate and converse"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Generate and converse"
+   ],
+   "reason": "Both quotes exist and concern the main application. Conversation on the knowledge articles is the main output of the voice agent (2026) and of the store chatbot (2024). Recognize covers only a step of the app. Note for U2: the coder rejects routing here as a side step but builds U2 on it.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "führe auf dieser Basis eine natürliche Konversation"
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 3,
+     "quote": "automatisch den passenden Wissensartikel finden"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "Vendor product"
+   ],
+   "own_phase1": [
+    "Vendor product"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Vendor product"
+   ],
+   "reason": "All three quotes exist in context. The two sources describe different states, so P8 (latest state) decides. The flag wording mixes P6 and P8: this is not a source conflict but an earlier and a later state, so the P8 flag alone is enough. The value depends on the group meaning the 2026 application; for the 2024 chatbot alone it would be In-house.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "auf Basis von ServiceNow Retail Service Management (RSM)"
+    },
+    {
+     "pdf": "01_ki-bei-rossmann.pdf",
+     "page": 2,
+     "quote": "Auch einen Chatbot für die Filialen hat ROSSMANN bereits programmiert"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Front-line staff"
+   ],
+   "own_phase1": [
+    "Front-line staff"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Front-line staff"
+   ],
+   "reason": "Quotes exist and support the value. Store employees are the users in both states, and the human service agents who receive the cases also belong to front-line staff.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "Filialmitarbeiter melden Probleme jetzt in Sekunden statt in Minuten"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI acts without review"
+   ],
+   "own_phase1": [
+    "AI acts without review"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "AI acts without review"
+   ],
+   "reason": "Same value as in my phase 1, but two readings stay open and they lie at opposite ends of an ordinal scale. For AI acts without review: the routing clause in section 6, no reported check of the running output, and a passage the coder missed that says the agents execute the steps (B p. 4). For AI informs: the fixed main application is the knowledge base, and there the AI finds the article and tells the employee, who then acts (B p. 3, A p. 2). The coder is not consistent: T1 rejects recognition and routing as a side step of the main application, while U2 rests on exactly this routing. The quote 'dass das System eigenständig Probleme löst' follows 'Letztlich geht es darum' and states an aim, not a result. How many cases the AI closes alone is not reported. I lean to the coder's value because P8 takes the 2026 state; the group should decide whether the routing belongs to the main application.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "führten sie aus - je nach Anwendungsfall sequenziell oder parallel"
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "Weiterleitung vollständig aufbereiteter Fälle an menschliche Servicekräfte"
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 3,
+     "quote": "automatisch den passenden Wissensartikel finden"
+    },
+    {
+     "pdf": "01_ki-bei-rossmann.pdf",
+     "page": 2,
+     "quote": "per Text- oder Sprachbefehl in Sekundenschnelle abrufbar"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Partial rollout"
+   ],
+   "own_phase1": [
+    "Partial rollout"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Partial rollout"
+   ],
+   "reason": "Quotes exist. The source names a country limit (Germany first, Switzerland and Spain to follow) and a voice agent still in rollout; P1 treats a named limit as partial rollout. Live at scale stays the second reading, because the app has already replaced phone support in the main market. 'Die Lösung' on p. 4 follows a paragraph on the voice agent, so the country rollout could refer to the voice agent only; the value holds either way under P1, as no other country is reported as live.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "Nachdem der Rollout zunächst in Deutschland erfolgt ist"
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 3,
+     "quote": "AI Voice Agent, der sich gerade im Rollout befindet"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "own_phase1": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "reason": "Quotes exist. Automation is explicit (AI agents take over support to relieve service staff). Complementarity rests on a conditional statement (staff 'could' have more time for customer contact); this is enough, because U4 codes goals and not effects. Innovation is rightly rejected.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 1,
+     "quote": "Um Servicemitarbeiter zu entlasten, übernehmen KI-Agenten"
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 4,
+     "quote": "entlastet und könnten mehr Zeit für den direkten Kundenkontakt"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Process level"
+   ],
+   "own_phase1": [
+    "Process level"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Process level"
+   ],
+   "reason": "The passage on the replaced phone support carries the value: new channel, new sequence, intake and preparation by the AI before a person sees the case. Internal integration (one ServiceNow platform for store support, ITSM and HR) is the lower level. The coder names the type of process change as the rule demands.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "hat den telefonbasierten Filial-Support durch eine agentische"
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 2,
+     "quote": "Weiterleitung vollständig aufbereiteter Fälle an menschliche Servicekräfte"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "Tasks shift within roles",
+    "New roles"
+   ],
+   "own_phase1": [
+    "Tasks shift within roles",
+    "New roles"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Tasks shift within roles",
+    "New roles"
+   ],
+   "reason": "New roles is well supported by the three knowledge managers; section 6 lists AI trainer as a type of new role, so the section 5 rule on work on the AI itself does not remove them. Context engineers were 'eingesetzt'; that this is a new role is not said, and the coder states this. Tasks shift is the weaker value: the article review was a 14-day one-off, and the change for support staff is read from the replaced channel. The passage on p. 1 (AI agents take over support to relieve service staff) supports it more directly than the coder's quotes and should be added.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 3,
+     "quote": "drei sogenannte Wissensmanager, die sich ausschließlich darum kümmern"
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 1,
+     "quote": "Um Servicemitarbeiter zu entlasten, übernehmen KI-Agenten"
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "von den Mitarbeitern im Filial-Support überprüft und gezielt optimiert"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Data and system foundation"
+   ],
+   "own_phase1": [
+    "Data and system foundation"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Data and system foundation"
+   ],
+   "reason": "All three quotes exist and carry the value. The closest open point is Cross-functional or partner team: section 6 defines it as people from several functions working on the use case, and p. 5 shows the IT director's team, context engineers and support staff working on the articles. I agree with leaving it out, because the source describes consecutive contributions, no team that was set up, and does not say that store support is a function outside IT. The one-off review of AI-written articles is a check of AI output, but no rule is reported. The 2024 AI team and prompt training are company-wide. The three knowledge managers should be named here as well, as standing data quality work for the application.",
+   "evidence": [
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "musste Rossmann die Datenbasis deutlich verbessern"
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 5,
+     "quote": "rund 3.000 Tickets aus dem alten Matrix-System"
+    },
+    {
+     "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+     "page": 3,
+     "quote": "Wissensmanager, die sich ausschließlich darum kümmern"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "trigger_type",
+   "problem": "'manual effort' is inferred; the coder's own note says that no source names a trigger. The quoted passage states an aim and belongs to the intended outcome. Section 3 says not to fill gaps.",
+   "correction": "not reported. If the group accepts an inferred trigger, flag it and use the passage on relieving service staff (p. 1) instead of the aim on p. 2.",
+   "evidence": {
+    "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+    "page": 1,
+    "quote": "Um Servicemitarbeiter zu entlasten, übernehmen KI-Agenten"
+   }
+  },
+  {
+   "field": "independent_sources",
+   "problem": "The field from section 7 is missing in the profile. The sources list shows two independent texts, but one of them does not concern the main application.",
+   "correction": "2 in the folder, of which 1 (Bremmer 2026) covers the main application; its effects and figures rest on company statements or are unattributed. Retail-News covers only Chat with your Data.",
+   "evidence": {
+    "pdf": "03_ROSSMANN erleichtert Datenanalysen mit KI-gestützter Abfrageplattform.pdf",
+    "page": 3,
+    "quote": "Die Anwendung arbeitet ausschließlich mit operativen Logistikinformationen"
+   }
+  },
+  {
+   "field": "reported_impact",
+   "problem": "'Seconds instead of minutes' is marked (C). The article states it in its own introduction without naming a source; it is not attributed to the company.",
+   "correction": "Mark it as TP, unattributed (CIO.de, 2026-05-26), no measured value. The hit rates of 54, 94 and about 95 percent are correctly marked (C).",
+   "evidence": {
+    "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+    "page": 2,
+    "quote": "Das Resultat: Filialmitarbeiter melden Probleme jetzt in Sekunden"
+   }
+  },
+  {
+   "field": "sources (note on Bremmer 2026)",
+   "problem": "'All figures and effects are company statements' goes too far: the time saving and the end-to-end handling are stated in the journalist's own voice, without attribution. Type TP and independent = true are correct.",
+   "correction": "Write: hit rates, plans and aims are statements of the managing director; the time saving on p. 2 has no named source.",
+   "evidence": {
+    "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+    "page": 2,
+    "quote": "Das Resultat: Filialmitarbeiter melden Probleme jetzt in Sekunden"
+   }
+  },
+  {
+   "field": "genai",
+   "problem": "The value is right, but the quote on several agents does not show generative AI.",
+   "correction": "Use the passage on AI-written knowledge articles, or the voice agent's natural conversation (p. 4).",
+   "evidence": {
+    "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+    "page": 5,
+    "quote": "setzten dann KI ein, um daraus strukturierte Wissensartikel zu erstellen"
+   }
+  },
+  {
+   "field": "country",
+   "problem": "The value is right, but the evidence list is empty although the source has a passage.",
+   "correction": "Add the passage.",
+   "evidence": {
+    "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+    "page": 2,
+    "quote": "in über 2.340 Rossmann-Filialen in Deutschland"
+   }
+  },
+  {
+   "field": "scale_outlook",
+   "problem": "The announced change for people is missing: technology skills for the business units through learning paths, upskilling and reskilling. Section 5 sends announced change to this field. For ITSM and HR only a first phase went live, which the note leaves out.",
+   "correction": "Add: planned upskilling and reskilling (company-wide, C, 2026-05-26); 'first phase' of ITSM and HR live since end of February 2026; RSO is a task management for store managers.",
+   "evidence": {
+    "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+    "page": 6,
+    "quote": "Möglichkeiten wie Upskilling, Reskilling oder Events sollen Mitarbeiter"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "Both come from the company's IT and HR director via CIO.de (May 2026)",
+   "problem": "Only the hit rates are attributed to Metzner (p. 4 and 5). The time saving (p. 2) is stated by the article itself without a source.",
+   "correction": "The hit rates come from the company's IT and HR director; the time saving is stated by CIO.de without a source. Neither was measured independently."
+  },
+  {
+   "text": "The jump in accuracy came from work on content and knowledge, not from a new model (field notable)",
+   "problem": "'Not from a new model' is not in the source. It names a better data basis, optimized descriptions and rework as the reasons and says nothing about the model.",
+   "correction": "The company attributes the jump in accuracy to a better data basis, reworked descriptions and targeted rework (p. 5)."
+  },
+  {
+   "text": "A voice agent, still in rollout, identifies the concern, finds the knowledge article and converses",
+   "problem": "Minor: the source gives recognizing the concern and finding the article as what the agent is meant to do ('soll', p. 3).",
+   "correction": "A voice agent, still in rollout, is meant to identify the concern and find the matching knowledge article, and holds a natural conversation on this basis."
+  }
+ ],
+ "missed": [
+  "B p. 4: the agents split tasks into steps, coordinate them and carry them out. This is the most direct passage on the AI's autonomy (U2) and is not used.",
+  "B p. 3: the aim is one central voice agent instead of many single agents, that is one entry point for support. This is a design choice about how support is organized (C1).",
+  "B p. 2: management wants to redefine what it means to be a service provider for store staff. The coder uses it only as a rejected alternative in U4; it is the leading idea behind the change of the support function (C1, story).",
+  "B p. 5: helping users to phrase better requests has limits in practice, so the agent has to resolve ambiguity itself. The system adapts to the staff instead of training the staff; relevant for the missing training code in C4.",
+  "B p. 6: planned upskilling and reskilling of the business units through HR development and learning paths. Announced and company-wide, so not C2 or C4, but it belongs in scale and outlook.",
+  "B p. 2: the planned RSO module is a task management for store managers; it would extend the change from support to the managers' own work.",
+  "A p. 2: the company says final decisions stay with people and not with the AI. Company-wide and from 2024, but it contrasts with 'AI acts without review' and should be mentioned under U2.",
+  "B p. 4: Rossmann deliberately started small and internally to learn which skills, data and interfaces are needed; the coder notes it only under notable, not as the way the implementation was organized."
+ ]
+}

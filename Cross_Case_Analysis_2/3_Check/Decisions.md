@@ -16,4 +16,4 @@ Decided by the person who commissioned this analysis, on the basis of `Disputed_
 | 2026-12-28 | C2 | "none reported" in 7 of 20 cases, above the group's threshold of 5: C2 moves to the case profile. It is shown with its counts and described case by case, but not crossed with other dimensions |
 | 2026-12-28 | Personal sample | 5 undisputed values, drawn at random, checked while the analysis is running (`Personal_sample.md`) |
 
-All decisions follow the recommended reading. 12 of 180 values change against the first blind coding (list at the end of `Disputed_values.md`).
+All decisions follow the reading recommended in `Disputed_values.md` (the adjudicator). The column "recommended" in `Agreement.md` is the earlier recommendation of the checker of the single case and differs from it in some values. 12 of 180 values change against the first blind coding (list at the end of `Disputed_values.md`).

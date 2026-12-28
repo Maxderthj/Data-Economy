@@ -1,0 +1,301 @@
+{
+ "case_id": "04-bonprix",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Predict"
+   ],
+   "own_phase1": [
+    "Predict"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Predict"
+   ],
+   "reason": "All three quotes stand and concern Size Advice. Section 6 names size as an estimate, and it codes predict when a person or a fixed rule turns the forecast into a decision: here a reliability threshold and then the customer. 'Recommend and optimize' rests only on the word recommendation.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "capable of making accurate size predictions"
+    },
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 1,
+     "quote": "Ist die Prognose verlässlich?",
+     "image_only": true
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "In-house"
+   ],
+   "own_phase1": [
+    "In-house"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "In-house"
+   ],
+   "reason": "Both quotes stand. The company and both trade texts say own staff built it; no vendor or partner appears in any PDF.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "by a team of AI experts and programmers at bonprix"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Customers"
+   ],
+   "own_phase1": [
+    "Customers"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Customers"
+   ],
+   "reason": "Both quotes stand; web shop and app show the size directly to the customer.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 1,
+     "quote": "recommends a suitable size to existing customers"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI drafts or proposes, human decides"
+   ],
+   "own_phase1": [
+    "AI drafts or proposes, human decides"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "AI drafts or proposes, human decides"
+   ],
+   "reason": "The quotes stand; the infographic line was checked by eye and reads as quoted. The AI proposes a size and the customer orders. The coder rightly marks the customer's free choice as implied. The value depends on counting the customer as the human who decides, which the rules do not settle; it should be handled alike in all customer-facing cases.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 1,
+     "quote": "Passende Größe wird vorgeschlagen",
+     "image_only": true
+    },
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 1,
+     "quote": "designed to help Bonprix customers order the correct clothing size"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Partial rollout"
+   ],
+   "own_phase1": [
+    "Partial rollout"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Partial rollout"
+   ],
+   "reason": "The quotes stand. The finished rollout in Germany speaks for live at scale, but the rules make any named limit on market, range or users a partial rollout, and all three are named. The coder uses the 16-country comparison and the women's outerwear limit in the rationale without quoting them; the passages below supply both.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 4,
+     "quote": "With online shops in 16 European countries"
+    },
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 2,
+     "quote": "a new tool for determining sizes in women's outerwear"
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "for all existing customers in October 2025"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Hyper-personalization"
+   ],
+   "own_phase1": [
+    "Hyper-personalization"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Hyper-personalization"
+   ],
+   "reason": "Both quotes stand; the company itself names personalisation as the strategic focus. Innovation fails because 'new standard' describes the feature, not a new service or business model named as a goal. No source names taking over staff work as a goal, so automation fails too.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 3,
+     "quote": "strategic focus on data-driven personalisation"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "No direct work change"
+   ],
+   "own_phase1": [
+    "No direct work change"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "No direct work change"
+   ],
+   "reason": "Two readings are about equally defensible. For the value: the flow is shown from search to proposed size, no employee appears in it, and the tool is new. Against it: section 5 also requires that the AI does something nobody did before. No source says so, and the coder's own story states that the earlier way of finding a size is not described. Section 5 sends every case that fails the strict rule to 'not reported'. In addition, Weyermann ties the feature to returns processes that need personnel; the coder calls this general, but the last sentence names bonprix (unsourced, and it reports no changed work). I keep the value narrowly, because the newness of the tool is sourced and no reading supports a higher level. The group should settle whether 'nobody did before' needs a passage and apply that to all customer-facing cases.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 2,
+     "quote": "has introduced a new tool for determining sizes"
+    },
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 1,
+     "quote": "Kundin sucht Artikel",
+     "image_only": true
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 3,
+     "quote": "tie up personnel resources in quality control and product preparation"
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 3,
+     "quote": "AI-powered sizing advice at bonprix helps optimize these processes"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "none reported"
+   ],
+   "own_phase1": [
+    "none reported"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "none reported"
+   ],
+   "reason": "I found no passage on tasks, positions, retraining or new roles in any PDF, including the images. Flag (n/a?) is right under P3 as long as C1 stays 'No direct work change'; if C1 becomes 'not reported', the flag goes.",
+   "evidence": []
+  },
+  "C4": {
+   "coder": [
+    "Dedicated AI unit"
+   ],
+   "own_phase1": [
+    "Dedicated AI unit"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "none reported"
+   ],
+   "reason": "Both quotes stand, and I ticked the same value in phase 1, but on rereading the rules I lean the other way. Section 5 sends work on the AI (building, retraining) to C4 only 'if the sources describe it as set up for the case, otherwise to the profile', excludes the company's AI program in general, and lets C4 count only reported change. Here the unit is visible through one job title, no source says when or for what it was set up, and the development team is already recorded in T2 ('who built it is T2'). 'Specialized' is the trade writer's word; the press release says only 'a team of AI experts and programmers'. For the coder's value: section 6 defines the unit simply as a team whose main job is AI, and such a team built this feature. The coder raises the same doubt in the questions. Needs one decision for all in-house cases. The other enablers are rightly not ticked.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "Domain Lead AI & Data Science Services at bonprix"
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "by a team of AI experts and programmers at bonprix"
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 3,
+     "quote": "by a specialized team of programmers and artificial intelligence experts"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "customer_role",
+   "problem": "Value 'unchanged or no customer part' is weakly supported. The case has a customer part, and the rules reserve 'unchanged' for sources that say the role does not change. The quoted sentence contrasts bonprix with other size tools, not with its own earlier process, as the coder's note admits. Arguable, not a plain error.",
+   "correction": "not reported (keep the note that customers have no input task)",
+   "evidence": {
+    "pdf": "Bonprix_1.pdf",
+    "page": 1,
+    "quote": "Many solutions require customers to actively provide data"
+   }
+  },
+  {
+   "field": "reported_impact (note)",
+   "problem": "The note says the period is not given. The press release dates the effect to the time since the rollout. Baseline, absolute rate and comparison group are indeed missing.",
+   "correction": "Period: since the rollout in October 2025, as reported on 2026-03-12; baseline, absolute rate and comparison group not given.",
+   "evidence": {
+    "pdf": "Bonprix_1.pdf",
+    "page": 1,
+    "quote": "Since the rollout in October 2025, bonprix has been able"
+   }
+  },
+  {
+   "field": "reported_impact (note)",
+   "problem": "The range is given as 'women's outerwear' without explanation, which reads like coats and jackets. The fact box says 'DOB', and the article image shows a dress, trousers and a jacket under 'DOB-Sortiment'; the press release introduces the feature for women's clothing.",
+   "correction": "Add: 'women's outerwear' translates DOB, that is women's clothing such as dresses, trousers and jackets, without lingerie and swimwear.",
+   "evidence": {
+    "pdf": "Bonprix_3.pdf",
+    "page": 4,
+    "quote": "Reduction of > 2 percentage points in DOB"
+   }
+  },
+  {
+   "field": "scale_outlook",
+   "problem": "The value says 'who meet the criteria' but the profile never lists them, and the story names only two (several orders, personalised cookies).",
+   "correction": "Add: maintain their sizes, buy mainly for themselves (bonprix 2026, p. 2); logged in (Weyermann 2026, p. 3).",
+   "evidence": {
+    "pdf": "Bonprix_1.pdf",
+    "page": 2,
+    "quote": "maintain their sizes, purchase items primarily for themselves"
+   }
+  },
+  {
+   "field": "sources: Weyermann (2026), note",
+   "problem": "'Repeats Co for all facts and figures' is not exact. The text adds implementation details that are not in the press release (fabric elasticity as input, login as a condition), without naming a source. Type TP and 'not independent' remain right.",
+   "correction": "Repeats Co for the main facts and all figures; adds fabric elasticity and the login condition without a source.",
+   "evidence": {
+    "pdf": "Bonprix_3.pdf",
+    "page": 3,
+    "quote": "customer is logged in and the necessary data for calculation"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "notable: 'so it is silent rather than wrong'",
+   "problem": "Overstated. The threshold holds back unreliable forecasts; no source says that the displayed sizes are always right, and no hit rate is given.",
+   "correction": "The feature shows no size when the forecast is not reliable enough; how often the displayed sizes are right is not reported."
+  },
+  {
+   "text": "notable: 'All evidence goes back to one press release.'",
+   "problem": "Slightly overstated: Weyermann adds unsourced details and comments that are not in the release.",
+   "correction": "All figures and the main facts go back to one press release; Weyermann adds details and comments without a source."
+  },
+  {
+   "text": "notable: Weyermann 'gives no evidence for a change at bonprix'",
+   "problem": "Correct that there is no evidence, but it hides that the text does make the claim for bonprix by name.",
+   "correction": "Weyermann claims that the feature helps optimize these processes at bonprix, without evidence or a described change in work."
+  }
+ ],
+ "missed": [
+  "Bonprix_3.pdf p. 3: 'AI-powered sizing advice at bonprix helps optimize these processes' - the only sentence that links the feature to work processes at bonprix (returns: quality control, product preparation). Unsourced; it reports no change in staff work, so it carries no code, but it belongs in the C1 discussion.",
+  "Bonprix_3.pdf p. 3: the two phases served 'to validate the algorithms' accuracy under real-world conditions' - better evidence for the challenge 'accuracy and reliability' and for the staged introduction than the threshold sentence alone.",
+  "Otherwise nothing on organizational change was overlooked; the sources report none for staff, roles or structures."
+ ]
+}

@@ -1,0 +1,287 @@
+{
+ "case_id": "02-Kotsovolos",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Recommend and optimize"
+   ],
+   "own_phase1": [
+    "Recommend and optimize"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Recommend and optimize"
+   ],
+   "reason": "All three quotes exist and concern the main application. The system itself computes inventory targets, replenishment quantities and supplier orders. No fixed rule or person turns a bare forecast into the quantity, so Predict does not fit.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "dynamically optimizes inventory targets to meet service-level objectives"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Daily replenishment and supplier order proposals"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "Vendor product"
+   ],
+   "own_phase1": [
+    "Vendor product"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Vendor product"
+   ],
+   "reason": "Ready planning suite of a named vendor, introduced with the vendor's local partner. The joint refinement THellas describes is configuration, not a joint build.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Kotsovolos implemented ToolsGroup's supply chain planning suite"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Specialists and planners"
+   ],
+   "own_phase1": [
+    "Specialists and planners"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Specialists and planners"
+   ],
+   "reason": "Both quotes carry the value: planners work in the tool. Store staff are only described as making fewer stock queries.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "allows planners to focus on root cause analysis"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI acts, human supervises or overrides"
+   ],
+   "own_phase1": [
+    "AI acts, human supervises or overrides"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "AI acts, human supervises or overrides"
+   ],
+   "reason": "Same value in both codings, but the two readings are about equally defensible, so a human should decide. For the coder's value: headline 'autonomous', store replenishment automated for large appliances, system switches models and halts replenishment by itself, planning by exception, no approval step described. Against it: the one passage that describes the platform's output for all categories calls it recommendations and proposals, which is close to the rule's own example for 'AI drafts or proposes'; automation is stated outright only for the MDA category; and no passage says that staff supervise or override. I keep the coder's value through P6 and P4 (reading named first in the only source). The coder's conflict flag fits; 'primary not stated' should be added. The coder's evidence lacks the passages on the system's own actions, added here.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "automatically switches back to the preferred model"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "detect incorrect shelf usage and halt unnecessary replenishment"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "With routine tasks automated and reliable insights available"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "generating daily replenishment recommendations and supplier order proposals"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Live at scale"
+   ],
+   "own_phase1": [
+    "Live at scale"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Live at scale"
+   ],
+   "reason": "Daily operation as the core of planning for MDA plus nine further categories, results reported, no limit named. P1 and its flag are applied correctly. Whether all stores and categories are covered stays open; the coder says so.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "vast majority of planning activities executed within ToolsGroup's solution"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "The solution now serves as the intelligent core"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "own_phase1": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "reason": "Automation is named as the need. Complementarity rests on the challenge section too, where planners react 'instead of focusing on strategic analysis and coordination'. This passage shows it as a goal and not only as an effect, and the coder should add it.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "need for a more automated, data-driven planning solution"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "reacting to issues instead of focusing on strategic analysis"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "freed our people to focus on higher-value work"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Process level"
+   ],
+   "own_phase1": [
+    "Process level"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Process level"
+   ],
+   "reason": "The source reports overhauled processes, exception-driven planning instead of manual calculation, and the near end of the store reporting route. This goes beyond internal integration. No supplier process is described as redesigned, so network redesign is not evidenced.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "overhaul its demand forecasting, replenishment, and inventory optimization processes"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "store-to-HQ communications related to stock issues dropped by 95%"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "Tasks shift within roles"
+   ],
+   "own_phase1": [
+    "Tasks shift within roles"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Tasks shift within roles"
+   ],
+   "reason": "The quotes show the same planners doing different work and store staff relieved of stock queries. No new role, move or retraining is mentioned.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "planners have moved from reactive firefighting to proactive optimization"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "working more closely with commercial teams"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Cross-functional or partner team",
+    "Governance rules",
+    "Data and system foundation"
+   ],
+   "own_phase1": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "reason": "The partner team and the data foundation are confirmed. Governance rules is the disputed tick. The rule asks for rules the company sets for AI and data use. (1) 'Strong focus on governance' is said by the implementation partner and names no rule, approval, board or check. (2) The product mix and planogram rules are commercial policy that the system is configured to follow; the source does not present them as rules for using the AI, and assortment in line with commercial strategy was an issue before it. The coder's reading has some support, since the rules do limit the system's output ('agreed limits') and governance is named as a success factor. I still recommend dropping the tick, because the content of any governance is not reported. Whatever is decided should be applied alike to other cases with business limits built into the system.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "combined with a strong focus on governance and continuous improvement"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "planogram rules as defined by Kotsovolos's commercial team"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "in partnership with local ToolsGroup partner THellas"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Automated daily data ingestion from SAP and connected systems"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "reported_impact",
+   "problem": "Incomplete (minor). The note records that the Kotsovolos manager claims a better customer experience, but the value is not ticked, although the field does not require a figure.",
+   "correction": "Add 'customer engagement and experience' with the note 'claimed by the company manager in the vendor text, no figure', or state that only effects with a figure are ticked.",
+   "evidence": {
+    "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+    "page": 1,
+    "quote": "ultimately elevating the customer experience"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "Kotsovolos's head of demand and supply planning confirms better accuracy and freed time without figures.",
+   "problem": "'Confirms' suggests a second, separate confirmation. The statement is a quote inside the vendor's own customer story and does not address the vendor's figures.",
+   "correction": "In the same vendor text, Kotsovolos's head of demand and supply planning is quoted as saying that planning accuracy improved and staff were freed for higher-value work, without figures."
+  },
+  {
+   "text": "zero wrong or duplicate orders",
+   "problem": "Imprecise. The source names wrong SKUs, duplicate orders and duplicate shipments, and it attributes this result to 'automated rules and system checks', not to the forecasting.",
+   "correction": "wrong SKUs, duplicate orders and duplicate shipments reduced to zero, which the vendor attributes to automated rules and system checks"
+  },
+  {
+   "text": "Section 'after' (whole paragraph)",
+   "problem": "No source reference, unlike the other three paragraphs. The content is correct.",
+   "correction": "Add (ToolsGroup 2026, p. 1)."
+  }
+ ],
+ "missed": [
+  "Attribution of the error effect: 'reduced to zero through automated rules and system checks' (p. 1). Part of the reported effect comes from rule enforcement and checks, not from the AI forecast. Relevant for the cross-case reading of effects.",
+  "'With routine tasks automated and reliable insights available' (p. 1) links the automation directly to the planners' shift and is the clearest passage for the relation between U2, U4 and C2.",
+  "'instead of focusing on strategic analysis and coordination' (p. 1) shows that the later change in planners' work was already named as a need before the project.",
+  "The company's planning head calls AI 'a strategic imperative' (p. 1). The coder's file does not mention this management framing. It is a general statement and changes no code."
+ ]
+}

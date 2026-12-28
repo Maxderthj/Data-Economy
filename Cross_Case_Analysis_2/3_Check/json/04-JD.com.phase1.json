@@ -1,0 +1,182 @@
+{
+ "case_id": "04-JD.com",
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Generate and converse"
+   ],
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "handle customer queries but also detect emotion and respond to consumers"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "respond with a tone that matches or acknowledges the tone"
+    }
+   ],
+   "reason": "The main output is a conversation with the customer; emotion detection is a component that steers the tone of the answer. Note 'empathetic'.",
+   "alternative": "Recognize (Fine Granite Emotion Detection system), but it serves the chatbot and is not the main output."
+  },
+  "T2": {
+   "value": [
+    "In-house"
+   ],
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "built a highly complex and sophisticated AI chatbot system"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "the advanced customer service system JD has built"
+    }
+   ],
+   "reason": "JD's own AI research team built the system; no vendor or co-developer is named.",
+   "alternative": "None with support; Datong is a client of the technology, not a developer."
+  },
+  "U1": {
+   "value": [
+    "Customers"
+   ],
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "detect emotion and respond to consumers"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "a customer asked how many sleeping pills"
+    }
+   ],
+   "reason": "End customers receive the chatbot's answers directly.",
+   "alternative": "Front-line staff (the Life Channel team receives redirected queries), only for an exceptional group of queries."
+  },
+  "U2": {
+   "value": [
+    "AI acts without review"
+   ],
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "efficiently handle customer queries"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "the system redirected it to JD’s “Life Channel” suicide hotline team"
+    }
+   ],
+   "reason": "The bot answers and routes queries by itself; no source passage shows staff checking or overriding answers before or after they reach the customer. Handing a query over is a division of queries, not supervision.",
+   "alternative": "AI acts, human supervises or overrides, resting on hand-overs to people (Life Channel p. 3; Datong hotline p. 4, which is outside JD's retail service). 'Not reported' is a weaker third reading, since the source never states the degree of oversight."
+  },
+  "U3": {
+   "value": [
+    "Live at scale"
+   ],
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 2,
+     "quote": "real-world application scenario of having over 471 million"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "fully-customized to suit the unique needs of JD’s retail business"
+    }
+   ],
+   "reason": "Regular use in JD's customer service with no limit named (P1, flag: Live* (scale not stated)). The 471 million are JD's active customers (Dec 2020, C), not chatbot users. State as of April 2021.",
+   "alternative": "None with support; no pilot or limit is mentioned for JD's own service."
+  },
+  "U4": {
+   "value": [
+    "Automation",
+    "Hyper-personalization",
+    "Innovation"
+   ],
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "efficiently handle customer queries"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 4,
+     "quote": "lowering costs, increasing efficiency and enhancing"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "respond with a tone that matches or acknowledges the tone"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "transforming this into a product which is widely commercialized"
+    }
+   ],
+   "reason": "Automation: the bot takes over answering queries, with cost and efficiency named as value. Hyper-personalization: the answer is adapted to the emotional state of the individual customer. Innovation: the internal system is turned into a product for other businesses.",
+   "alternative": "Automation and Innovation only: the source speaks of emotional appropriateness, not of personalization, so Hyper-personalization is the weakest of the three. Complementarity would rest only on hand-overs to people (Life Channel, Datong) and is not named as a goal."
+  },
+  "C1": {
+   "value": [
+    "Offering and business model"
+   ],
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "broken up into modular APIs which business can directly use"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "transforming this into a product which is widely commercialized"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 4,
+     "quote": "integration of its intelligent chatbot technology into the resident service hotline"
+    }
+   ],
+   "reason": "Under P9 a function sold to third parties is an offering: the chatbot is presented as a product for other businesses and is applied at the Datong city hotline. Flag: C1 boundary. Change in JD's own service work is not described.",
+   "alternative": "Not reported, if only the internal customer service use counts as the main application and the commercialized technology as a further application; process level (customer interface) has no passage on changed staff work at JD."
+  },
+  "C2": {
+   "value": [
+    "none reported"
+   ],
+   "evidence": [],
+   "reason": "The source describes no role change at JD. The Life Channel team (former front-line staff trained in counseling, p. 3) receives redirected queries, but the source does not say it was created or staffed because of the chatbot. The growth of the AI team goes to C4.",
+   "alternative": "Redeployment and reskilling, resting on 'Comprised of staff with years of front-line service, the team is trained in psychological counseling' (p. 3); the link to the use case as the cause is missing."
+  },
+  "C4": {
+   "value": [
+    "Dedicated AI unit"
+   ],
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "used to be 10 people and has since expanded to 300"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "deputy managing director of JD AI Research"
+    }
+   ],
+   "reason": "JD AI Research's team, whose main job is AI, grew from 10 to 300 people and built the chatbot.",
+   "alternative": "Additionally Cross-functional or partner team, because developers studied top customer service professionals (p. 2); this is observation, not a joint team. The Life Channel counseling training is not training to work with the AI."
+  }
+ }
+}

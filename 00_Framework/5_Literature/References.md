@@ -1,6 +1,6 @@
 # References
 
-As of 2026-12-14 · Folder `00_Framework`, v1.0
+As of 2026-12-28 · Folder `00_Framework`, v1.1
 
 All literature cited in this folder, in APA 7. The sources of the use cases are not listed here: they are in the tab "Sources" of `3_Cases/Use_Case_List.xlsx`, and their PDFs are in the case folders of the repository.
 
@@ -66,7 +66,7 @@ All literature cited in this folder, in APA 7. The sources of the use cases are 
 
 ## Lecture slides
 
-Drews, P. (2026a–i). *Data economy: Teaching units 1–9* [Lecture slides]. Leuphana University Lüneburg. One entry per deck in the report, with these letters:
+Drews, P. (2026a–k). *Data economy: Teaching units 1–11* [Lecture slides]. Leuphana University Lüneburg. One entry per deck in the report, with these letters:
 
 | Letter | Deck |
 | --- | --- |
@@ -79,6 +79,8 @@ Drews, P. (2026a–i). *Data economy: Teaching units 1–9* [Lecture slides]. Le
 | 2026g | TU07 – Data-driven agility |
 | 2026h | TU08 – Data & AI governance (not checked) |
 | 2026i | TU09 – Data quality management, AI and data ethics |
+| 2026j | TU10 – Data ecosystems & data spaces |
+| 2026k | TU11 – Value of data & open data |
 
 The earlier method description used other letters (2026a = TU01, 2026b = TU05); the letters above replace them.
 

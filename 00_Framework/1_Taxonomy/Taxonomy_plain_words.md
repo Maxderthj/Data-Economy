@@ -1,12 +1,12 @@
 # Our taxonomy in plain words – an overview for the group
 
-As of 2026-12-14 · Niels · Folder `00_Framework`, v1.0
+As of 2026-12-28 · Niels · Folder `00_Framework`, v1.1
 
 ## The short version
 
 We have built one set of questions from the AI use cases of our longlist. We answer it for the 20 cases of our shortlist, five per area. Because every case answers the same questions, we can compare cases across all four areas. That shows how retailers change when they adopt AI, which is our research question.
 
-In research terms, this set of questions is a taxonomy: each question is a dimension, each possible answer a characteristic. The group has chosen the final version with 9 questions (`1_Taxonomy/Taxonomy.md`); next we code the 20 shortlist cases with it. The A3 figure "Framework at a glance" shows the whole framework on one page.
+In research terms, this set of questions is a taxonomy: each question is a dimension, each possible answer a characteristic. The group has chosen the final version with 9 questions (`1_Taxonomy/Taxonomy.md`); we code the 20 shortlist cases with it. The A3 figure "Framework at a glance" shows the whole framework on one page.
 
 ## The question behind it
 
@@ -117,13 +117,15 @@ On 13 December the group fixed the list and decided three more things: no pilot 
 
 ## Where we are now and what comes next
 
-The shortlist is decided; the coding of the 20 cases comes next.
+The shortlist is decided, and draft values for 20 cases are in `2_Coding/Coding_results.csv` (28 December). Next, we check and finalize the coding and compare the cases.
 
-1. Max has checked Otto ogGPT for the last place in Area 1; his result is still to be entered.
+1. Max has checked Otto ogGPT for the last place in Area 1, and a draft coding exists; the result is still to be entered in the shortlist. In Area 3, Sushanth proposes Zalando instead of Tesco. The group still decides on both (`Open_decisions.md`, A1 and A10).
 2. Niels shares this folder with the final state of all project documents; everyone checks it for errors and gaps and notes them in `Error_reports.md`.
 3. Each person settles the source conflicts of their cases and saves the source PDFs in the repository: one folder per area, one per case (see `README.md`).
-4. Max, Vrundavati, Sushanth and Gauri code the five cases of their area; every answer needs a passage in the sources (`2_Coding/Coding_guide.md`).
+4. Max, Vrundavati, Sushanth and Gauri check and finalize the coding of the five cases of their area; every answer needs a passage in the sources (`2_Coding/Coding_guide.md`).
 5. Some cases may be coded twice by different people, to sharpen the rules (proposal in `Open_decisions.md`).
 6. We check the ending conditions: every characteristic used (or marked as coming from the literature or from longlist cases only), nothing changed in the last round.
 
-Before the coding, the group still settles: does a case without direct work change take "not applicable" or "not reported" in C2? Until then, the provisional rule in `2_Coding/Coding_guide.md` applies. Next in the course: case analysis (15 December), the cross-case comparison (22 December), the presentations in January (Niels presents introduction, framework and results; the others are experts for the cases of their area) and the report (31 March 2027).
+The group still settles: does a case without direct work change take "not applicable" or "not reported" in C2? Until then, the provisional rule in `2_Coding/Coding_guide.md` applies.
+
+Next in the course: by our presentation on 12 January we finalize the cross-case comparison, answer the research question with it, reflect on our project work and prepare the slides (TU11, slide 7). We present 45 minutes; the session starts at 2:15 pm. Niels presents introduction, framework and results; the others are experts for the cases of their area. The final session on 26 January brings further information on the report, which is due on 31 March 2027. Details are in `4_Method_and_course/Course_information.md`.

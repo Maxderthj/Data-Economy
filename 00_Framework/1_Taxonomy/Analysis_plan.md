@@ -1,8 +1,8 @@
 # Analysis plan for the cross-case comparison
 
-As of 2026-12-14 · Niels · Folder `00_Framework`, v1.0
+As of 2026-12-28 · Niels · Folder `00_Framework`, v1.1
 
-This file says how the coded cases are compared: which role each part of the framework plays, which relations the comparison asks about, and how the counts are made. The taxonomy itself is in `1_Taxonomy/Taxonomy.md`, the coding rules in `2_Coding/Coding_guide.md`. The coded values are collected in `2_Coding/Coding_results.csv`.
+This file says how the coded cases are compared: which role each part of the framework plays, which relations the comparison asks about, and how the counts are made. The taxonomy itself is in `1_Taxonomy/Taxonomy.md`, the coding rules in `2_Coding/Coding_guide.md`. The coded values are collected in `2_Coding/Coding_results.csv`. The comparison is the basis for the answer to the research question (TU11, slide 7).
 
 ## Roles in the analysis
 

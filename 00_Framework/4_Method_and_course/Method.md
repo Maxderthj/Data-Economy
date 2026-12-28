@@ -1,6 +1,6 @@
 # Method
 
-As of 2026-12-13 · Niels · Folder `00_Framework`, v1.0
+As of 2026-12-28 · Niels · Folder `00_Framework`, v1.1
 
 This file describes how the group works: the research design, how the taxonomy was built and which rules shape the classification, how the cases were found and selected, how they are coded and compared, and how sources and AI tools are handled. It is the basis for chapter 2 "Approach" of the report. It replaces the earlier method description (in German, 15 November 2026) and keeps only what is still valid. Full references are in `5_Literature/References.md`; page numbers are the printed pages.
 
@@ -143,14 +143,14 @@ The 20 shortlist cases were selected by two criteria, S1 explanatory power for T
 - **Open questions during coding** are coded with provisional rules and flags, so that a later group decision does not require recoding (`2_Coding/Coding_guide.md`, section 9).
 - **Double coding:** whether some cases are coded twice by different people is a proposal for the group; the procedure and the measure are in the coding guide, section 10.
 - **After coding:** the threshold for "not reported" is applied to the coded values (§5.2), and the ending conditions are checked (§3.3).
-- **Cross-case comparison:** the comparison grid (areas × dimensions) and the relations between dimensions, as set out in `1_Taxonomy/Analysis_plan.md`.
+- **Cross-case comparison:** the comparison grid (areas × dimensions) and the relations between dimensions, as set out in `1_Taxonomy/Analysis_plan.md`. The course asks for the research question to be answered on the basis of this comparison (TU11, slide 7).
 
 ## 9 Source criticism and use of AI
 
 - **Source criticism:** state the source type for every source, mark company and vendor figures, and look for at least one independent second source (Bowen, 2009, pp. 28, 33). Academic sources written by company staff or by the developers (Ac*) and trade-press texts written by a vendor do not count as independent (`2_Coding/Coding_guide.md`, section 4).
 - **Currency:** before the final classification, check whether very recent cases have changed; later developments are coded only with their own source and date (in the spirit of Kundisch et al., 2022, TDR 22).
 - **Transparency:** only 22% of the articles analyzed by Kundisch et al. (2022, Table 2, p. 426) report the development process in full. Our records (`Development_history.md`, the screening record, the coding sheets) are therefore a quality feature of the report.
-- **Use of AI:** according to the group, AI-supported work is explicitly allowed in the course; no slide says so, and the source still has to be added for the report (`Open_decisions.md`). Leuphana leaves the rule to the lecturers and suggests documenting the use, for example as a bullet list, a reflective paragraph or a reflection diary (Leuphana Universität Lüneburg, n.d.). We disclose the use as follows:
+- **Use of AI:** according to the group, AI-supported work is explicitly allowed in the course; no slide up to TU11 says so, and the source still has to be added for the report (`Open_decisions.md`). Leuphana leaves the rule to the lecturers and suggests documenting the use, for example as a bullet list, a reflective paragraph or a reflection diary (Leuphana Universität Lüneburg, n.d.). We disclose the use as follows:
   - searches with an AI assistant are marked "with Claude" in the search log;
   - most project documents, including this folder, were drafted with Claude and checked by Niels;
   - three independent review runs with Claude checked key documents without knowing how they were made: the project documents (15 November), the shortlist (7 December) and the plan for this folder (13 December); the reports are kept by Niels;
@@ -170,7 +170,7 @@ The 20 shortlist cases were selected by two criteria, S1 explanatory power for T
 
 ## 11 Link to the report
 
-The report has seven chapters and about 20–30 pages per group plus a digital appendix (TU01, slide 70; `Course_information.md`, "Report").
+The report has seven chapters and about 20–30 pages per group plus a digital appendix (TU01, slide 70; TU11, slide 12; `Course_information.md`, "Report"). Further information on the report is announced for the final session on 2027-01-26 (TU11, slide 11; date derived).
 
 | Chapter | What it draws on |
 | --- | --- |

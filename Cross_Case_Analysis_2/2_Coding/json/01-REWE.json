@@ -1,0 +1,418 @@
+{
+ "case_id": "01-REWE",
+ "company": "REWE",
+ "use_case": "Analytics and AI for data-driven decisions (HOLMES)",
+ "main_application": "HOLMES (Holistic Management of Exceptional Sales Patterns): AI analyses till-receipt data to detect items that are missing, hidden or misplaced on the shelf, for store employees",
+ "other_applications": [
+  "Personalisation and product range optimisation (first applications 2018)",
+  "Shelf maintenance and space optimisation",
+  "Search for items matching customer needs (e.g. 'Asian cooking')",
+  "Price suggestions transferred directly into the input masks for price maintenance"
+ ],
+ "sources": [
+  {
+   "key": "Morgenschweis (2025)",
+   "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+   "type": "Co",
+   "independent": false,
+   "date": "2025-05-07",
+   "note": "REWE Group online magazine 'one'; interview with the Head of Analytics. Date printed as 05-07-2025, confirmed as 07 May 2025 in the teaser of the other PDF."
+  },
+  {
+   "key": "Holtzhausen et al. (2024)",
+   "pdf": "02_How HOLMES finds missing articles — one.pdf",
+   "type": "Co",
+   "independent": false,
+   "date": "2024-02-14",
+   "note": "REWE Group online magazine 'one'; short text for a film of 3:28 minutes. The film content is not in the PDF."
+  }
+ ],
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Recognize"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "The AI then recognises the missing product",
+     "says": "The AI detects a missing product from the pattern of the receipt"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "identify gaps on the shelf or items that are",
+     "says": "The result is the faster identification of shelf gaps and misplaced items"
+    }
+   ],
+   "rationale": "The output is a detection: which item is missing or misplaced, derived from a deviation in receipt patterns. This fits 'the AI detects or classifies'.",
+   "alternative": "Analyze and explain: the sources also speak of analysing transaction data and explaining anomalies in sales. Rejected because staff receive flagged items, not an analysis, and 'we' use the patterns to explain. The boundary is close, since the input is the company's own sales data.",
+   "flags": []
+  },
+  "T2": {
+   "value": [
+    "In-house"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "Our analytics team is constantly on the lookout",
+     "says": "The company's analytics team presents HOLMES as one of its own latest projects"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "we initially 'fed' the AI with thousands of receipts",
+     "says": "A manager in the Analytics department says that they trained the AI themselves"
+    }
+   ],
+   "rationale": "HOLMES is described as a project of the company's analytics team, which trained the model on own receipts. No vendor or partner is named.",
+   "alternative": "Not reported: no source says explicitly who developed the software. Rejected because project ownership and model training are both attributed to the internal team.",
+   "flags": []
+  },
+  "U1": {
+   "value": [
+    "Front-line staff"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "around 100 PENNY stores in finding items that are hidden",
+     "says": "In the pilot phase, HOLMES supports store employees in about 100 PENNY stores in finding hidden or sold-out items (C, 2024-02-14)"
+    }
+   ],
+   "rationale": "Store employees are named as the ones whom the tool supports and who work on the list.",
+   "alternative": "Specialists and planners: 'we' (Analytics) use the patterns to explain sales anomalies. Rejected because the tool's stated users are store employees.",
+   "flags": []
+  },
+  "U2": {
+   "value": [
+    "AI informs"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "helps to identify gaps on the shelf",
+     "says": "The AI points staff to gaps"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "provide digital feedback on whether the AI has recognised anomalies",
+     "says": "Store employees report digitally whether a detected anomaly was correct, 'without any additional effort'"
+    }
+   ],
+   "rationale": "The AI points to suspected missing items; staff check at the shelf and say whether the anomaly was real. The sources describe no proposed action such as an order.",
+   "alternative": "AI drafts or proposes, human decides: the list could be read as proposals that staff confirm or reject. Rejected because a detected anomaly is an insight, and no proposed decision is described.",
+   "flags": [
+    "same passage as C2"
+   ]
+  },
+  "U3": {
+   "value": [
+    "Pilot"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "during the pilot phase in",
+     "says": "HOLMES is in a pilot phase, in about 100 PENNY stores"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "A good example is the HOLMES project",
+     "says": "15 months later it is still called a project; no rollout and no number of stores are given"
+    }
+   ],
+   "rationale": "The only source that states a stage says pilot phase in around 100 PENNY stores. The 2025 article describes use in the stores but documents no new stage, so the last documented stage stands.",
+   "alternative": "Live at scale under P1, because the 2025 article speaks of use in 'the stores' without a limit. Rejected because it neither reports a rollout nor says that the pilot ended, and it links to the 2024 pilot article for details.",
+   "flags": [
+    "state as of 2024-02-14"
+   ]
+  },
+  "U4": {
+   "value": [
+    "Complementarity of people and AI"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "make work easier for employees in the stores",
+     "says": "Aim of the analytics team's solutions, with HOLMES as the example"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "Together with the AI, we can significantly improve the availability",
+     "says": "Better availability is presented as a joint result of people and AI"
+    }
+   ],
+   "rationale": "The AI finds patterns in the receipts, employees check and correct at the shelf. The sources name targets (easier work, availability) rather than a value logic, so rule P2 applies: people are supported.",
+   "alternative": "Automation: the AI does the detection. Rejected because no source says that it takes over a task staff did before. Hyper-personalization is not a goal of HOLMES.",
+   "flags": [
+    "U4 inferred"
+   ]
+  },
+  "C1": {
+   "value": [
+    "Task level"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "market employees now support the work on the list",
+     "says": "Store employees work on a list and give feedback on it"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "provide digital feedback on whether the AI has recognised anomalies",
+     "says": "Store employees report digitally whether a detected anomaly was correct, 'without any additional effort'"
+    }
+   ],
+   "rationale": "Two steps in store work are reported: working on the AI's list of suspected missing items and giving digital feedback. No change to the process as a whole, to decision rights or to other functions is described.",
+   "alternative": "Not reported: the sources do not describe how staff searched for missing items before. Rejected because 'now' marks the feedback as new. Process level is not supported by any passage.",
+   "flags": [
+    "same passage as C2"
+   ]
+  },
+  "C2": {
+   "value": [
+    "Tasks shift within roles"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "market employees now support the work on the list",
+     "says": "Store employees work on a list and give feedback on it"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "provide digital feedback on whether the AI has recognised anomalies",
+     "says": "Store employees report digitally whether a detected anomaly was correct, 'without any additional effort'"
+    }
+   ],
+   "rationale": "Store employees keep their job but now work with a list and judge whether the AI was right. The change is small: the company says it takes no additional effort.",
+   "alternative": "None reported: the sources never speak of changed roles. Rejected because a new task in an existing job is stated. New roles is rejected: the Product Owner Analytics and other titles are mentioned but not described as new.",
+   "flags": [
+    "same passage as C1"
+   ]
+  },
+  "C4": {
+   "value": [
+    "Dedicated AI unit",
+    "Cross-functional or partner team"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "Head of Sales and Business Functions in the Analytics department",
+     "says": "An Analytics department with a sub-unit for sales and business functions works on HOLMES"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 1,
+     "quote": "with the Analytics Transformation 2021, AI was also strategically and",
+     "says": "AI was anchored strategically and organisationally in REWE Group in 2021 (company level)"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 2,
+     "quote": "Heike Matusche, Product Owner Analytics, and Mirko Kopilas, Project Manager IT",
+     "says": "Analytics and IT jointly present the project; the head of digitalisation in PENNY's sales department also speaks for it"
+    }
+   ],
+   "rationale": "The Analytics department runs HOLMES, and people from Analytics, IT projects and PENNY sales are involved. Whether the unit sets processes or only advises is not stated; the business owner is not named.",
+   "alternative": "Data and system foundation: the AI was first trained on receipts and a data warehouse has existed since 2002. Rejected because this is model training or a general base, not data integration or data quality work for HOLMES. Governance rules: staff feedback is a learning loop, not described as a rule. The unit predates HOLMES and the joint team is inferred from the speakers' functions.",
+   "flags": []
+  }
+ },
+ "profile": {
+  "data_basis_origin": {
+   "value": [
+    "own"
+   ],
+   "note": "Transaction data (till receipts) from the stores",
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "transaction data in the stores",
+     "says": "Receipt data from own stores"
+    }
+   ]
+  },
+  "genai": {
+   "value": [
+    "no"
+   ],
+   "note": "Inferred from the described technique: a trained model of item relationships and anomaly detection on receipts. The sources do not say 'no GenAI' explicitly. No model name, vendor or cloud platform is given for HOLMES.",
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "model of item relationships",
+     "says": "A previously trained model of item relationships detects the missing product"
+    }
+   ]
+  },
+  "segment": {
+   "value": [
+    "Grocery (food retail); pilot in the PENNY discount format"
+   ],
+   "note": "REWE Group also covers convenience, DIY and travel",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "around 100 PENNY stores in finding items that are hidden",
+     "says": "In the pilot phase, HOLMES supports store employees in about 100 PENNY stores in finding hidden or sold-out items (C, 2024-02-14)"
+    }
+   ]
+  },
+  "country": {
+   "value": [
+    "DE"
+   ],
+   "note": "Inferred from the group's address in Cologne; the country of the pilot stores is not stated",
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 4,
+     "quote": "50668 Cologne",
+     "says": "Address of REWE Group"
+    }
+   ]
+  },
+  "trigger_type": {
+   "value": [
+    "not reported"
+   ],
+   "note": "The sources name aims (easier work, finding missing items) but no problem or event that started the project",
+   "evidence": []
+  },
+  "intended_outcome": {
+   "value": [
+    "availability and forecast quality",
+    "customer engagement and experience",
+    "employee productivity"
+   ],
+   "note": "Less food spoilage and lower costs are named for AI in the group overall, not for HOLMES",
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "improve the availability of articles in the stores",
+     "says": "Aim: article availability"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "offer our customers the shopping experience they want",
+     "says": "Aim: customer experience"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "make work easier for employees in the stores",
+     "says": "Aim: easier store work"
+    }
+   ]
+  },
+  "reported_impact": {
+   "value": [
+    "not reported"
+   ],
+   "note": "No KPI. Only the general company statements that availability can be improved significantly (C, 2025) and that the AI became better at recognising anomalies (C, 2024)",
+   "evidence": []
+  },
+  "main_challenge": {
+   "value": [
+    "data quality and integration"
+   ],
+   "note": "Named for AI at REWE in general, not for HOLMES specifically: up-to-date, detailed, quality-assured data; integration into operational systems without system breaks and duplicate entries",
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "One challenge is good data",
+     "says": "Data quality is the first challenge named"
+    }
+   ]
+  },
+  "scale_outlook": {
+   "value": [
+    "around 100 PENNY stores, pilot phase (C, 2024-02-14)"
+   ],
+   "note": "The start date is not stated. No store number and no rollout plan in the 2025 article; its outlook on AI agents is general",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "around 100 PENNY stores in finding items that are hidden",
+     "says": "In the pilot phase, HOLMES supports store employees in about 100 PENNY stores in finding hidden or sold-out items (C, 2024-02-14)"
+    }
+   ]
+  },
+  "customer_role": {
+   "value": [
+    "unchanged or no customer part"
+   ],
+   "note": "Customers have no part in HOLMES; only their receipts are analysed",
+   "evidence": []
+  },
+  "workforce_effect": {
+   "value": [
+    "not reported"
+   ],
+   "note": "No statement on jobs or working time for HOLMES. The growth of the analytics workforce is a general statement (2025, p. 2)",
+   "evidence": []
+  },
+  "direction_of_work_change": {
+   "value": [
+    "not reported"
+   ],
+   "note": "Staff check AI results and give feedback, but the sources name no direction for the remaining work",
+   "evidence": []
+  }
+ },
+ "story": {
+  "before": "The sources do not describe how store employees found missing or misplaced items before HOLMES. They only say that REWE Group has used data warehousing since 2002 (Morgenschweis 2025, p. 2) and AI applications since 2018 (p. 1), and that simpler methods relied on averages (p. 2).",
+  "ai": "HOLMES learns from till receipts which items are usually bought together. If an expected item is missing from the pattern, it flags the item as possibly hidden, misplaced or sold out. Store employees use the tool; the Analytics department runs the project.",
+  "after": "In the pilot in about 100 PENNY stores, employees work with a list and report digitally whether an anomaly was real; this feedback improves the model. The company says this takes no additional effort. Jobs, roles and the store process are not described as changed. Open: who acts on a confirmed gap and how, whether ordering or shelf routines changed, whether staff were trained, and whether HOLMES went beyond the pilot after February 2024.",
+  "result": "No figures. The Head of Analytics says that people and AI together can significantly improve availability (p. 2). Both sources are company articles; there is no independent confirmation."
+ },
+ "notable": [
+  "Store employees act as trainers of the AI in passing: their feedback refines the model, although no such role is named.",
+  "The project links a central Analytics department with the stores of one sales line (PENNY); the feedback runs from store to centre.",
+  "The stated training base differs: 'thousands of receipts' (2024) and 'billions of lines of till receipts' (2025). This may point to growth, but no source says so.",
+  "A teaser for an August 2025 video (Morgenschweis 2025, p. 3) mentions AI that analyses basket contents and triggers notifications when stocks run low. It does not name HOLMES, and the text is cut off, so it was not coded."
+ ],
+ "questions": [
+  "T1: do detections derived from the company's own sales data count as 'recognize' or as 'analyze and explain'? The rules name only objects, text and mood for recognize.",
+  "U3: does a later source that describes use without naming a stage replace an earlier explicit 'pilot' (P1 against P8)? Coded as no.",
+  "C4: does a general Analytics department that runs the use case count as a dedicated AI unit if it was not set up for this case? Coded as yes.",
+  "The title is wider than HOLMES. If the group means REWE's AI-supported analytics as a whole, U1, U3 and C1 could differ.",
+  "The film in the 2024 source (3:28 minutes) is not in the PDF and may contain details on the store process."
+ ]
+}

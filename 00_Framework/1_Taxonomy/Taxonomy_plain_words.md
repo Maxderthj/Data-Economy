@@ -119,7 +119,7 @@ On 13 December the group fixed the list and decided three more things: no pilot 
 
 The shortlist is decided, and draft values for 20 cases are in `2_Coding/Coding_results.csv` (28 December). Next, we check and finalize the coding and compare the cases.
 
-1. Max has checked and coded Otto ogGPT for the last place in Area 1 (draft); the result is still to be entered in the shortlist. In Area 3, Sushanth proposes Zalando instead of Tesco. The group still decides on both (`Open_decisions.md`, A1 and A10).
+1. Max has checked Otto ogGPT for the last place in Area 1, and a draft coding exists; the result is still to be entered in the shortlist. In Area 3, Sushanth proposes Zalando instead of Tesco. The group still decides on both (`Open_decisions.md`, A1 and A10).
 2. Niels shares this folder with the final state of all project documents; everyone checks it for errors and gaps and notes them in `Error_reports.md`.
 3. Each person settles the source conflicts of their cases and saves the source PDFs in the repository: one folder per area, one per case (see `README.md`).
 4. Max, Vrundavati, Sushanth and Gauri check and finalize the coding of the five cases of their area; every answer needs a passage in the sources (`2_Coding/Coding_guide.md`).

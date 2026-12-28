@@ -39,8 +39,8 @@ TU03 to TU07 and TU09 to TU11 each mark their own session with an arrow on slide
 | 2026-11-24 | Agile Organization & Agile Methods (TU07; marked) – earlier versions of the schedule list "Data & AI Governance" on this date | Project: Finalize Framework. Due (derived): updated framework and a few sources posted; group checklist of TU06, slide 9. | TU06, slides 8, 9; TU07, slides 2, 6 |
 | 2026-12-01 | Data & AI Governance (TU08; not available) – earlier versions list "Agile Organization & Agile Methods" | Project: Case selection. Due (derived): case selection criteria discussed; group checklist of TU07, slide 8. | TU07, slides 2, 7, 8; TU09, slide 2 |
 | 2026-12-08 | Data Quality Management & AI/Data Ethics (TU09; marked) | Project: Case analysis I. TU09 repeats the task on case selection criteria as due "until this week". | TU09, slides 2, 6 |
-| 2026-12-15 | Digital Platforms & Data Ecosystems (TU10; marked) – the deck itself is titled "Data Ecosystems & Data Spaces" | Project: Case analysis II. Due: framework applied to all selected cases; case selection reconsidered; framework modified if required. TU10 repeats this task of TU09 as due "until this week". | TU09, slide 7; TU10, slides 1, 2, 6 |
-| 2026-12-22 | Value of Data & Open Data (TU11; marked) | Project: Cross-case analysis. Due: application of the framework to all selected cases finalized; case selection reconsidered and framework modified if required; presentation and cross-case comparison started. | TU10, slide 8; TU11, slides 2, 6 |
+| 2026-12-15 | Digital Platforms & Data Ecosystems (TU10; marked) – the deck itself is titled "Data Ecosystems & Data Spaces" | Project: Case analysis II. Due (derived): framework applied to all selected cases; case selection reconsidered; framework modified if required. TU10 repeats this task of TU09 as due "until this week". | TU09, slide 7; TU10, slides 1, 2, 6 |
+| 2026-12-22 | Value of Data & Open Data (TU11; marked) | Project: Cross-case analysis. Due (derived): application of the framework to all selected cases finalized; case selection reconsidered and framework modified if required; presentation and cross-case comparison started. | TU10, slide 8; TU11, slides 2, 6 |
 | 2027-01-12 | Project presentations I | **Our final presentation.** Group 1 (electricity stock market) and Group 2 (CRM); we are Group 2 (per the group). Start 2:15 pm "on time!"; 45 minutes per group. Due (derived): the task "until January" (cross-case analysis finalized, research question answered, project work reflected, presentation prepared). | TU09, slides 3, 9, 10; TU11, slides 3, 7, 8, 9 |
 | 2027-01-19 | Project presentations II | Group 3 (Cybersecurity in OM) and Group 4 (Aviation); 45 minutes per group. | TU09, slides 3, 9, 10; TU11, slides 3, 8, 9 |
 | 2027-01-26 | Project presentations III & Closing Session | Group 5 (Ecology), Group 6 (Healthcare) and Group 7 (Automotive); 30 minutes per group. Last session of the course: "Further information on the report will be provided in the final session." | TU09, slides 3, 10; TU11, slides 3, 8, 9, 11 |
@@ -57,8 +57,8 @@ The slides set a **suggested** research process with five steps (TU01, slide 61;
 | 1 Identify cases | First case (10-20), Group building / select area (10-27), Initial case collection (11-03) | Longlist with at least 10 cases per team member, search strategy, case repository, Moodle upload. |
 | 2 Build analytical framework | Framework dev. I (11-10), Framework dev. II (11-17), Finalize Framework (11-24) | Framework top-down and/or bottom-up; bottom-up concepts; updated version posted with sources. Modify it if required (TU09, slide 7; TU10, slide 8). |
 | 3 Select cases | Case selection (12-01) | Longlist > shortlist; selection criteria. Shortlist of 20 cases (oral). Reconsider the selection (TU09, slide 7; TU10, slide 8). |
-| 4 Case analysis | Case analysis I (12-08), Case analysis II (12-15) | Apply the framework to all selected cases (TU09, slide 7); finalize this by 2026-12-22 (TU10, slide 8; TU11, slide 6). |
-| 5 Cross-case comparison | Cross-case analysis (12-22) | Framework as the basis of the comparison. Start it by 2026-12-22 (TU10, slide 8; TU11, slide 6); finalize it by January and answer the research question on its basis (TU11, slide 7). |
+| 4 Case analysis | Case analysis I (12-08), Case analysis II (12-15) | Apply the framework to all selected cases (TU09, slide 7); finalize this by 2026-12-22 (derived; TU10, slide 8; TU11, slide 6). |
+| 5 Cross-case comparison | Cross-case analysis (12-22) | Framework as the basis of the comparison. Start it by 2026-12-22 (derived; TU10, slide 8; TU11, slide 6); finalize it by January and answer the research question on its basis (TU11, slide 7). |
 
 **Working rules** under the title "How should we carry out our project work?" (TU01, slide 69; identical in TU03, slide 8):
 
@@ -149,6 +149,7 @@ Tasks are listed under the session in which they were set. Repeats in later deck
   - Finalize applying your framework to all selected cases.
   - Reconsider your case selection and modify your framework (if required).
   - **New:** start building your presentation and your cross-case comparison.
+  - No post or upload is named.
 - Repeated unchanged as **TU11, slide 6** "Your task until this week" – **latest version**; set as due in the TU11 session, i.e. 2026-12-22.
 - **TU10, slide 48** "Data Space(s) in your industry" – discussion question in the lecture part; no due date and no upload named. Are there already existing data spaces in your industry? What are their targets? What could a data space offer in your industry?
 - The project part of TU10 also repeats the presentation dates and groups (slide 7); see Requirements by deliverable.
@@ -160,6 +161,7 @@ Tasks are listed under the session in which they were set. Repeats in later deck
   - Answer your research question based on the cross-case comparison.
   - Reflect on your project work.
   - Prepare your presentation.
+  - No post or upload is named.
 - The project part of TU11 also covers the presentations (slides 8, 9, 13), the templates (slide 10), the exam (slide 11) and the structure of the report (slide 12); see Requirements by deliverable.
 
 TU11 is the last teaching unit in the schedule. The three sessions in January hold the presentations and the closing session (TU11, slides 2, 3).
@@ -201,7 +203,7 @@ TU11 is the last teaching unit in the schedule. The three sessions in January ho
 
 ### Case analysis
 
-- **Task:** "Please apply your framework to all selected cases." (TU09, slide 7; TU10, slide 6; announced on TU07, slide 8 and as "not yet" on TU06, slide 9). "Please finalize applying your framework to all selected cases." – due 2026-12-22 (TU10, slide 8; TU11, slide 6).
+- **Task:** "Please apply your framework to all selected cases." (TU09, slide 7; TU10, slide 6; announced on TU07, slide 8 and as "not yet" on TU06, slide 9). "Please finalize applying your framework to all selected cases." – due 2026-12-22 (derived; TU10, slide 8; TU11, slide 6).
 - **Division of work:** a plan for dividing the cases / sub-areas among the group members (TU06, slide 9; TU07, slide 8).
 - **Approach:** case analysis is a hermeneutic act; different theories or perspectives on the same material lead to different results (TU05, slide 7).
 - **Concepts from the TU1 video case analysis**, shown again in the project part of TU05 (TU05, slide 8; TU01, slide 57): social / economic drivers; what is new / innovative; business model (until today, future, changes); types of data generated / used / analyzed; algorithms / methods applied; technical prerequisites; IT systems involved; concerns related to security & ethics; economic impact for different stakeholders (costs & benefits).
@@ -213,20 +215,20 @@ TU11 is the last teaching unit in the schedule. The three sessions in January ho
 - Step 5 of the suggested research process (TU01, slide 61).
 - The framework is the basis of the comparison (TU01, slide 69). The bottom-up concepts are meant for the cross-case analysis (TU05, slide 10).
 - Scheduled as "Cross-case analysis" on 2026-12-22 (TU11, slide 2).
-- **Task:** start building the cross-case comparison by 2026-12-22 (TU10, slide 8; TU11, slide 6). Finalize it by January and answer the research question based on it (TU11, slide 7).
+- **Task:** start building the cross-case comparison by 2026-12-22 (derived; TU10, slide 8; TU11, slide 6). Finalize it by January and answer the research question based on it (TU11, slide 7).
 - In the presentation, it appears under Results and under Discussion & Conclusion (TU09, slide 11; TU11, slide 13).
 - **Method and format:** Not specified in the slides.
 
 ### Presentation
 
 - **Rule:** the final presentation is one of the two exam parts and counts 33 % (TU01, slide 60; TU11, slide 11).
-- **Task:** start building the presentation by 2026-12-22 (TU10, slide 8; TU11, slide 6); prepare it by January, together with the answer to the research question and the reflection on the project work (TU11, slide 7).
+- **Task:** start building the presentation by 2026-12-22 (derived; TU10, slide 8; TU11, slide 6); prepare it by January, together with the answer to the research question and the reflection on the project work (TU11, slide 7).
 - **Dates and groups** (TU09, slide 10; repeated on TU10, slide 7 and TU11, slide 8):
   - 2027-01-12: Group 1 (electricity stock market), Group 2 (CRM).
   - 2027-01-19: Group 3 (Cybersecurity in OM), Group 4 (Aviation).
   - 2027-01-26: Group 5 (Ecology), Group 6 (Healthcare), Group 7 (Automotive).
   - We are Group 2 (per the group, 2026-12-13), so we present on 2027-01-12. The slide labels Group 2 "CRM"; this is only a short label and sets no focus (per the group).
-- **Start (rule):** "We start 2:15pm (on time!)." (TU11, slide 9). The slides list Group 1 before Group 2 but do not state the order within the session; be ready at 2:15 pm.
+- **Start (rule):** "We start 2:15pm (on time!)." (TU11, slide 9). The slides list Group 1 before Group 2 but do not state the order within the session, so our presentation may be the first (our reading).
 - **Length (rule):** "45 minutes per group": 30 minutes for the presentation, "at least 5 minutes per team member", plus 15 minutes for Q&A / discussion (TU09, slide 9; TU11, slide 9). For our five members that is at least 25 of the 30 minutes. On 2027-01-26 the three groups get 20 minutes for the presentation and 10 for discussion (TU09, slide 10; TU11, slide 8); this does not apply to us.
 - **Content:** give an overview, but also go into the details of selected cases, a "T-shaped presentation" (TU09, slide 9).
 - **Delivery (rule):** do not read a text from your notes, AI-generated or not; "speak extempore" (TU09, slide 9).
@@ -246,6 +248,7 @@ TU11 is the last teaching unit in the schedule. The three sessions in January ho
   6. Discussion: capability to answer questions.
 - **Not repeated in TU11:** the notes on content and delivery (TU09, slide 9) and the grading criteria (TU09, slide 12). TU09 remains the source for them.
 - **Template:** the Leuphana PowerPoint template (new, 2025) is offered in Moodle; other templates are allowed (TU09, slide 8; TU11, slide 10).
+- **Handing in the slides:** Not specified in the slides up to TU11.
 
 ### Report
 
@@ -297,7 +300,7 @@ The slides name no textbook: "There is no comprehensive textbook available for t
 
 ## Expected in the final session
 
-TU11 is the last teaching unit. "Further information on the report will be provided in the final session." (TU11, slide 11), i.e. on 2027-01-26 (derived). The slide does not say what this information covers. Points to listen for, because no slide settles them:
+TU11 is the last teaching unit. "Further information on the report will be provided in the final session." (TU11, slide 11), i.e. on 2027-01-26 (derived). The slide does not say what this information covers. The group had reported that later decks would cover the submission channel and further rules on AI use; TU10 and TU11 cover neither. Points to listen for, because no slide settles them:
 
 - Submission channel for the report.
 - Form of the digital appendix, and whether the page range changes for a group of five.

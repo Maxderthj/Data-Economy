@@ -1,6 +1,6 @@
 # Coding guide
 
-As of 2026-12-14 · Niels · Folder `00_Framework`, v1.0
+As of 2026-12-28 · Niels · Folder `00_Framework`, v1.1
 
 This guide says how to code a shortlist case: how to work with the sources, which rules apply to every dimension, how to choose between characteristics, how to fill the case profile, and what to do while some group decisions are still open. It is the leading file for coding rules; other files only summarize them. The dimensions and characteristics themselves are in `1_Taxonomy/Taxonomy.md`.
 
@@ -26,7 +26,7 @@ This guide says how to code a shortlist case: how to work with the sources, whic
 
 ## 3 Working with Claude
 
-AI-supported work is allowed in the course. To keep it traceable for the report (chapter 6, reflection):
+AI-supported work is allowed in the course (per the group; no slide says so, `Open_decisions.md`, RP4). To keep it traceable for the report (chapter 6, reflection):
 
 - Give Claude only the PDFs of the case folder as sources, plus the files of this folder listed in `6_Prompt_drafts/DRAFT_code_one_case.md`. Claude must not use web search or its own knowledge as evidence.
 - **You check every value Claude proposes against the passage in the PDF.** A value you have not checked does not go into `Coding_results.csv`.

@@ -1,0 +1,483 @@
+{
+  "case_id": "04-Best-Buy",
+  "company": "Best Buy",
+  "use_case": "AI-powered customer service and automated troubleshooting",
+  "main_application": "Voice and chat virtual assistants that answer customers' service requests and guide them through troubleshooting, e.g. a laptop that does not work",
+  "other_applications": [
+    "Generative Knowledge Assist: listens to conversations and shows troubleshooting documents on service agents' screens in real time (p. 5)",
+    "Analysis of all logged voice and chat interactions in BigQuery to find out why customers call and which products need support (pp. 4, 6)"
+  ],
+  "sources": [
+    {
+      "key": "Google Cloud (n.d.)",
+      "pdf": "Best Buy case study _ Google Cloud.pdf",
+      "type": "V",
+      "independent": false,
+      "date": "n.d.",
+      "note": "Vendor's customer case study; web page printed 2026-12-15, no publication date shown. Contains three quotes by Maureen Spence, Senior Director of Product, Best Buy (company voice inside a vendor text). An embedded video (2:14, p. 2) cannot be read from the PDF."
+    }
+  ],
+  "dimensions": {
+    "T1": {
+      "value": [
+        "Generate and converse"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 3,
+          "quote": "build conversational voice and chat agents",
+          "says": "The platform is used to build voice and chat agents that hold conversations"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 3,
+          "quote": "walks them through the fix if possible",
+          "says": "The assistant leads the customer through a solution in dialogue"
+        }
+      ],
+      "rationale": "The main output is a conversation with the customer, by voice or chat.",
+      "alternative": "Recognize (it determines whether the fault is software or hardware): only one step inside the dialogue. Analyze and explain fits the BigQuery call analysis, which is a further application.",
+      "flags": []
+    },
+    "T2": {
+      "value": [
+        "Co-development"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 2,
+          "quote": "Google Cloud Consulting, to build an AI-powered foundation",
+          "says": "Best Buy worked with the vendor's consulting team to build the AI foundation"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 3,
+          "quote": "internal Best Buy teams to build conversational voice",
+          "says": "Best Buy's own teams build the agents on the platform"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 5,
+          "quote": "Google Cloud is a strategic partner",
+          "says": "Best Buy values the partner's team and knowledge, not only its products"
+        }
+      ],
+      "rationale": "A named partner's team took part in the build next to Best Buy's own teams, which goes beyond merely using an external platform or model.",
+      "alternative": "In-house is close: internal teams build the agents, and builds on external platforms count as in-house. Rejected because the source explicitly names joint work with Google Cloud Consulting. Vendor product (Best Buy 'deployed' Gemini Enterprise for Customer Experience) rejected because the agents themselves are built, not bought ready-made.",
+      "flags": [
+        "conflict: In-house / Co-development, chosen: Co-development because the source names Google Cloud Consulting as taking part in the build"
+      ]
+    },
+    "U1": {
+      "value": [
+        "Customers"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 3,
+          "quote": "customers can explain problems in their own words",
+          "says": "Customers talk directly to the assistant"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 5,
+          "quote": "Customers handled routine tasks without needing assistance",
+          "says": "Customers use the output without staff"
+        }
+      ],
+      "rationale": "End customers receive the output of the virtual assistants directly.",
+      "alternative": "Front-line staff use Generative Knowledge Assist, but this is a second application and not the automated troubleshooting named in the title.",
+      "flags": []
+    },
+    "U2": {
+      "value": [
+        "AI acts without review"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 3,
+          "quote": "walks them through the fix if possible",
+          "says": "The assistant guides the customer itself; no staff step in between is described"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 5,
+          "quote": "Customers handled routine tasks without needing assistance",
+          "says": "Contained contacts end without staff"
+        }
+      ],
+      "rationale": "The assistant's answers reach the customer without anyone checking them; staff only take over contacts that are transferred.",
+      "alternative": "AI acts, human supervises or overrides: calls can go to a person, but that is a hand-over of cases, not supervision of the AI's output. The source does not explicitly say that no review exists.",
+      "flags": []
+    },
+    "U3": {
+      "value": [
+        "Live at scale"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 3,
+          "quote": "Best Buy deployed Gemini Enterprise for Customer Experience",
+          "says": "The platform is deployed"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 5,
+          "quote": "Virtual assistants drove a 50% increase in call containment",
+          "says": "Effects are reported from live operation"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 6,
+          "quote": "In the future, Best Buy will expand this AI",
+          "says": "Further expansion across voice and chat is announced"
+        }
+      ],
+      "rationale": "The assistants are in regular use with reported effects, and the source names no current limit by region, users or share of traffic (rule P1).",
+      "alternative": "Partial rollout: the announced expansion across the voice and chat ecosystems implies that the assistants do not yet cover everything, and computer troubleshooting is the only topic described in detail. Rejected because no limit is actually named.",
+      "flags": [
+        "Live* (scale not stated)"
+      ]
+    },
+    "U4": {
+      "value": [
+        "Automation",
+        "Complementarity of people and AI",
+        "Hyper-personalization"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 4,
+          "quote": "deliver self-service to callers and support customers who need",
+          "says": "Two stated goals: self-service, and support for customers who need a person"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 5,
+          "quote": "While AI handles routine questions, employees focus on complex issues",
+          "says": "Division of labour between AI and staff"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 2,
+          "quote": "To bring the highly personalized, consultative excellence of",
+          "says": "Personalized in-store service is the stated aim for digital and voice channels"
+        }
+      ],
+      "rationale": "The source names self-service that takes over routine contacts, a division of labour between AI and staff, and personalized service in digital and voice channels as goals.",
+      "alternative": "Automation and complementarity are well supported. Hyper-personalization is the weakest: it is a goal in a company quote, supported by linked customer records, but no function that tailors answers to the individual customer is described. Innovation rejected: self-service in existing service channels, not presented as a new service.",
+      "flags": [
+        "same passage as C1",
+        "same passage as C2"
+      ]
+    },
+    "C1": {
+      "value": [
+        "Process level"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 2,
+          "quote": "rethinking ideas about self-service and how service representatives work",
+          "says": "The aim requires rethinking self-service and the way representatives work"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 3,
+          "quote": "freeing call center staff to focus on more complex issues",
+          "says": "The assistant takes routine contacts, staff get the complex ones"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 6,
+          "quote": "The result is an improved quality review structure",
+          "says": "Interaction data feeds a changed quality review of service agents"
+        }
+      ],
+      "rationale": "The customer interface (phone and chat) is redesigned: the assistant diagnoses and solves first, staff handle what remains, so work around it changes. Quality review and feedback to other teams change as well.",
+      "alternative": "Internal integration (customer records linked with knowledge bases, p. 2) is evidenced but is the lower level. Task level rejected because the sequence of contact handling changes, not only single steps. Offering and business model rejected: no new service or revenue stream is presented.",
+      "flags": [
+        "C1 boundary",
+        "same passage as U4"
+      ]
+    },
+    "C2": {
+      "value": [
+        "Tasks shift within roles"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 3,
+          "quote": "freeing call center staff to focus on more complex issues",
+          "says": "Call center staff handle more complex issues"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 5,
+          "quote": "employees focus on complex issues",
+          "says": "Routine questions go to the AI"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 6,
+          "quote": "managers provide personalized training to human agents",
+          "says": "Managers base agent training on interaction data"
+        }
+      ],
+      "rationale": "Call center agents keep their job but handle fewer routine and more complex issues. Service managers now give personalized training as part of a data-based quality review.",
+      "alternative": "Redeployment and reskilling: no move to another role is described. New roles: none are named. The work of call center agents changes most.",
+      "flags": [
+        "same passage as U4"
+      ]
+    },
+    "C4": {
+      "value": [
+        "Data and system foundation",
+        "Cross-functional or partner team"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 2,
+          "quote": "link its customer records with its internal knowledge bases",
+          "says": "Customer records, policies, troubleshooting articles and repair data are connected"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 4,
+          "quote": "BigQuery acts as a critical secure storage foundation",
+          "says": "All logged voice and chat interactions are stored in one place"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 2,
+          "quote": "working with Google Cloud Consulting",
+          "says": "The partner's consulting team works on the use case"
+        }
+      ],
+      "rationale": "Data integration was done for the use case, and a partner team from Google Cloud Consulting worked on it with Best Buy.",
+      "alternative": "Training and enablement: the personalized training (p. 6) follows from the analysis of conversations and is not described as training to work with the AI. Governance rules: the quality review structure (p. 6) concerns human agents, not AI output. The composition of 'internal Best Buy teams' is not described; the use-case owner is not named.",
+      "flags": [
+        "same passage as T2"
+      ]
+    }
+  },
+  "profile": {
+    "data_basis_origin": {
+      "value": [
+        "own"
+      ],
+      "note": "Customer records, company policies, troubleshooting articles, product repair data, logged voice and chat interactions.",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 2,
+          "quote": "link its customer records with its internal knowledge bases",
+          "says": "Own data linked"
+        }
+      ]
+    },
+    "genai": {
+      "value": [
+        "yes"
+      ],
+      "note": "Gemini Flash (voice-native audio model), Gemini Enterprise for Customer Experience, CX Agent Studio; prompt-driven architecture; data in BigQuery. Vendor and partner: Google Cloud, Google Cloud Consulting.",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 3,
+          "quote": "Gemini Flash, a voice-native audio model",
+          "says": "Model behind the troubleshooting"
+        }
+      ]
+    },
+    "segment": {
+      "value": [
+        "Consumer electronics"
+      ],
+      "note": "Stated as 'Retail and Consumer Goods, Consumer Electronics'.",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 6,
+          "quote": "Retail and Consumer Goods, Consumer Electronics",
+          "says": "Industry"
+        }
+      ]
+    },
+    "country": {
+      "value": [
+        "US"
+      ],
+      "note": "Only the location Richfield, Minnesota is stated; the market covered by the assistants is not.",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 6,
+          "quote": "Richfield, Minnesota",
+          "says": "Location"
+        }
+      ]
+    },
+    "trigger_type": {
+      "value": [
+        "customer experience gap",
+        "technology limitation"
+      ],
+      "note": "In-store service quality was to reach digital and voice channels; legacy text-to-speech layers and development cycles of up to 18 months. The source describes aims more than a concrete trigger.",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 2,
+          "quote": "quality personal service of its physical stores to digital",
+          "says": "Service quality to be extended"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 3,
+          "quote": "legacy text-to-speech processing layers",
+          "says": "Older technology made conversations less natural"
+        }
+      ]
+    },
+    "intended_outcome": {
+      "value": [
+        "customer engagement and experience"
+      ],
+      "note": "Get help quickly and buy with confidence. Launching AI tools faster is a further aim. No cost target is named.",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 2,
+          "quote": "purchase with confidence and quickly get help",
+          "says": "Target for customers"
+        }
+      ]
+    },
+    "reported_impact": {
+      "value": [
+        "customer engagement and experience",
+        "cost and efficiency"
+      ],
+      "note": "Vendor figures only (V, n.d., page printed 2026-12-15): call containment +50% (p. 5; 'more than 50%', p. 1); transfer rates down 1.5% to 2% (pp. 1, 3; not said whether percent or percentage points); development time from 18 months to 3-6 weeks (p. 3). Baselines and periods are missing. Faster resolution and more efficient daily operations are claimed without figures.",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 1,
+          "quote": "Increased call containment by more than 50%",
+          "says": "Main KPI (V)"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 1,
+          "quote": "reducing transfer rates by 1.5% to 2%",
+          "says": "Second KPI (V)"
+        },
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 2,
+          "quote": "helped daily operations run more efficiently",
+          "says": "Efficiency claim (V)"
+        }
+      ]
+    },
+    "main_challenge": {
+      "value": [
+        "none reported"
+      ],
+      "note": "The vendor text names no difficulty of the implementation; scattered information and slow development appear only as the starting point.",
+      "evidence": []
+    },
+    "scale_outlook": {
+      "value": [
+        "not reported"
+      ],
+      "note": "Number of users, calls or sites and start year are not stated. Outlook: expansion of the AI framework across the voice and chat ecosystems.",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 6,
+          "quote": "across its voice and chat ecosystems",
+          "says": "Announced expansion"
+        }
+      ]
+    },
+    "customer_role": {
+      "value": [
+        "takes over tasks"
+      ],
+      "note": "Customers solve routine matters and computer problems themselves with the assistant instead of with an agent.",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 3,
+          "quote": "more quickly resolve issues by themselves",
+          "says": "Customer solves the issue"
+        }
+      ]
+    },
+    "workforce_effect": {
+      "value": [
+        "kept, staff redeployed"
+      ],
+      "note": "Vendor statement without figures: staff are not replaced but focus on complex issues. 'Redeployed' means other tasks in the same role, not a move to another job.",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 5,
+          "quote": "Automation doesn’t replace staff",
+          "says": "No replacement of staff claimed"
+        }
+      ]
+    },
+    "direction_of_work_change": {
+      "value": [
+        "toward judgment, empathy and advice"
+      ],
+      "note": "Agents focus on complex issues and higher-value customer services. In addition, all conversations are logged and used for quality review; the source presents this as support, not as closer monitoring.",
+      "evidence": [
+        {
+          "pdf": "Best Buy case study _ Google Cloud.pdf",
+          "page": 5,
+          "quote": "focus on higher-value customer services",
+          "says": "Direction of remaining work"
+        }
+      ]
+    }
+  },
+  "story": {
+    "before": "The sources say little. Personal, consultative service was a strength of the stores that Best Buy wanted to bring to digital and voice channels. Voice technology relied on legacy text-to-speech layers, and software development took about 18 months (Google Cloud n.d., pp. 2-3). How calls were handled before is not described.",
+    "ai": "Virtual assistants based on Gemini Flash talk with customers by voice and chat. With a faulty laptop, the assistant helps determine whether software or hardware is the cause and guides the customer through the fix if possible (p. 3). A second tool listens to conversations and shows service agents matching documents (p. 5).",
+    "after": "Customers settle routine matters themselves; call center staff focus on complex issues (pp. 3, 5). Customer records are linked with internal knowledge bases (p. 2). All logged interactions are analyzed, teams use the findings to fix product and delivery issues, and managers give agents personalized training (pp. 4, 6). According to the source, staff are not replaced (p. 5). No new roles or units are mentioned. Open: headcount, training for the AI, checks of AI answers, responsibility and current coverage.",
+    "result": "The vendor reports about 50% more call containment, transfer rates down 1.5% to 2% and development cycles of 3-6 weeks (pp. 1, 3, 5). There is no independent confirmation."
+  },
+  "notable": [
+    "Service conversations become a data source for other units: insights from calls are shared across the business to fix product and delivery issues (pp. 4, 6).",
+    "Pace of change in the building teams: updates are tested, iterated and rolled out in weeks instead of months through a prompt-driven architecture (p. 5). Under section 5 of the rules this is work on the AI itself and does not count for C1 or C2.",
+    "Dependence on the partner's knowledge is presented as an advantage because AI technology advances so fast (p. 5).",
+    "Complete logging of conversations combined with quality review could also mean closer monitoring of agents; the source does not discuss this."
+  ],
+  "questions": [
+    "T2: the rules do not say how to code own agents on a vendor platform when the vendor's consultants help to build the foundation (in-house or co-development).",
+    "U3: does an announced expansion ('will expand ... across its voice and chat ecosystems') count as a named limit under P1?",
+    "Containment rises by 50% while transfer rates fall by only 1.5% to 2%; the source does not define either measure, so the figures should be used with caution.",
+    "Only one source, written by the vendor; there is no independent source (independent_sources = 0)."
+  ]
+}

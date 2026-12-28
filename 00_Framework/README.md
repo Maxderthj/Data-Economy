@@ -1,6 +1,6 @@
 # 00_Framework – framework, method and case selection
 
-Version 1.0 · 2026-12-14 · Niels · Data Economy (Prof. Dr. Paul Drews, Leuphana), Group 2: AI and data science in B2C retail
+Version 1.1 · 2026-12-28 · Niels · Data Economy (Prof. Dr. Paul Drews, Leuphana), Group 2: AI and data science in B2C retail
 
 This folder holds the final state of the framework work: the taxonomy, the rules for coding the 20 shortlist cases, the case selection, the method, the course requirements and how the framework came about. Everything is in English. It is meant for three things:
 
@@ -72,7 +72,7 @@ Several files touch the same topics. If they differ, the leading file applies, a
 
 ## Working with Claude
 
-AI-supported work is allowed in the course; we disclose how we use it (`Method.md`, §9).
+AI-supported work is allowed in the course (per the group; no slide says so, `Open_decisions.md`, RP4); we disclose how we use it (`Method.md`, §9).
 
 - Give Claude only the files a task needs, not the whole folder at once. To code a case: the files listed in `6_Prompt_drafts/DRAFT_code_one_case.md` and the PDFs of that case folder. To check the folder: all `.md` files and the workbook.
 - The two prompt files are rough drafts. Check and adapt them before you use them, or write your own.
@@ -81,10 +81,10 @@ AI-supported work is allowed in the course; we disclose how we use it (`Method.m
 
 ## Repository
 
-The group's repository is https://github.com/Maxderthj/Data-Economy. As of 13 December 2026:
+The group's repository is https://github.com/Maxderthj/Data-Economy. As of 28 December 2026:
 
 - This folder belongs at the top level: `00_Framework/`.
-- The case material is in `Cases/`, one folder per area (so far `Area 1 Knowledge` and `Area 2`), in it one folder per case. The area folder already gives the area, so the case folder does not carry the area number (e.g., `Cases/Area 1 Knowledge/Otto` for case 01-Otto).
+- The case material is in `Cases/`, one folder per area (`Area 1 Knowledge`, `Area 2`, `Area 3 Operations`, `Area 4`), in it one folder per case. The case folders of Areas 2 and 3 carry the area number (e.g., `Cases/Area 3 Operations/03-REWE`), those of Areas 1 and 4 do not (e.g., `Cases/Area 1 Knowledge/Otto` for case 01-Otto).
 - In a case folder: the source PDFs, under any file name, and a file with the URL and the retrieval date of each PDF (e.g., `Source_links`). If the retrieval date is missing, the date the PDF was added to the repository counts.
 - For the coding, all sources in the case folder count, also those that are not in the longlist (`2_Coding/Coding_guide.md`, rule P8).
 - The case ID (area number + company name, e.g., `04-Ocado`) is used in the documents, the coding sheets and `Coding_results.csv`.
@@ -93,7 +93,7 @@ The group's repository is https://github.com/Maxderthj/Data-Economy. As of 13 De
 ## Facts to know
 
 - **Who codes what:** Area 1 Max, Area 2 Vrundavati, Area 3 Sushanth, Area 4 Gauri (she takes over Niels' Area 4 cases). Niels presents introduction, framework and results; the others are the experts for the cases of their area.
-- **Dates:** 2026-12-15 case analysis (framework applied to all selected cases); 2026-12-22 cross-case comparison; 2027-01-12 our presentation (Group 2, 45 minutes); 2027-03-31 report (`Course_information.md`).
+- **Dates** (`Course_information.md`): 2026-12-22 case analysis finalized, cross-case comparison and presentation started; 2027-01-12 our presentation (Group 2, 45 minutes; the session starts at 2:15 pm, "on time!"), by then the cross-case comparison is finalized, the research question answered and the project work reflected; 2027-01-26 final session with further information on the report; 2027-03-31 report.
 - **Workbook:** `Use_Case_List.xlsx` is the export of the group's Google Sheet of 13 December 2026: https://docs.google.com/spreadsheets/d/1UuT-QOc713KyQCNpZ8kv7qFXDzliFZDnQbrYmmjirp4/edit. The Sheet is the living version. The "R" numbers (e.g., R43) are the rows of this export. The tab "Codebook" defines the longlist fields, not the taxonomy. The tab "Sources" holds the full references of all case sources. German appears only in source titles and search strings.
 - **Bottom-up lists and Max's aggregation:** the group's Google Doc "Data Economy Framework": https://docs.google.com/document/d/1vTbpAK-gXwi3qgqvzXF1DpSInu1HsPRhPdNMcsJXfuQ/edit
 - **Not in this folder** (kept by Niels): the prompts used to draft the project documents, the review reports, meeting notes and briefs, the intermediate versions of the taxonomy, the templates of the first iteration and Niels' Area 4 source list (given to Gauri separately).
@@ -126,3 +126,4 @@ The group's repository is https://github.com/Maxderthj/Data-Economy. As of 13 De
 | Version | Date | Changes |
 | --- | --- | --- |
 | 1.0 | 2026-12-14 | First version, built from the final state of Niels' project documents. Checked before release by two independent reviews: of the folder plan (13 Dec) and of the folder itself (14 Dec). |
+| 1.1 | 2026-12-28 | `Course_information.md` updated with the slides TU10 and TU11: new tasks, start time of the presentation, further information on the report announced for the final session. Follow-up changes in `Open_decisions.md`, `Method.md`, `Analysis_plan.md`, `Taxonomy_plain_words.md`, `References.md` and this README; status of the repository and of the draft coding brought up to date. Taxonomy, coding rules and shortlist are unchanged. Files that did not change keep v1.0 in their header. |

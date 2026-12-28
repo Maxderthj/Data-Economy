@@ -52,8 +52,9 @@ One Claude session coordinates the steps. It prepares the folders, starts the ag
 - `2_Coding/`: one sheet per case, `Coding_results_2.csv`, and the JSON files both are generated from.
 - `3_Check/`: agreement of the two blind codings, disputed values, decisions, personal sample.
 - `4_Final_coding/`: the final coding, the basis of the analysis.
-- `5_Analysis/`: counts and the cross-case analysis.
-- `tools/`: `validate.py` (values and quotes), `render.py` (sheets and table).
+- `5_Analysis/`: **`Cross_case_analysis_2.md` is the result.** `Analysis_check.md` and `Claims_checked.csv` hold the check of every claim, `Checker_own_reading.md` what the checker saw in the data before reading the analysis.
+- `Points_for_the_group.md`: what the group has to confirm or correct.
+- `tools/`: `validate.py` (values and quotes), `render.py` (sheets and table), `agreement.py`, `draw_sample.py`, `count.py` (every count of the analysis; `python3 tools/count.py` shows the commands).
 
 ## Log
 
@@ -64,3 +65,5 @@ One Claude session coordinates the steps. It prepares the folders, starts the ag
 | 2026-12-28 | Step 2 finished: 20 of 20 cases checked | the two blind codings agree in 168 of 180 values (93%); 22 values disputed, mostly C4 and U2 (`3_Check/Agreement.md`) |
 | 2026-12-28 | Step 3 finished: disputed values decided | 15 rule questions and 8 single points; 12 of 180 values change; C2 moves to the profile; REWE HOLMES stays as a pilot (`3_Check/Decisions.md`) |
 | 2026-12-28 | Step 4 finished: final coding of 20 cases | all decided values entered; evidence, profile and story corrected after the check, one standard per profile field; every correction is listed at the end of each sheet |
+| 2026-12-28 | Steps 5 and 6 finished: analysis written and checked | the checker reran every count and confirmed them, found 8 errors and 27 weaker points in the wording, and looked up more than 25 statements in the PDFs; all 35 corrections applied |
+| 2026-12-28 | **Analysis frozen** for the comparison | nobody involved has seen the first analysis; later changes are listed here |

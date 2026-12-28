@@ -1,0 +1,614 @@
+{
+ "01-Kroger": {
+  "T1": [
+   "Analyze and explain"
+  ],
+  "T2": [
+   "Acquired"
+  ],
+  "U1": [
+   "Suppliers and partners"
+  ],
+  "U2": [
+   "AI informs"
+  ],
+  "U3": [
+   "Live at scale"
+  ],
+  "U4": [
+   "Hyper-personalization",
+   "Innovation",
+   "Selling data"
+  ],
+  "C1": [
+   "Offering and business model"
+  ],
+  "C2": [
+   "none reported"
+  ],
+  "C4": [
+   "Dedicated AI unit",
+   "Cross-functional or partner team",
+   "Data and system foundation"
+  ]
+ },
+ "01-Otto": {
+  "T1": [
+   "Generate and converse"
+  ],
+  "T2": [
+   "In-house"
+  ],
+  "U1": [
+   "Specialists and planners"
+  ],
+  "U2": [
+   "AI drafts or proposes, human decides"
+  ],
+  "U3": [
+   "Live at scale"
+  ],
+  "U4": [
+   "Complementarity of people and AI"
+  ],
+  "C1": [
+   "Task level"
+  ],
+  "C2": [
+   "none reported"
+  ],
+  "C4": [
+   "Governance rules",
+   "Training and enablement",
+   "Data and system foundation"
+  ]
+ },
+ "01-REWE": {
+  "T1": [
+   "Recognize"
+  ],
+  "T2": [
+   "In-house"
+  ],
+  "U1": [
+   "Front-line staff"
+  ],
+  "U2": [
+   "AI informs"
+  ],
+  "U3": [
+   "Pilot"
+  ],
+  "U4": [
+   "Complementarity of people and AI"
+  ],
+  "C1": [
+   "Task level"
+  ],
+  "C2": [
+   "Tasks shift within roles"
+  ],
+  "C4": [
+   "Dedicated AI unit",
+   "Cross-functional or partner team"
+  ]
+ },
+ "01-Rossmann": {
+  "T1": [
+   "Generate and converse"
+  ],
+  "T2": [
+   "Vendor product"
+  ],
+  "U1": [
+   "Front-line staff"
+  ],
+  "U2": [
+   "AI acts without review"
+  ],
+  "U3": [
+   "Partial rollout"
+  ],
+  "U4": [
+   "Automation",
+   "Complementarity of people and AI"
+  ],
+  "C1": [
+   "Process level"
+  ],
+  "C2": [
+   "Tasks shift within roles",
+   "New roles"
+  ],
+  "C4": [
+   "Cross-functional or partner team",
+   "Data and system foundation"
+  ]
+ },
+ "01-Tchibo": {
+  "T1": [
+   "Analyze and explain"
+  ],
+  "T2": [
+   "Co-development"
+  ],
+  "U1": [
+   "Specialists and planners"
+  ],
+  "U2": [
+   "AI drafts or proposes, human decides"
+  ],
+  "U3": [
+   "Live at scale"
+  ],
+  "U4": [
+   "Automation",
+   "Complementarity of people and AI"
+  ],
+  "C1": [
+   "Internal integration"
+  ],
+  "C2": [
+   "Tasks shift within roles",
+   "New roles"
+  ],
+  "C4": [
+   "Cross-functional or partner team",
+   "Training and enablement",
+   "Data and system foundation"
+  ]
+ },
+ "02-ALDI-SÜD": {
+  "T1": [
+   "Recommend and optimize"
+  ],
+  "T2": [
+   "In-house"
+  ],
+  "U1": [
+   "Front-line staff"
+  ],
+  "U2": [
+   "AI acts, human supervises or overrides"
+  ],
+  "U3": [
+   "Live at scale"
+  ],
+  "U4": [
+   "Automation",
+   "Complementarity of people and AI"
+  ],
+  "C1": [
+   "Process level"
+  ],
+  "C2": [
+   "Tasks shift within roles"
+  ],
+  "C4": [
+   "Data and system foundation",
+   "Changed performance criteria and incentives"
+  ]
+ },
+ "02-GUESS": {
+  "T1": [
+   "Recommend and optimize"
+  ],
+  "T2": [
+   "Vendor product"
+  ],
+  "U1": [
+   "Specialists and planners"
+  ],
+  "U2": [
+   "AI acts without review"
+  ],
+  "U3": [
+   "Partial rollout"
+  ],
+  "U4": [
+   "Automation"
+  ],
+  "C1": [
+   "Process level"
+  ],
+  "C2": [
+   "Tasks shift within roles"
+  ],
+  "C4": [
+   "Data and system foundation"
+  ]
+ },
+ "02-Kotsovolos": {
+  "T1": [
+   "Recommend and optimize"
+  ],
+  "T2": [
+   "Vendor product"
+  ],
+  "U1": [
+   "Specialists and planners"
+  ],
+  "U2": [
+   "AI acts, human supervises or overrides"
+  ],
+  "U3": [
+   "Live at scale"
+  ],
+  "U4": [
+   "Automation",
+   "Complementarity of people and AI"
+  ],
+  "C1": [
+   "Process level"
+  ],
+  "C2": [
+   "Tasks shift within roles"
+  ],
+  "C4": [
+   "Cross-functional or partner team",
+   "Data and system foundation"
+  ]
+ },
+ "02-Shoeby": {
+  "T1": [
+   "Predict"
+  ],
+  "T2": [
+   "Vendor product"
+  ],
+  "U1": [
+   "Specialists and planners"
+  ],
+  "U2": [
+   "AI acts, human supervises or overrides"
+  ],
+  "U3": [
+   "Live at scale"
+  ],
+  "U4": [
+   "Automation"
+  ],
+  "C1": [
+   "Process level"
+  ],
+  "C2": [
+   "Tasks shift within roles"
+  ],
+  "C4": [
+   "Data and system foundation"
+  ]
+ },
+ "02-ShopRite": {
+  "T1": [
+   "Recognize"
+  ],
+  "T2": [
+   "Vendor product"
+  ],
+  "U1": [
+   "Front-line staff"
+  ],
+  "U2": [
+   "AI drafts or proposes, human decides"
+  ],
+  "U3": [
+   "Partial rollout"
+  ],
+  "U4": [
+   "Automation",
+   "Complementarity of people and AI"
+  ],
+  "C1": [
+   "Internal integration"
+  ],
+  "C2": [
+   "Tasks shift within roles"
+  ],
+  "C4": [
+   "Cross-functional or partner team",
+   "Training and enablement",
+   "Data and system foundation"
+  ]
+ },
+ "03-Coupang": {
+  "T1": [
+   "Predict"
+  ],
+  "T2": [
+   "In-house"
+  ],
+  "U1": [
+   "Suppliers and partners"
+  ],
+  "U2": [
+   "AI drafts or proposes, human decides"
+  ],
+  "U3": [
+   "Live at scale"
+  ],
+  "U4": [
+   "Automation"
+  ],
+  "C1": [
+   "Network redesign"
+  ],
+  "C2": [
+   "none reported"
+  ],
+  "C4": [
+   "Cross-functional or partner team",
+   "Data and system foundation"
+  ]
+ },
+ "03-JD.com": {
+  "T1": [
+   "Act physically"
+  ],
+  "T2": [
+   "Co-development"
+  ],
+  "U1": [
+   "Front-line staff"
+  ],
+  "U2": [
+   "AI acts without review"
+  ],
+  "U3": [
+   "Live at scale"
+  ],
+  "U4": [
+   "Automation"
+  ],
+  "C1": [
+   "Process level"
+  ],
+  "C2": [
+   "Tasks shift within roles"
+  ],
+  "C4": [
+   "Cross-functional or partner team",
+   "Data and system foundation"
+  ]
+ },
+ "03-REWE": {
+  "T1": [
+   "Act physically"
+  ],
+  "T2": [
+   "Vendor product"
+  ],
+  "U1": [
+   "Front-line staff"
+  ],
+  "U2": [
+   "AI acts, human supervises or overrides"
+  ],
+  "U3": [
+   "Partial rollout"
+  ],
+  "U4": [
+   "Automation"
+  ],
+  "C1": [
+   "Process level"
+  ],
+  "C2": [
+   "Tasks shift within roles"
+  ],
+  "C4": [
+   "Data and system foundation"
+  ]
+ },
+ "03-Sams-Club": {
+  "T1": [
+   "Recognize"
+  ],
+  "T2": [
+   "In-house"
+  ],
+  "U1": [
+   "Customers"
+  ],
+  "U2": [
+   "AI acts without review"
+  ],
+  "U3": [
+   "Partial rollout"
+  ],
+  "U4": [
+   "Automation"
+  ],
+  "C1": [
+   "Process level"
+  ],
+  "C2": [
+   "Tasks shift within roles"
+  ],
+  "C4": [
+   "none reported"
+  ]
+ },
+ "03-Zalando": {
+  "T1": [
+   "Act physically"
+  ],
+  "T2": [
+   "Vendor product"
+  ],
+  "U1": [
+   "No direct user"
+  ],
+  "U2": [
+   "AI acts without review"
+  ],
+  "U3": [
+   "Partial rollout"
+  ],
+  "U4": [
+   "Automation",
+   "Complementarity of people and AI"
+  ],
+  "C1": [
+   "Task level"
+  ],
+  "C2": [
+   "none reported"
+  ],
+  "C4": [
+   "Cross-functional or partner team"
+  ]
+ },
+ "04-Best-Buy": {
+  "T1": [
+   "Generate and converse"
+  ],
+  "T2": [
+   "In-house"
+  ],
+  "U1": [
+   "Customers"
+  ],
+  "U2": [
+   "AI acts without review"
+  ],
+  "U3": [
+   "Live at scale"
+  ],
+  "U4": [
+   "Automation",
+   "Complementarity of people and AI",
+   "Hyper-personalization"
+  ],
+  "C1": [
+   "Process level"
+  ],
+  "C2": [
+   "Tasks shift within roles"
+  ],
+  "C4": [
+   "Data and system foundation",
+   "Cross-functional or partner team"
+  ]
+ },
+ "04-JD.com": {
+  "T1": [
+   "Generate and converse"
+  ],
+  "T2": [
+   "In-house"
+  ],
+  "U1": [
+   "Customers"
+  ],
+  "U2": [
+   "AI acts without review"
+  ],
+  "U3": [
+   "Live at scale"
+  ],
+  "U4": [
+   "Automation",
+   "Innovation"
+  ],
+  "C1": [
+   "Offering and business model"
+  ],
+  "C2": [
+   "none reported"
+  ],
+  "C4": [
+   "Dedicated AI unit"
+  ]
+ },
+ "04-Michaels": {
+  "T1": [
+   "Generate and converse"
+  ],
+  "T2": [
+   "Vendor product"
+  ],
+  "U1": [
+   "Customers"
+  ],
+  "U2": [
+   "not reported"
+  ],
+  "U3": [
+   "Live at scale"
+  ],
+  "U4": [
+   "Hyper-personalization",
+   "Complementarity of people and AI"
+  ],
+  "C1": [
+   "Task level"
+  ],
+  "C2": [
+   "none reported"
+  ],
+  "C4": [
+   "none reported"
+  ]
+ },
+ "04-Ocado": {
+  "T1": [
+   "Recognize"
+  ],
+  "T2": [
+   "In-house"
+  ],
+  "U1": [
+   "Front-line staff"
+  ],
+  "U2": [
+   "AI acts without review"
+  ],
+  "U3": [
+   "Live at scale"
+  ],
+  "U4": [
+   "Automation",
+   "Complementarity of people and AI"
+  ],
+  "C1": [
+   "Task level"
+  ],
+  "C2": [
+   "Tasks shift within roles"
+  ],
+  "C4": [
+   "Dedicated AI unit",
+   "Cross-functional or partner team",
+   "Data and system foundation"
+  ]
+ },
+ "04-bonprix": {
+  "T1": [
+   "Predict"
+  ],
+  "T2": [
+   "In-house"
+  ],
+  "U1": [
+   "Customers"
+  ],
+  "U2": [
+   "AI drafts or proposes, human decides"
+  ],
+  "U3": [
+   "Partial rollout"
+  ],
+  "U4": [
+   "Hyper-personalization"
+  ],
+  "C1": [
+   "not reported"
+  ],
+  "C2": [
+   "none reported"
+  ],
+  "C4": [
+   "Dedicated AI unit"
+  ]
+ }
+}

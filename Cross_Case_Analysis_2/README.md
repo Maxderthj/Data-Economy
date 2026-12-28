@@ -24,9 +24,10 @@ Started 2026-12-28 · Group 2, AI and data science in B2C retail · Branch `clau
 | 1 Blind coding | one new agent per case, one after the other | high | `2_Coding/` |
 | 2 Check | one new agent per case: first codes the case itself, only then sees the first coding | xhigh | `3_Check/` |
 | 3 Disputed values | a new agent, then a person decides | max | `3_Check/Disputed_values.md` |
-| 4 Cross-case analysis | a new agent; counts by script | xhigh | `4_Analysis/` |
-| 5 Check of the analysis | a new agent recounts and tests every claim | xhigh | `4_Analysis/` |
-| 6 Comparison with the first analysis | a new agent, after the freeze | open | open |
+| 4 Final coding | decided values entered by script; a new agent corrects evidence, profile and story after the check | high | `4_Final_coding/` |
+| 5 Cross-case analysis | a new agent; counts by script | xhigh | `5_Analysis/` |
+| 6 Check of the analysis | a new agent recounts and tests every claim | xhigh | `5_Analysis/` |
+| 7 Comparison with the first analysis | a new agent, after the freeze | open | open |
 
 One Claude session coordinates the steps. It prepares the folders, starts the agents, runs the scripts and commits after every case. It codes nothing.
 
@@ -49,7 +50,9 @@ One Claude session coordinates the steps. It prepares the folders, starts the ag
 
 - `1_Blind_rules/`: the rules and the tasks as given to the agents.
 - `2_Coding/`: one sheet per case, `Coding_results_2.csv`, and the JSON files both are generated from.
-- `3_Check/`, `4_Analysis/`: see "Steps".
+- `3_Check/`: agreement of the two blind codings, disputed values, decisions, personal sample.
+- `4_Final_coding/`: the final coding, the basis of the analysis.
+- `5_Analysis/`: counts and the cross-case analysis.
 - `tools/`: `validate.py` (values and quotes), `render.py` (sheets and table).
 
 ## Log
@@ -59,3 +62,4 @@ One Claude session coordinates the steps. It prepares the folders, starts the ag
 | 2026-12-28 | Protocol, blind rules and tools written | before the first coding |
 | 2026-12-28 | Step 1 finished: 20 of 20 cases coded | one agent per case, one after the other; every quote found on the stated page (four image-only quotes to be checked by eye); no agent opened files outside its case folder |
 | 2026-12-28 | Step 2 finished: 20 of 20 cases checked | the two blind codings agree in 168 of 180 values (93%); 22 values disputed, mostly C4 and U2 (`3_Check/Agreement.md`) |
+| 2026-12-28 | Step 3 finished: disputed values decided | 15 rule questions and 8 single points; 12 of 180 values change; C2 moves to the profile; REWE HOLMES stays as a pilot (`3_Check/Decisions.md`) |

@@ -1,0 +1,290 @@
+{
+ "case_id": "02-Shoeby",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Predict"
+   ],
+   "own_phase1": [
+    "Predict"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Predict"
+   ],
+   "reason": "All three passages exist and concern the AI Replenisher. What is sent to the ERP is a sales prediction, and the ERP's min/max limits are adjusted with it, which is the rule's own example for predict; the use-case title also names forecasting first. Counter-reading (recommend and optimize) rests on 'recommends small adjustments to replenishment' and stays possible, because the sources do not say whether WAIR or the ERP computes the new limits.",
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "intelligent sales predictions are sent directly"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "recommends small adjustments to"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "Vendor product"
+   ],
+   "own_phase1": [
+    "Vendor product"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Vendor product"
+   ],
+   "reason": "Shoeby chose a named product of WAIR that was running with its ERP within 10 days. 'Custom machine learning model' describes the product's configuration; no part of Shoeby in the development is reported.",
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "Shoeby chose the WAIR AI Replenisher"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Specialists and planners"
+   ],
+   "own_phase1": [
+    "Specialists and planners"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Specialists and planners"
+   ],
+   "reason": "The merchandisers are the only people described as working with the output, and they manage inventory as their main task. The coder's first quote describes the state before the AI; the second one carries the value.",
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "Shoeby merchandisers have the freedom to"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI acts, human supervises or overrides"
+   ],
+   "own_phase1": [
+    "AI acts, human supervises or overrides"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "AI acts, human supervises or overrides"
+   ],
+   "reason": "Automatic adjustment is the default in both sources; override and the switch to manual control are options. No approval step is described, so 'recommendations' alone does not make it a proposal system.",
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "are used to automatically adjust"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "override recommendations, set business rules"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Live at scale"
+   ],
+   "own_phase1": [
+    "Live at scale"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Live at scale"
+   ],
+   "reason": "All 240 physical stores, with first-year results. The 20% or 30% is the stock share kept for replenishment, not a rollout limit. Small point: the coder flags the state as of 2023-08-21 (web page) but quotes only the PDF of July 2023; the web page carries the same statement and should be cited as well.",
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-2023.pdf",
+     "page": 1,
+     "quote": "SKU-level sales predictions for the brand’s 240"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "year of implementing the AI Replenisher"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Automation"
+   ],
+   "own_phase1": [
+    "Automation"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Automation"
+   ],
+   "reason": "The sources name business targets and the lack of time for manual optimization, no value logic. Under P2 the AI takes over the adjusting of limits, so automation; the flag 'U4 inferred' is set correctly. Complementarity would need people who still decide by default.",
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 1,
+     "quote": "time and resources to manually optimize"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "are used to automatically adjust"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Process level"
+   ],
+   "own_phase1": [
+    "Process level"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Process level"
+   ],
+   "reason": "The rule by which stock is replenished changed: limits fixed at the initial distribution for the whole season became limits that follow predictions. That is 'decision logic redesigned'. The case is close to the lower boundary: sequence, team, ERP and the min/max mechanism stay, no decision moves between units, and the vendor advertises adding intelligence 'without breaking processes' (a general statement about its products). Suitable for the human spot check.",
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 1,
+     "quote": "replenishment was set to maintain these initial levels"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "are used to automatically adjust"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "add intelligence without breaking processes"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "Tasks shift within roles"
+   ],
+   "own_phase1": [
+    "Tasks shift within roles"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Tasks shift within roles"
+   ],
+   "reason": "The sources name the same group before (manual optimization of high and low performers) and after (automatic adjustment, with override, business rules and control mode), and report the time saved as a result. The value rests on this comparison; no source states a role change, and the new tasks are worded as a 'freedom'. The rationale overstates one point: the sources never say that merchandisers set the min/max limits by hand, only that they optimized products manually. A passage the coder did not use supports the value too: the team lacked resources to analyze sales trends per store, an analysis the AI now does. The profile field direction of work change rests on the same 'freedom' passage and is equally inferred.",
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "time to manually optimize the high and low"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "fraction of the time it previously took them"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "resources to analyze unique sales trends"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Data and system foundation"
+   ],
+   "own_phase1": [
+    "Data and system foundation"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "Data and system foundation"
+   ],
+   "reason": "Two readings remain equally defensible. For the value: the AI was integrated with Shoeby's ERP for the use case and predictions flow into it, which can be read as data integration. Against it (none reported): the rule names data integration, data quality work or system consolidation, and the sources describe only the connection of a ready tool to an existing ERP in 10 days, with low set-up effort as a selection criterion. If a mere interface counts, almost every vendor tool gets this code. The coder's first quote does not help, because it describes the product in general, not Shoeby; only the second passage is specific to the case. I coded the same value in phase 1 and keep it provisionally, but the group should decide the threshold once for all cases. Governance rules, training, AI unit, team and KPI change are rightly not coded.",
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "Shoeby implemented the AI Replenisher"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "with Microsoft Dynamics 365, powered by ACA"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "involve a long implementation process or require"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "reported_impact",
+   "problem": "The note reports 'overstock 22% to 5%' as a result. The calculation sheet on the same page shows that these figures are the overprediction share of the forecast (21,8% to 4,4%), not measured overstock. The page also does not say whether the comparison was measured in operation or calculated: it speaks of 'zero risk when implemented' and works with a '+1%' scenario.",
+   "correction": "Write 'overprediction 21.8% to 4.4%, labelled by the vendor as reduced overstock', and note that it is not stated whether forecast accuracy and overprediction were measured or simulated. The measured stock effects are inventory turnover +4% and end-stock -2% (V, 2023).",
+   "evidence": {
+    "pdf": "02-Shoeby_WAIR-2023.pdf",
+    "page": 1,
+    "quote": "Understock - meaning zero risk when implemented"
+   }
+  },
+  {
+   "field": "reported_impact",
+   "problem": "The value 'employee productivity' has no evidence passage in this field (evidence gap, the value is right).",
+   "correction": "Add the passage on the time saved.",
+   "evidence": {
+    "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+    "page": 2,
+    "quote": "fraction of the time it previously took them"
+   }
+  },
+  {
+   "field": "intended_outcome",
+   "problem": "The value 'revenue and sales' has no evidence passage; the only quote covers cost and waste (evidence gap, the value is right).",
+   "correction": "Add the passage on revenue.",
+   "evidence": {
+    "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+    "page": 2,
+    "quote": "maximize the revenue of their stock"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "Merchandisers no longer have to set limits by hand",
+   "problem": "Not in the sources. The old limits were 'set based on the initial distribution of the product', without saying by whom; only the optimization of high and low performers is called manual. The same wording is in the C2 rationale.",
+   "correction": "The limits are now adjusted automatically, where merchandisers before had time to optimize only the high and low performers by hand."
+  },
+  {
+   "text": "Replenishment moved from static to dynamic limits and now covers all products.",
+   "problem": "Incomplete: the replenishment concerns only the share of the stock kept back for it (20% in the text, 30% in the results box) and only the physical stores. The reader gets the impression that the AI steers the whole stock. The share appears only in the profile.",
+   "correction": "Add: 'It steers the part of the stock held back for replenishment (20% or 30%, the vendor gives both) in the physical stores.'"
+  },
+  {
+   "text": "The sources leave open [...] what changed for stores and warehouse.",
+   "problem": "Too absolute: the calculation sheet lists 10% fewer SKUs sent from the warehouse to the stores (54.837) and savings in picking and transport (EUR 15.903 in total). This is a calculation: 54.837 is 10% of the reduced overprediction of 548.369. No change of work there is described.",
+   "correction": "Write: 'The vendor calculates fewer shipments from the warehouse to the stores, but describes no change of work there.'"
+  }
+ ],
+ "missed": [
+  "PDF case study p. 2: 'The team also didn't have the resources to analyze unique sales trends of specific stores, which led to inaccurate sales predictions.' The analysis per store is work the AI now does; it supports C2 and C1 and is not quoted by the coder.",
+  "PDF case study p. 2: 'unique business insights and priorities' go into the model. Business knowledge of the retailer becomes an input of the AI; the coder lists it only as a data source. Who provides it is not stated.",
+  "Web page p. 1, calculation sheet: 'Reduced SKUs sent from Warehouse to Store' (-10%) with picking and transport savings. The only passage that touches the warehouse; calculated, not reported as a change.",
+  "Checked without finding: no passage on training, new roles, an AI team, governance, KPIs, staff numbers, acceptance or resistance. The coder's gaps are correct."
+ ]
+}

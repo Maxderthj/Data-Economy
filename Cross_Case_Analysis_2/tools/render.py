@@ -20,7 +20,7 @@ for f in sorted(glob.glob(os.path.join(R, "json", "*.json"))):
     o += [f"| {NAMES[k]} | **{c(val(D[k]['value']))}** | {c(D[k].get('confidence'))} | {evid(D[k].get('evidence'))} | {c(D[k].get('rationale'))} | {c(D[k].get('alternative'))} | {c(val(D[k].get('flags', [])))} |" for k in NAMES]
     o += ["", "## Case profile", "", "| Field | Value | Evidence | Note |", "| --- | --- | --- | --- |"]
     o += [f"| {k} | {c(val(P[k].get('value')))} | {evid(P[k].get('evidence'))} | {c(P[k].get('note'))} |" for k in PROF]
-    o += ["", "## The case", ""] + [f"- **{k.capitalize()}:** {d['story'].get(k, '')}" for k in ("before", "ai", "after", "result")]
+    o += ["", "## The case", ""] + [f"- **{'AI' if k == 'ai' else k.capitalize()}:** {d['story'].get(k, '')}" for k in ("before", "ai", "after", "result")]
     for t, k in (("What the dimensions do not capture", "notable"), ("Doubts and questions", "questions")):
         if d.get(k): o += ["", f"## {t}", ""] + [f"- {x}" for x in d[k]]
     open(os.path.join(R, d["case_id"] + "_coding_2.md"), "w", encoding="utf-8").write("\n".join(o) + "\n")

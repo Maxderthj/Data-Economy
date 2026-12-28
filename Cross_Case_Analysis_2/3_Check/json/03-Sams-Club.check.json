@@ -1,0 +1,330 @@
+{
+ "case_id": "03-Sams-Club",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Recognize"
+   ],
+   "own_phase1": [
+    "Recognize"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Recognize"
+   ],
+   "reason": "Both quoted passages exist and concern the exit technology. The output is a detection result (which items are in the cart, do they match the payment). No source describes control of gates, so 'Act physically' is out.",
+   "evidence": [
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 2,
+     "quote": "vision to identify the items in people’s shopping carts"
+    },
+    {
+     "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+     "page": 2,
+     "quote": "captures images of carts and verifies"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "In-house"
+   ],
+   "own_phase1": [
+    "In-house"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "In-house"
+   ],
+   "reason": "Chain Store Age says it literally, Silverstein names Sam's Club as developer. No vendor or partner appears in either PDF.",
+   "evidence": [
+    {
+     "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+     "page": 2,
+     "quote": "combination of in-house-developed computer vision and digital technology"
+    },
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 2,
+     "quote": "developed the equipment to address"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Customers"
+   ],
+   "own_phase1": [
+    "Customers"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Customers"
+   ],
+   "reason": "The passages carry the value: shoppers experience the result directly, and no source shows staff working with it. 'No direct user' is the serious rival (the output is a system check), but the shopper acts on it by leaving without the stop, so the 'no person acts on it' condition is not met. The coder's flag 'primary not stated' is right. The third quote ('member experience technology') says who the technology is for, not who receives the output, and adds little.",
+   "evidence": [
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 1,
+     "quote": "walk out without needing to show proof to an employee"
+    },
+    {
+     "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+     "page": 2,
+     "quote": "more than half of shoppers are experiencing friction-free exit"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI acts without review"
+   ],
+   "own_phase1": [
+    "AI acts without review"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "AI acts without review"
+   ],
+   "reason": "Where the AI clears a cart, the result takes effect without an employee checking it; this is the only mode the sources describe. The caveat must stay visible: this holds for about half of the shoppers only. That staff check or override the rest is plausible, but no passage says so, and coding it would fill a gap.",
+   "evidence": [
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 1,
+     "quote": "walk out without needing to show proof to an employee"
+    },
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 1,
+     "quote": "About half of customers who visit the locations"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Partial rollout"
+   ],
+   "own_phase1": [
+    "Partial rollout"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Partial rollout"
+   ],
+   "reason": "Named limit: about 120 of almost 600 stores as of 30 April / 2 May 2024. The chain-wide rollout by the end of 2024 is an announcement and does not count for U3.",
+   "evidence": [
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 2,
+     "quote": "about 120 of its almost 600 locations"
+    },
+    {
+     "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+     "page": 2,
+     "quote": "more than 120 stores, or over 20% of its total"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Automation"
+   ],
+   "own_phase1": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "Automation"
+   ],
+   "reason": "Automation is undisputed. Open is whether 'Complementarity of people and AI' is ticked as well (my phase 1 value). For it: U4 is non-exclusive, and in its announcement the company claims that the systems free door staff to help people as they shop, which fits the definition 'people and AI each do what they do best'. Against it: U4 ticks only what the sources name as a goal; the goal is stated separately as the shoppers' complaint about waiting, the freed staff time is only 'noted' as an effect, and P2 leads to automation when the AI takes over a task. After rereading I no longer hold my phase 1 value as clearly better: the wording 'as a goal' tips toward the coder. It stays disputed because the rules do not say whether a benefit the company claims counts as a goal. The answer should be the same for all cases with a 'frees staff to ...' statement.",
+   "evidence": [
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 2,
+     "quote": "to instead help people as they shop"
+    },
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 2,
+     "quote": "top complaint from shoppers"
+    },
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 1,
+     "quote": "automated receipt-verification technology at exits"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Process level"
+   ],
+   "own_phase1": [
+    "Process level"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Process level"
+   ],
+   "reason": "The check moves from a worker to the system, the stop at the exit is dropped for about half of the shoppers, and staff work around it changes; under P9 that is process level, customer interface. 'Task level' (one step automated) stays the second-best reading. Only the staff passage in Silverstein (p. 2) meets the P9 condition 'if staff work around it changes'; the value therefore hangs on one company sentence.",
+   "evidence": [
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 2,
+     "quote": "free workers who otherwise might be stationed at the door"
+    },
+    {
+     "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+     "page": 1,
+     "quote": "streamlining the process of exiting its stores"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "Tasks shift within roles"
+   ],
+   "own_phase1": [
+    "Tasks shift within roles"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Tasks shift within roles"
+   ],
+   "reason": "Same job, different tasks; no new role, no retraining and no move to another position is reported. The coder's anchor covers only the first half of the sentence (freed from the door); the second half carries the new task and should be added. One general company statement without numbers.",
+   "evidence": [
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 2,
+     "quote": "free workers who otherwise might be stationed at the door"
+    },
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 2,
+     "quote": "to instead help people as they shop"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "none reported"
+   ],
+   "own_phase1": [
+    "none reported"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "none reported"
+   ],
+   "reason": "I checked both PDFs for a unit, team, rules, training, data integration and KPIs: nothing is reported for the exit technology. 'Our team' is unspecific, learning from exit transactions is work on the AI itself (section 5), and the employee apps are other applications.",
+   "evidence": [
+    {
+     "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+     "page": 2,
+     "quote": "dedication of our team to deploy this member experience"
+    },
+    {
+     "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+     "page": 2,
+     "quote": "continue refining the technology as it gathers data"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "workforce_effect",
+   "problem": "The rule allows 'kept, staff redeployed' only when the sources say so. The coder's own note concedes that no source states that jobs are kept, and the C2 rationale rejects a move to another role. The sentence describes a task shift, already recorded in C2, and says nothing about jobs, hires or hours.",
+   "correction": "'not reported', with the note that freed door staff are to help shoppers (C). If the group reads 'freed ... to instead help' as redeployment, keep the value and flag it.",
+   "evidence": {
+    "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+    "page": 2,
+    "quote": "to instead help people as they shop"
+   }
+  },
+  {
+   "field": "customer_role",
+   "problem": "'Unchanged or no customer part' is defined as: no customer part, or the sources say it does not change. Here the case has a customer part and the sources report that it changes: showing the receipt falls away for about half of the shoppers. The coder names this gap in the note, but the value alone would count the case as 'unchanged', against the coder's own C1 (redesigned customer interface).",
+   "correction": "No listed value fits. Keep it only with a flag such as 'no value fits: customer step falls away' and let the group decide; do not count it as evidence for an unchanged customer role.",
+   "evidence": {
+    "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+    "page": 1,
+    "quote": "walk out without needing to show proof to an employee"
+   }
+  },
+  {
+   "field": "reported_impact",
+   "problem": "The note claims higher member satisfaction for the case. The quote attributes it to the exit technology and Scan & Go together, so it is not an effect of the main application alone.",
+   "correction": "Add 'claimed jointly for exit technology and Scan & Go, no figure (C)'.",
+   "evidence": {
+    "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+    "page": 2,
+    "quote": "Both exit technology and Scan & Go are driving"
+   }
+  },
+  {
+   "field": "reported_impact",
+   "problem": "Possible omission (judgment call): the freed staff time is used as a reported effect in C1, C2 and workforce_effect, but does not appear under reported impact.",
+   "correction": "Either add 'employee productivity' (claimed, no figure, C) or say in the note why the freed time is not counted.",
+   "evidence": {
+    "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+    "page": 2,
+    "quote": "free workers who otherwise might be stationed at the door"
+   }
+  },
+  {
+   "field": "scale_outlook",
+   "problem": "'Start January 2024' is given as the start of use. The sources date the announcement or unveiling to January 2024; when the first store went live is not stated.",
+   "correction": "'announced January 2024, about 120 of almost 600 stores by 30 April / 2 May 2024'.",
+   "evidence": {
+    "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+    "page": 2,
+    "quote": "since first announcing it in January 2024"
+   }
+  },
+  {
+   "field": "segment",
+   "problem": "Minor: the note 'general merchandise and groceries' is not worded in any source; only 'groceries and supplies' appears, in the passage on cake ordering.",
+   "correction": "'Warehouse club, division of Walmart Inc.' is enough.",
+   "evidence": {
+    "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+    "page": 2,
+    "quote": "shop for other groceries and supplies in a single"
+   }
+  },
+  {
+   "field": "direction_of_work_change",
+   "problem": "The value is right, but the anchor quotes only what staff are freed from, not the direction of the new work.",
+   "correction": "Use the second half of the same sentence as anchor.",
+   "evidence": {
+    "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+    "page": 2,
+    "quote": "to instead help people as they shop"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "Shoppers simply pass through; no staff user of the output is described.",
+   "problem": "Too general and in conflict with the story's own next paragraph: only about half (Silverstein) or more than half (Chain Store Age) leave without showing proof. No source says that all shoppers simply pass through.",
+   "correction": "'About half of the shoppers pass the exit without showing proof of payment; no staff user of the output is described.' The field main_application ('replacing the manual receipt check') needs the same limit, e.g. 'replacing it for about half of the shoppers'."
+  },
+  {
+   "text": "The company reports a 23% faster exit and higher member satisfaction, the latter without a figure.",
+   "problem": "The satisfaction claim covers 'both exit technology and Scan & Go' (Chain Store Age 2024, p. 2), not the exit technology alone.",
+   "correction": "'... and claims higher member satisfaction for the exit technology and Scan & Go together, without a figure.'"
+  },
+  {
+   "text": "No change in structures or responsibilities is reported.",
+   "problem": "Minor: the receipt check moves from a worker to the system, which is the coder's own reason for C1 process level. 'Responsibilities' contradicts this.",
+   "correction": "'No change in organizational structure or reporting lines is reported.'"
+  }
+ ],
+ "missed": [
+  "No passage about organizational change was overlooked. Its only trace is one sentence in Silverstein (2024, p. 2) on the freed door staff, which the coder uses; its second half ('to instead help people as they shop') is paraphrased but never quoted.",
+  "Dependence to note for the cross-case step: C1 (P9 condition), C2, workforce_effect and direction_of_work_change all rest on this single company sentence, reported by one article. The dimensions are not independent evidence of each other. The coder flags C1/C2 and names C2/workforce effect; the link to the direction of work change is not marked.",
+  "Source types and independence are correct: both are TP and repeat Co. Chain Store Age credits the photo to Business Wire, and Silverstein refers to the company announcement; this supports 'not independent'."
+ ]
+}

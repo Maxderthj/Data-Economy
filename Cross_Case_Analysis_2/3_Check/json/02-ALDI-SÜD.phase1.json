@@ -1,0 +1,243 @@
+{
+ "case_id": "02-ALDI-SÜD",
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Recommend and optimize"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 2,
+     "quote": "optimizes the decision on stock order quantities"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 7,
+     "quote": "determines markdowns through multi"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 6,
+     "quote": "SAM calculates the optimal stock allocation for each store"
+    }
+   ],
+   "reason": "The models compute the chosen option themselves: order quantities (MIP), store allocation (SAM), reallocations (ANA) and weekly markdowns (DAVE). The demand forecast (LightGBM) is only an input to the optimization.",
+   "alternative": "Predict, because machine learning proper is used mainly for demand prediction; weaker, since the output used in operations is the optimized order, allocation or markdown."
+  },
+  "T2": {
+   "value": [
+    "In-house"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 12,
+     "quote": "in-house and rapidly deployed, to the company"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 7,
+     "quote": "highlighted the urgent need for in-house development"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "contracted by ALDI to tackle these issues did not provide"
+    }
+   ],
+   "reason": "All components and software modules were developed in-house and run as proprietary on-premises software; external developers contracted earlier did not deliver a satisfactory solution.",
+   "alternative": "None with support; the external developers were not used for the solution."
+  },
+  "U1": {
+   "value": [
+    "Specialists and planners"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "National Buying and Services (NB&S) 12 months in"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 5,
+     "quote": "national order quantity determination process"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 5,
+     "quote": "Project Management NBPC refers to the project management"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "centrally prescribed markdowns through DAVE"
+    }
+   ],
+   "reason": "Flag: primary not stated. The paper puts the MIP for order quantities first (also the largest loss saving, 20.5% per year in Table 1); special buys are ordered by the national buying department. According to Figure 3 the weekly central price changes with DAVE belong to the project management of the national buying and procurement committee. The people who work with the main outputs are therefore central buyers and planners.",
+   "alternative": "Front-line staff: store employees carry out the prescribed markdowns and reallocations, warehouse operators can adjust SAM allocations, and the abstract names 40,000 store employees as affected (p. 2). Close second, because they receive part of the output; the forum page also lists stores first among the stakeholders."
+  },
+  "U2": {
+   "value": [
+    "AI acts, human supervises or overrides"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "centrally prescribed markdowns through DAVE"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 8,
+     "quote": "DAVE has automated these tasks"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 7,
+     "quote": "adjustments by warehouse operators"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 7,
+     "quote": "ANA include allowing users to exclude certain stores"
+    }
+   ],
+   "reason": "The models set allocations, reallocations and markdowns that apply as prescribed; people can adjust them (SAM), exclude stores or fix quotas (ANA). No source describes a release step for each proposal.",
+   "alternative": "AI drafts or proposes, human decides: for the MIP the sources do not say whether buyers review the order quantity before ordering."
+  },
+  "U3": {
+   "value": [
+    "Live at scale"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 4,
+     "quote": "stores prior to full deployment (Operational)"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 2,
+     "quote": "in 2021 for nationwide inventory clearance"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 11,
+     "quote": "a trend that has continued as of"
+    }
+   ],
+   "reason": "State as of 2024 (article published 2025). All components are shown as operational in Figure 1 (several after a regional test in about 100 stores) and are used nationwide in Germany. The limit to the special-buy range is the scope of the application, not of the rollout.",
+   "alternative": "Partial rollout, only for the DAVE SDP variant, which was still in testing until mid 2024 (Figure 1), and for the group, where the global rollout is only planned (p. 12)."
+  },
+  "U4": {
+   "value": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 8,
+     "quote": "DAVE has automated these tasks"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "research combined with enhanced responsibility among"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 10,
+     "quote": "markdowns with flexibility for store-level"
+    }
+   ],
+   "reason": "Automation: the goal is lower personnel costs for stock keeping, and DAVE takes over markdown and stock-keeping tasks. Complementarity: the stated objective combines central data-driven control with more responsibility for store employees, who decide on small leftover stock where the data are too poor for the model.",
+   "alternative": "Adding Innovation because of the Market-Whispering app (culture of innovation); not coded, as the app is a side component without AI and creates no new product, service or business model."
+  },
+  "C1": {
+   "value": [
+    "Process level"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 2,
+     "quote": "shift from decentralized to centralized approaches"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2024-Inventory-Control.pdf",
+     "page": 1,
+     "quote": "strategic shift from decentralized to centralized inventory control"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 4,
+     "quote": "for a standardized product life cycle"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 5,
+     "quote": "transformed its national order quantity determination process"
+    }
+   ],
+   "reason": "Type: decisions centralized and standardized across stores and regions. Order quantities, allocation and markdowns moved from best-practice rules of regions and stores to central models, while decisions on small leftover stock were delegated to stores.",
+   "alternative": "Internal integration (shared database, closer coordination of national buying and store operations); lower level, so the highest-level rule gives process level. No supplier process is redesigned."
+  },
+  "C2": {
+   "value": [
+    "Tasks shift within roles"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "employees now have an additional budget for local"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 10,
+     "quote": "tasks such as stacking and counting"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 10,
+     "quote": "more on improving store presentation with less effort"
+    }
+   ],
+   "reason": "Store employees keep their job but do less stacking, counting and markdown work, decide on local markdowns within a budget and spend more time on store presentation and staff training. Their work changes most.",
+   "alternative": "None reported is not tenable. New roles: the residual management and R&D functions in the author biographies (p. 15) are not described as new because of the case."
+  },
+  "C4": {
+   "value": [
+    "Data and system foundation",
+    "Changed performance criteria and incentives"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "We established an advanced database to"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 4,
+     "quote": "This system integrates master data"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "We defined loss targets to"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "a KPI dashboard to support effective decision"
+    }
+   ],
+   "reason": "Data and system foundation: an integrated database of master and transactional data was built for the project. Changed performance criteria: loss targets, the fill level and a KPI dashboard with KPI tracking were introduced where no comprehensive KPI system existed before.",
+   "alternative": "Governance rules: a minimum markdown of 35% per corporate policy (p. 7) and guidelines for leftover stock (p. 10) exist, but they are business constraints and process rules, not rules for the use of AI. Cross-functional or partner team: stores, national buying, project management and the board are named as stakeholders (forum page) and the authors come from several functions, but no team set up for the case is described."
+  }
+ }
+}

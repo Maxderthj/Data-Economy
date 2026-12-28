@@ -1,0 +1,197 @@
+{
+ "case_id": "01-REWE",
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Recognize"
+   ],
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "The AI then recognises the missing product"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "better at recognising anomalies"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "identify gaps on the shelf"
+    }
+   ],
+   "reason": "The output that reaches the store is a detected anomaly: an article that is missing, hidden or misplaced. The model of item relationships detects; no forecast, order or generated content is described.",
+   "alternative": "Analyze and explain: HOLMES analyses the company's own transaction data and the patterns are used 'to explain anomalies in sales' (02 p1). Close second; there, however, 'we' (the analysts) explain, while the AI recognises. flag: primary not stated"
+  },
+  "T2": {
+   "value": [
+    "In-house"
+   ],
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "Our analytics team is constantly on the lookout"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "we initially 'fed' the AI with thousands of receipts"
+    }
+   ],
+   "reason": "HOLMES is presented as a project of the own analytics team, which trained the model itself on own receipts; no vendor or partner is named.",
+   "alternative": "not reported: no sentence states literally who developed the tool or whether a purchased component is used."
+  },
+  "U1": {
+   "value": [
+    "Front-line staff"
+   ],
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "the tool is now supporting our store employees"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "who provide digital feedback on whether the AI has recognised"
+    }
+   ],
+   "reason": "Store employees at PENNY receive the list of suspected gaps, look for the items and give feedback.",
+   "alternative": "Specialists and planners: the analytics team also uses the patterns to explain sales anomalies, but it builds and runs the tool."
+  },
+  "U2": {
+   "value": [
+    "AI informs"
+   ],
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "thus helps to identify gaps on the shelf"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "in finding items that are hidden on the shelf"
+    }
+   ],
+   "reason": "The AI points out a probably missing item; the sources describe no proposed order or action and nothing that takes effect by itself. Staff look and act.",
+   "alternative": "AI drafts or proposes, human decides: staff work through a list and judge whether each detected anomaly is correct, which can be read as reviewing a proposal."
+  },
+  "U3": {
+   "value": [
+    "Pilot"
+   ],
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "during the pilot phase in"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "around 100 PENNY stores"
+    }
+   ],
+   "reason": "The only statement on the stage is the pilot phase in around 100 PENNY stores (14 Feb 2024). The later source (7 May 2025) still speaks of 'the HOLMES project' and gives no rollout or number of stores. flag: state as of 2024-02-14",
+   "alternative": "Live at scale under P1: the May 2025 source describes use in the stores in the present tense and names no limit; weak, because the last named limit is not lifted."
+  },
+  "U4": {
+   "value": [
+    "Complementarity of people and AI"
+   ],
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "Together with the AI, we can significantly improve the availability"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "The sophisticated technology can support the"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 1,
+     "quote": "integrate it as a complementary"
+    }
+   ],
+   "reason": "The AI finds the anomaly in the receipts, staff check the shelf and send feedback that improves the AI. The stated aim is to support staff and make their work easier. The 'complementary value driver' passage concerns the whole company and only backs this up.",
+   "alternative": "Automation in addition: the detection of gaps is taken over by the AI. Not named as a goal; staff still search and decide."
+  },
+  "C1": {
+   "value": [
+    "Task level"
+   ],
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "the market employees now support the work on the list"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "who provide digital feedback on whether the AI has recognised"
+    }
+   ],
+   "reason": "One step of shelf checking changes: staff follow a list of detected gaps and report back digitally. No redesigned sequence, shifted decision right or coupling of functions is reported.",
+   "alternative": "not reported: the sources never describe how the work was done before, and the feedback is said to come 'without any additional effort'."
+  },
+  "C2": {
+   "value": [
+    "Tasks shift within roles"
+   ],
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "the market employees now support the work on the list"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "who provide digital feedback on whether the AI has recognised"
+    }
+   ],
+   "reason": "Same job, additional or different task: working with the list and judging the AI's hits. flag: same passage as C1",
+   "alternative": "none reported: no source speaks of a role change in words. The 'expand our workforce' passage (01 p2) concerns the analytics staff in general, not HOLMES, so it is no evidence for new roles."
+  },
+  "C4": {
+   "value": [
+    "Dedicated AI unit",
+    "Cross-functional or partner team"
+   ],
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "Business Functions in the Analytics department"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "Our analytics team is constantly on the lookout"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 2,
+     "quote": "Product Owner Analytics, and Mirko Kopilas, Project Manager IT"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 2,
+     "quote": "Head of Digitalisation, Projects and Processes"
+    }
+   ],
+   "reason": "An analytics department with its own heads develops and runs HOLMES (dedicated unit). Analytics, IT projects and the digitalisation function of PENNY's sales department all speak for the project (cross-functional; no formal team is described, so this is the weaker tick).",
+   "alternative": "Dedicated AI unit only. Data and system foundation in addition would rest on training with 'billions of lines of till receipts' (01 p2); that is model training, not data integration or quality work, and the data-quality passage is about AI in general. Staff feedback on hits is a learning loop, not a governance rule."
+  }
+ }
+}

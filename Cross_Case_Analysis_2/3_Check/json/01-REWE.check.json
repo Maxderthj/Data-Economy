@@ -1,0 +1,335 @@
+{
+ "case_id": "01-REWE",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Recognize"
+   ],
+   "own_phase1": [
+    "Recognize"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Recognize"
+   ],
+   "reason": "Both quotes exist (01 p2), concern HOLMES and describe a detection. The purpose the 2024 source names first is finding items, so neither P4 nor P6 leads elsewhere; this makes my phase 1 flag 'primary not stated' unnecessary. 'Analyze and explain' stays the only serious rival (AI analyses own transaction data, patterns 'explain anomalies in sales'), but it is 'we' who explain, and staff receive items, not an analysis. This is the value most exposed to a rule gap: the examples for Recognize (objects, text, mood) do not mention anomalies in sales data. Whatever the group decides must be applied to all 20 cases.",
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "The AI then recognises the missing product"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "in finding items that are hidden on the shelf"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "which we then use to explain anomalies in sales"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "In-house"
+   ],
+   "own_phase1": [
+    "In-house"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "In-house"
+   ],
+   "reason": "Both quotes exist and concern HOLMES: project of the own analytics team, own training on receipts, no vendor or partner named. It remains an inference, since no sentence says who developed the software; 'medium' is the right confidence.",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "Our analytics team is constantly on the lookout"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "we initially 'fed' the AI with thousands of receipts"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Front-line staff"
+   ],
+   "own_phase1": [
+    "Front-line staff"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Front-line staff"
+   ],
+   "reason": "Value and sentence are right. The anchor the coder chose ('around 100 PENNY stores in finding items that are hidden') leaves out the user; replace it with the first half of the same sentence, which names the store employees.",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "the tool is now supporting our store employees"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI informs"
+   ],
+   "own_phase1": [
+    "AI informs"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "AI informs"
+   ],
+   "reason": "Both quotes exist and concern HOLMES. The text describes a pointer to a probably missing item, with no proposed order or action and nothing that takes effect by itself. The feedback concerns whether the detection was correct, not the approval of a proposal. Open point: the photo of a handheld on 01 p2 shows one article with lines of text and several options; it is too blurred to read, so it cannot settle whether the tool also instructs staff what to do.",
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "helps to identify gaps on the shelf"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "provide digital feedback on whether the AI has recognised anomalies"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Pilot"
+   ],
+   "own_phase1": [
+    "Pilot"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Pilot"
+   ],
+   "reason": "The pilot statement of 14 Feb 2024 is the only one on the stage. The article of 7 May 2025 still says 'project', reports neither a rollout nor an end of the pilot and links to the 2024 article. P1 needs a system in regular use without a named limit; the named limit was never lifted. The flag with the date is right. The state is almost three years old at the time of coding and should be read as 'last documented stage'.",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "during the pilot phase in"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "A good example is the HOLMES project"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Complementarity of people and AI"
+   ],
+   "own_phase1": [
+    "Complementarity of people and AI"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Complementarity of people and AI"
+   ],
+   "reason": "Both quotes exist and concern HOLMES, and P2 leads to the same value. The coder overlooked the only passage that names the logic almost literally ('complementary value driver', 01 p1); it is on company level, so the flag 'U4 inferred' can stay. The rationale says employees 'correct at the shelf': no source says so (see story_errors).",
+   "evidence": [
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "Together with the AI, we can significantly improve the availability"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 1,
+     "quote": "integrate it as a complementary"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Task level"
+   ],
+   "own_phase1": [
+    "Task level"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Task level"
+   ],
+   "reason": "Both quotes exist and concern HOLMES. Reported are single steps (work on the list, digital feedback) inside store work; nothing on sequence, decision rights, coupling of functions or standardization. 'Not reported' is weaker, because 'now' marks the feedback as new. The evidence is thin: the work before HOLMES is not described and the feedback is said to need no additional effort.",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "market employees now support the work on the list"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "provide digital feedback on whether the AI has recognised anomalies"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "Tasks shift within roles"
+   ],
+   "own_phase1": [
+    "Tasks shift within roles"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Tasks shift within roles"
+   ],
+   "reason": "Same passages as C1, both exist. A new task in an unchanged job fits the definition. New roles and reskilling are rightly rejected; the growth of the analytics workforce (01 p2) is general. The value rests on one small feedback task and on the coder's reading, not on a statement about roles; it should carry little weight in the cross-case comparison.",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "market employees now support the work on the list"
+    },
+    {
+     "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+     "page": 2,
+     "quote": "provide digital feedback on whether the AI has recognised anomalies"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Dedicated AI unit",
+    "Cross-functional or partner team"
+   ],
+   "own_phase1": [
+    "Dedicated AI unit",
+    "Cross-functional or partner team"
+   ],
+   "verdict": "evidence weak",
+   "recommended": [
+    "Dedicated AI unit",
+    "Cross-functional or partner team"
+   ],
+   "reason": "Dedicated AI unit is well supported by the Analytics department that runs HOLMES (02 p1); the 2021 quote (01 p1) is on company level and proves nothing for the case, so it belongs in the note. Cross-functional team: the quoted passage (02 p2) only says that two people from Analytics and IT Projects explain the project in a film. The better passage is the statement of the head of digitalisation in PENNY's sales department, who says 'we' check the learnt patterns in the market and help to improve them (02 p1-2). Even so, no source describes a joint team; if the group requires that, only 'Dedicated AI unit' remains. Rejecting data foundation and governance rules is right under section 6; note that section 5 sends 'work on the AI itself' to C4 if it was set up for the case, which could be argued for the training on receipts.",
+   "evidence": [
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "Business Functions in the Analytics department"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 1,
+     "quote": "we can not only check the patterns we have learnt"
+    },
+    {
+     "pdf": "02_How HOLMES finds missing articles — one.pdf",
+     "page": 2,
+     "quote": "explains Alexander Moser, Head of Digitalisation, Projects and Processes"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "main_challenge",
+   "problem": "The coder's own note says that the challenge is named for AI in general, not for HOLMES. The examples in the passage are article recommendations and price maintenance, i.e. other applications. Section 5 sends those to the notes. The coder applied this to intended_outcome (food spoilage and costs left out as group level) but not here.",
+   "correction": "none reported; keep data quality and system integration in the note as group-level challenges",
+   "evidence": {
+    "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+    "page": 2,
+    "quote": "specific recommendations of articles, a different level of accuracy"
+   }
+  },
+  {
+   "field": "segment",
+   "problem": "'PENNY discount format' is prior knowledge. Neither PDF says that PENNY is a discounter; 'Discount' appears only as a business unit in the page footer, without PENNY.",
+   "correction": "Grocery (food retail); pilot in PENNY stores",
+   "evidence": {
+    "pdf": "02_How HOLMES finds missing articles — one.pdf",
+    "page": 1,
+    "quote": "around 100 PENNY stores"
+   }
+  },
+  {
+   "field": "independent_sources",
+   "problem": "The field from section 7 is missing in the profile.",
+   "correction": "0 (both sources are type Co, as the coder's source list says correctly)",
+   "evidence": {
+    "pdf": "02_How HOLMES finds missing articles — one.pdf",
+    "page": 1,
+    "quote": "REWE Group - All rights reserved"
+   }
+  },
+  {
+   "field": "sources[1].key",
+   "problem": "'Holtzhausen et al. (2024)' credits the film. The byline names Judith Morgenschweis as author of the text, and all evidence comes from the text.",
+   "correction": "Morgenschweis (2024), film by Holtzhausen and Lam in the note",
+   "evidence": {
+    "pdf": "02_How HOLMES finds missing articles — one.pdf",
+    "page": 1,
+    "quote": "Judith Morgenschweis (Text)"
+   }
+  },
+  {
+   "field": "sources[1].note",
+   "problem": "The note omits that the English page is partly a machine translation. The wording that T1, C1 and C2 lean on ('recognise', 'support the work on the list') is translated.",
+   "correction": "Add: partially auto translated by DeepL; check the German original for the wording",
+   "evidence": {
+    "pdf": "02_How HOLMES finds missing articles — one.pdf",
+    "page": 1,
+    "quote": "Partially auto translated by DeepL"
+   }
+  },
+  {
+   "field": "genai",
+   "problem": "Value is plausible, but the note calls it purely inferred from the technique. A direct indication was overlooked: the 2025 article calls the AI used in the stores, among others for shelf maintenance, 'analytical AI'.",
+   "correction": "no (add this passage; HOLMES is not named in it)",
+   "evidence": {
+    "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+    "page": 1,
+    "quote": "Here, analytical AI"
+   }
+  },
+  {
+   "field": "reported_impact",
+   "problem": "'Not reported' is acceptable because no effect is measured, but the note is incomplete and misleading: the availability statement is about HOLMES, not a general one, and the claim that gaps are identified 'more quickly' is missing.",
+   "correction": "Keep not reported; add both qualitative claims (C, 2025-05-07) to the note",
+   "evidence": {
+    "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+    "page": 2,
+    "quote": "not in the right place more quickly"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "Jobs, roles and the store process are not described as changed. (story.after)",
+   "problem": "Contradicts the coder's own C2 value 'Tasks shift within roles', because it denies any change in roles.",
+   "correction": "Jobs and the store process as a whole are not described as changed; within the existing store role, working with the list and giving feedback are added."
+  },
+  {
+   "text": "In the pilot in about 100 PENNY stores, employees work with a list and report digitally whether an anomaly was real; ... The company says this takes no additional effort. (story.after)",
+   "problem": "Merges two states without naming the sources. Pilot, 100 stores and list come from 2024 (02 p1); 'digital feedback' and 'without any additional effort' come from 2025 (01 p2), where neither pilot nor number of stores is mentioned.",
+   "correction": "Name source and page for each statement: list and feedback in the pilot (2024, p. 1); digital feedback without additional effort (2025, p. 2)."
+  },
+  {
+   "text": "employees check and correct at the shelf (rationale of U4)",
+   "problem": "No source says that employees close the gap. The coder's story lists exactly this as open ('who acts on a confirmed gap').",
+   "correction": "employees look for the item and give feedback on whether the anomaly was recognised correctly"
+  }
+ ],
+ "missed": [
+  "02 p1-2: The head of digitalisation in PENNY's sales department says that 'we' check the learnt patterns in practice in the market and help to keep improving them. This shows the sales line taking part in improving the model and is the best passage for the cross-functional value in C4.",
+  "01 p1: AI is integrated as a 'complementary value driver' in as many areas as possible (company level); it supports U4.",
+  "01 p2: AI processes are no longer part of expensive software packages but can be downloaded free of charge; a general statement that fits in-house building (T2) and belongs in the note on technique.",
+  "01 p3 and 02 p1: Julian Mennenöh is head of sales and business functions in the Analytics department in 2024; a teaser of August 2025 (cut off at the margin) links him to 'Analytics AI Strategy & Enablement'. This hints at a strategy and enablement function inside Analytics; company level, note only.",
+  "01 p2 (image): the teaser photo shows an employee's handheld (Zebra) with one article, its price and several lines of options. It suggests that hits are worked off on a mobile device in the store. The screen text is not legible; the film or the live page could clarify U2 and C1.",
+  "01 p2: 'market-specific recommendations of articles' is missing in other_applications."
+ ]
+}

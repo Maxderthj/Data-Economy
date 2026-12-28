@@ -1,0 +1,369 @@
+{
+ "case_id": "03-REWE",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Act physically"
+   ],
+   "own_phase1": [
+    "Act physically"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Act physically"
+   ],
+   "reason": "Same value. All three quotes exist and concern the store ovens. Recognition of the tray leads directly to hardware control (program start, blocked run), which the rules put under this value.",
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 6,
+     "quote": "Das Gerät startet automatisch das richtige Backprogramm"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 6,
+     "quote": "Der Backofen erkennt selbstständig falsche Bestückung"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "Vendor product"
+   ],
+   "own_phase1": [
+    "Vendor product"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Vendor product"
+   ],
+   "reason": "Same value. Precitaste arrived with an existing AI baking program and Rewe retrofitted ovens with it; the system still runs on the vendor's cloud. The coder's third quote (Welbilt 2018) only shows that an oven maker joined and does not carry 'vendor product'; the cloud passage on p. 5 is the better third anchor. Co-development stays the second reading, but no passage reports a joint build.",
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 2,
+     "quote": "stellte uns ein durch KI gestütztes Backprogramm vor"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 5,
+     "quote": "Precitaste Bake-IT-Cloud kann der Ofen zudem auf bereits hinterlegte"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Front-line staff"
+   ],
+   "own_phase1": [
+    "Front-line staff"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Front-line staff"
+   ],
+   "reason": "Same value. Store employees load, correct and can override the oven; field staff only view data.",
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 6,
+     "quote": "Der Mitarbeiter muss kein Programm mehr auswählen"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI acts, human supervises or overrides"
+   ],
+   "own_phase1": [
+    "AI acts, human supervises or overrides"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "AI acts, human supervises or overrides"
+   ],
+   "reason": "Same value. The oven acts by default and the employee can switch to manual operation. The source names no check in normal operation, so 'AI acts without review' is the second reading, but the explicit override decides it.",
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 5,
+     "quote": "hat der Mitarbeiter vor Ort die Möglichkeit, den Ofen manuell"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Partial rollout"
+   ],
+   "own_phase1": [
+    "Partial rollout"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Partial rollout"
+   ],
+   "reason": "Same value. A limit is named (about 650 stores) and the target of at least 90% of ovens lies in 2028.",
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "etwa 1.800 Backkammern in rund 650 Märkten angeschlossen"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 4,
+     "quote": "Mindestens 90 Prozent der Rewe-Backöfen"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Automation"
+   ],
+   "own_phase1": [
+    "Automation"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Automation"
+   ],
+   "reason": "Same value and same flag (U4 inferred). The manager names only business targets; under P2 the AI takes over program choice, start and loading check.",
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 2,
+     "quote": "Es geht um Effizienz sowohl bei den Prozessen"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 6,
+     "quote": "Der Mitarbeiter muss kein Programm mehr auswählen"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Process level"
+   ],
+   "own_phase1": [
+    "Process level"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Process level"
+   ],
+   "reason": "Same value; this is the least certain of the confirmed ones. The decision on program and permitted loading moves from the employee to one networked, AI-controlled standard. Against it: baking programs and training existed before, the sequence load-bake-unload stays, so 'Task level' is defensible. The coder does not quote the two passages that name central control: the strategic decision on p. 2 and the central control on p. 5. Both are partly future (target 2028, condition), so they support the value together with the coder's p. 3 quote, not alone. The p. 3 quote on the refused start describes the learning phase; p. 6 states the same in the present. The coder's gloss on p. 6, 'Results are now the same across regions', goes too far: the source says constant quality regardless of customers' regional preferences.",
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "die Qualität hat im Endeffekt der Mitarbeiter vor Ort bestimmt"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 2,
+     "quote": "technisch zentral vernetzt, gesteuert mithilfe künstlicher"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 5,
+     "quote": "dann funktioniert die zentrale Steuerung der Backkammern"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 6,
+     "quote": "Der Backofen erkennt selbstständig falsche Bestückung"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "Tasks shift within roles"
+   ],
+   "own_phase1": [
+    "Tasks shift within roles"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Tasks shift within roles"
+   ],
+   "reason": "Same value. Same job, different tasks for store staff. The coder leaves out that field staff now have data access to their stores (used only under C4); this adds a second affected group but no further value.",
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 6,
+     "quote": "Der Mitarbeiter muss kein Programm mehr auswählen"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "hat der Außendienst der Rewe einen Zugang"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "own_phase1": [
+    "Data and system foundation"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "Data and system foundation"
+   ],
+   "reason": "'Data and system foundation' is right in both codings. 'Cross-functional or partner team' is not carried by the passages: 'ins Boot' says that an oven maker joined as supplier, and 'weitere technische Partner mit an Bord' is a wish of the manager, not reported change. The source describes no joint group, no people from several Rewe functions working on it, and one responsible manager whose link to departments and sales organizations is his general job (p. 2), not a set-up for this case. The coder rejects co-development in T2 on the same ground and calls this tick the weaker one. The opposite reading rests on the literal wording 'people from partners working on the use case' and on the tests with Precitaste, Convotherm and Debag. If the group accepts it, nearly every vendor case would get the tick, so this needs one rule for all cases.",
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "Die Daten werden zentral bei der Rewe digital in Köln"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "2018 kam Welbilt mit dem Convotherm ins Boot"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 5,
+     "quote": "hätte allerdings gerne weitere technische Partner mit an Bord"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 5,
+     "quote": "Testläufe mit der Debag"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 2,
+     "quote": "verantwortlich für die Umsetzung des Projektes"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "other_applications (power and water)",
+   "problem": "Mistranslation: 'kontrolliert' means checked or monitored here, not controlled. The coder writes 'Real-time control of power and water use'. The status is also open: p. 3 says it can be done, p. 4 lists it among the goals for 2028.",
+   "correction": "Near-real-time monitoring of power and water use and support for maintenance via the same interface (p. 3 as possible today, p. 4 as goal for 2028).",
+   "evidence": {
+    "pdf": "03-REWE_Klopsch-2024.pdf",
+    "page": 3,
+    "quote": "Strom- und Wasserverbrauch der Öfen quasi in Echtzeit"
+   }
+  },
+  {
+   "field": "data_basis_origin",
+   "problem": "The value 'own' is plausible, but the only quote (300 baking runs) shows an amount, not an origin.",
+   "correction": "Keep 'own'; use the camera images of the trays in Rewe stores (p. 2) and the central storage (p. 3) as evidence. Keep the note that a contribution by Precitaste is not reported.",
+   "evidence": {
+    "pdf": "03-REWE_Klopsch-2024.pdf",
+    "page": 3,
+    "quote": "Die Daten werden zentral bei der Rewe digital in Köln"
+   }
+  },
+  {
+   "field": "direction_of_work_change",
+   "problem": "The value is the coder's inference; the source names no direction. The support for 'monitored' is weak: 'nahm jedes Backblech auf' describes the first test in 2016, and the profile entry does not say that persons cannot be recognized on the images.",
+   "correction": "Keep the value on the basis of the dropped program choice and the oven's signal (narrower, paced), mark it as inferred, and drop 'monitored' or add the p. 5 passage. Second reading: not reported.",
+   "evidence": {
+    "pdf": "03-REWE_Klopsch-2024.pdf",
+    "page": 5,
+    "quote": "man sieht den Menschen nicht, der den Ofen"
+   }
+  },
+  {
+   "field": "main_challenge (note on data protection)",
+   "problem": "The note links the data-protection question to the cameras in general. In the article the question concerns the planned single camera for the whole baking area.",
+   "correction": "Data-protection question raised for the planned single camera; answered with blurred images. The value 'data quality and integration' stays.",
+   "evidence": {
+    "pdf": "03-REWE_Klopsch-2024.pdf",
+    "page": 5,
+    "quote": "Dann brauche man nur eine Kamera"
+   }
+  },
+  {
+   "field": "reported_impact (note)",
+   "problem": "Incomplete: the 2019 test also reports a lower error rate and higher quality, not only sales. The time saving is tied to the oven's own loading signal, not to the system in general.",
+   "correction": "Add 'lower error rate and higher quality in the 2019 test (C, no figures)' and name the loading signal as the source of the time saving. Values stay.",
+   "evidence": {
+    "pdf": "03-REWE_Klopsch-2024.pdf",
+    "page": 3,
+    "quote": "Geringere Fehlerquote, gestiegene Qualität"
+   }
+  },
+  {
+   "field": "trigger_type",
+   "problem": "The quoted passage on differentiation from discounters is introduced as a goal, not as the trigger. The better anchor for 'strategic pressure' is the sentence that calls the program a strategic decision.",
+   "correction": "Keep 'strategic pressure' (low confidence) and add the passage on the strategic decision.",
+   "evidence": {
+    "pdf": "03-REWE_Klopsch-2024.pdf",
+    "page": 2,
+    "quote": "strategische Entscheidung der Rewe Group in Deutschland"
+   }
+  },
+  {
+   "field": "sources (Klopsch 2024: type TP, independent)",
+   "problem": "The type is right and the author is independent, but the results rest on the Rewe manager's statements. A computed count of 1 would hide that no effect is independently confirmed. 'All facts ... come from one Rewe manager' is slightly too strong: some statements, such as the first item of the box on p. 6, carry no attribution.",
+   "correction": "Keep TP with 'repeats Co'; show the count as 1, with 0 independent sources for the effects. Write 'nearly all facts'.",
+   "evidence": {
+    "pdf": "03-REWE_Klopsch-2024.pdf",
+    "page": 6,
+    "quote": "Er braucht keine Vorkenntnisse"
+   }
+  },
+  {
+   "field": "flags (P7)",
+   "problem": "The flag 'same passage as' is set only for C1 and C2. The same quotes also serve T1 and U2 (automatic start), U1, U4 and C2 (no program choice) and T2 and C4 (Welbilt).",
+   "correction": "Add the P7 flags to these dimensions.",
+   "evidence": {
+    "pdf": "03-REWE_Klopsch-2024.pdf",
+    "page": 6,
+    "quote": "Das Gerät startet automatisch das richtige Backprogramm"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "Timing has not changed: stores still bake mainly in the morning",
+   "problem": "The source does not compare before and after. It says that the networking made visible that stores bake mainly in the morning.",
+   "correction": "The networked ovens show that stores bake mainly in the morning; a digital baking plan is meant to extend baking into the afternoon (p. 5)."
+  },
+  {
+   "text": "The source is silent on jobs, training, new roles and employees' own view",
+   "problem": "Too absolute. The manager relays praise and time savings from the stores (pp. 4-5) and speaks of a steep learning curve and continued learning (p. 2).",
+   "correction": "The source is silent on jobs, on new roles and on training for the new system; employees' views appear only as feedback relayed by the manager."
+  },
+  {
+   "text": "with unsuitable products on one tray",
+   "problem": "The products were not unsuitable; the combination on one tray was wrong.",
+   "correction": "with products baked together that should never have been on the same tray (p. 3)"
+  },
+  {
+   "text": "the first camera test in 2016 showed a 65% error rate",
+   "problem": "The figure lacks the mark (C) and the limit that only some ovens had been retrofitted.",
+   "correction": "the first camera test in some retrofitted ovens in 2016 showed a 65% error rate (C, October 2024)"
+  },
+  {
+   "text": "(pp. 2-3) in 'before' and (pp. 3-6) in 'ai'",
+   "problem": "Page references incomplete: that staff chose the program follows from p. 6, and the camera with Precitaste software stands on p. 2.",
+   "correction": "before: pp. 2-3 and 6; ai: pp. 2-6"
+  },
+  {
+   "text": "notable: 'the system is meant to let untrained staff bake'; also U1 'Untrained store staff'",
+   "problem": "'ungeübte Mitarbeiter' means inexperienced staff. 'Untrained' suggests a statement about training that the source does not make.",
+   "correction": "inexperienced staff"
+  }
+ ],
+ "missed": [
+  "p. 2: the strategic decision to put baking in the stores on a new footing by 2028, centrally networked and AI-controlled. Strongest wording for C1, not quoted by the coder; partly a target.",
+  "p. 5: 'zentrale Steuerung der Backkammern' as the aim of the network. The coder uses the sentence only as a challenge, not for C1.",
+  "p. 4, map (image only): lines from all sales regions lead to 'Rewe digital', which is linked to a box 'KI'. Supports central data and control; does not show a dedicated AI unit.",
+  "p. 3: field staff can view the data of their stores. Coded under C4 only; it also changes how the sales organization can oversee stores (C2, C1).",
+  "p. 4: oven makers have support access, listed among the goals for 2028. Announced change, so no code, but it belongs in scale_outlook.",
+  "p. 3 against p. 4: the cloud is called 'Precitaste Bake-IT-Cloud' in the text and 'eigene Cloud' in the box on goals. Who owns the platform stays open; relevant for T2 and vendor dependence.",
+  "p. 2: 'alle eine steile Lernkurve durchlaufen', and learning continues today. No training measure, so no C4 tick, but it belongs in the story."
+ ]
+}

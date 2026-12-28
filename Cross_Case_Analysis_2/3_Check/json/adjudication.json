@@ -1,0 +1,3882 @@
+{
+ "questions": [
+  {
+   "id": "Q1",
+   "dimension": "T2",
+   "question": "Is it co-development if a platform vendor only helps to build the technical basis?",
+   "readings": {
+    "A": "No. What counts is who built the application itself.",
+    "B": "Yes. Any reported joint building counts, also of the technical basis."
+   },
+   "recommended": "A",
+   "certainty": "leaning",
+   "reason": "T2 asks who built the AI, and the main application is the assistant. The only passage about building the assistants names Best Buy's own teams, and section 6 counts builds on external models or cloud platforms as in-house. The consultants helped with a wider technical basis; that is recorded in C4 (partner team). The same line already holds for Kroger ('built with tech partners') and Ocado.",
+   "cases": [
+    {
+     "case_id": "04-Best-Buy",
+     "dimension": "T2",
+     "coding1": [
+      "Co-development"
+     ],
+     "under_A": [
+      "In-house"
+     ],
+     "under_B": [
+      "Co-development"
+     ],
+     "evidence": [
+      {
+       "pdf": "Best Buy case study _ Google Cloud.pdf",
+       "page": 3,
+       "quote": "internal Best Buy teams to build conversational voice and chat"
+      },
+      {
+       "pdf": "Best Buy case study _ Google Cloud.pdf",
+       "page": 2,
+       "quote": "Google Cloud Consulting, to build an AI-powered foundation"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Kroger",
+     "dimension": "T2",
+     "coding1": [
+      "Acquired"
+     ],
+     "under_A": [
+      "Acquired"
+     ],
+     "under_B": [
+      "Acquired"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+       "page": 1,
+       "quote": "built with tech partners Microsoft Azure, Databricks and Snowflake"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Ocado",
+     "dimension": "T2",
+     "coding1": [
+      "In-house"
+     ],
+     "under_A": [
+      "In-house"
+     ],
+     "under_B": [
+      "In-house"
+     ],
+     "evidence": [
+      {
+       "pdf": "Ocado_1.pdf",
+       "page": 2,
+       "quote": "TensorFlow helped Ocado adapt and extend"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Tchibo",
+     "dimension": "T2",
+     "coding1": [
+      "Co-development"
+     ],
+     "under_A": [
+      "Co-development"
+     ],
+     "under_B": [
+      "Co-development"
+     ],
+     "evidence": [
+      {
+       "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+       "page": 4,
+       "quote": "In close collaboration with Tchibo, an expert team from codecentric"
+      }
+     ]
+    },
+    {
+     "case_id": "03-JD.com",
+     "dimension": "T2",
+     "coding1": [
+      "Co-development"
+     ],
+     "under_A": [
+      "Co-development"
+     ],
+     "under_B": [
+      "Co-development"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-JD.com_Maiello-2021.pdf",
+       "page": 2,
+       "quote": "a team of researchers from JD.com, Shanghai University of Finance"
+      }
+     ]
+    },
+    {
+     "case_id": "02-Kotsovolos",
+     "dimension": "T2",
+     "coding1": [
+      "Vendor product"
+     ],
+     "under_A": [
+      "Vendor product"
+     ],
+     "under_B": [
+      "Vendor product"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+       "page": 1,
+       "quote": "in partnership with local ToolsGroup partner THellas"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q2",
+   "dimension": "U2",
+   "question": "What counts as human supervision of the AI?",
+   "readings": {
+    "A": "Only a reported check, approval, switch-off or correction of the AI's output.",
+    "B": "General oversight of the site and monitoring of the algorithms count too."
+   },
+   "recommended": "A",
+   "certainty": "leaning",
+   "reason": "Section 6 defines 'AI acts without review' by the output: it takes effect without anyone checking it, and an AI that sorts or routes items belongs here even if people then work on them. Monitoring algorithms is work on the AI itself (section 5). The sentence on oversight speaks about automated warehouses in general. If monitoring counted, Ocado would have to change as well.",
+   "cases": [
+    {
+     "case_id": "03-JD.com",
+     "dimension": "U2",
+     "coding1": [
+      "AI acts without review"
+     ],
+     "under_A": [
+      "AI acts without review"
+     ],
+     "under_B": [
+      "AI acts, human supervises or overrides"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-JD.com_Maiello-2021.pdf",
+       "page": 2,
+       "quote": "which shelves to bring to which packers once every five"
+      },
+      {
+       "pdf": "03-JD.com_Maiello-2021.pdf",
+       "page": 3,
+       "quote": "still need people to conduct oversight, service the robots"
+      },
+      {
+       "pdf": "03-JD.com_Maiello-2021.pdf",
+       "page": 3,
+       "quote": "all are continuously monitored and updated"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Ocado",
+     "dimension": "U2",
+     "coding1": [
+      "AI acts without review"
+     ],
+     "under_A": [
+      "AI acts without review"
+     ],
+     "under_B": [
+      "AI acts, human supervises or overrides"
+     ],
+     "evidence": [
+      {
+       "pdf": "Ocado_3.pdf",
+       "page": 3,
+       "quote": "at full scale and measuring its success rate"
+      }
+     ]
+    },
+    {
+     "case_id": "02-ALDI-SÜD",
+     "dimension": "U2",
+     "coding1": [
+      "AI acts, human supervises or overrides"
+     ],
+     "under_A": [
+      "AI acts, human supervises or overrides"
+     ],
+     "under_B": [
+      "AI acts, human supervises or overrides"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+       "page": 7,
+       "quote": "adjustments by warehouse operators"
+      },
+      {
+       "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+       "page": 7,
+       "quote": "exclude certain stores from the reallocation process"
+      }
+     ]
+    },
+    {
+     "case_id": "02-Shoeby",
+     "dimension": "U2",
+     "coding1": [
+      "AI acts, human supervises or overrides"
+     ],
+     "under_A": [
+      "AI acts, human supervises or overrides"
+     ],
+     "under_B": [
+      "AI acts, human supervises or overrides"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+       "page": 2,
+       "quote": "override recommendations, set business rules"
+      }
+     ]
+    },
+    {
+     "case_id": "03-REWE",
+     "dimension": "U2",
+     "coding1": [
+      "AI acts, human supervises or overrides"
+     ],
+     "under_A": [
+      "AI acts, human supervises or overrides"
+     ],
+     "under_B": [
+      "AI acts, human supervises or overrides"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-REWE_Klopsch-2024.pdf",
+       "page": 5,
+       "quote": "hat der Mitarbeiter vor Ort die Möglichkeit, den Ofen manuell"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Rossmann",
+     "dimension": "U2",
+     "coding1": [
+      "AI acts without review"
+     ],
+     "under_A": [
+      "AI acts without review"
+     ],
+     "under_B": [
+      "AI acts without review"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+       "page": 2,
+       "quote": "Weiterleitung vollständig aufbereiteter Fälle an menschliche Servicekräfte"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Best-Buy",
+     "dimension": "U2",
+     "coding1": [
+      "AI acts without review"
+     ],
+     "under_A": [
+      "AI acts without review"
+     ],
+     "under_B": [
+      "AI acts without review"
+     ],
+     "evidence": [
+      {
+       "pdf": "Best Buy case study _ Google Cloud.pdf",
+       "page": 5,
+       "quote": "Customers handled routine tasks without needing assistance"
+      }
+     ]
+    },
+    {
+     "case_id": "04-JD.com",
+     "dimension": "U2",
+     "coding1": [
+      "AI acts without review"
+     ],
+     "under_A": [
+      "AI acts without review"
+     ],
+     "under_B": [
+      "AI acts without review"
+     ],
+     "evidence": [
+      {
+       "pdf": "JD.com_1.pdf",
+       "page": 3,
+       "quote": "the system redirected it to"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q3",
+   "dimension": "U2",
+   "question": "Does a ranked task list only inform, or does it propose?",
+   "readings": {
+    "A": "The content decides. If the output names an action, an option, an amount or a draft that a person can take over or not, it is a proposal. If it only reports a state or a finding, it informs.",
+    "B": "The human step decides. It is a proposal only if the source shows a person who checks, accepts or rejects it."
+   },
+   "recommended": "A",
+   "certainty": "leaning",
+   "reason": "Section 6 defines 'AI informs' by its content: insight without proposing a decision. A list that ranks what to do first proposes a decision. Reading B leads to odd results: REWE HOLMES would become a proposal because staff report whether a hit was right, while ShopRite's task lists would only inform.",
+   "cases": [
+    {
+     "case_id": "02-ShopRite",
+     "dimension": "U2",
+     "coding1": [
+      "AI drafts or proposes, human decides"
+     ],
+     "under_A": [
+      "AI drafts or proposes, human decides"
+     ],
+     "under_B": [
+      "AI informs"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+       "page": 1,
+       "quote": "Generate prioritized daily task lists by department and vendor"
+      },
+      {
+       "pdf": "02-ShopRite_Swedberg-2023.pdf",
+       "page": 1,
+       "quote": "what needs to be restocked first, which products need to"
+      },
+      {
+       "pdf": "02-ShopRite_Swedberg-2023.pdf",
+       "page": 1,
+       "quote": "to provide store teams with insight into shelf conditions"
+      }
+     ]
+    },
+    {
+     "case_id": "01-REWE",
+     "dimension": "U2",
+     "coding1": [
+      "AI informs"
+     ],
+     "under_A": [
+      "AI informs"
+     ],
+     "under_B": [
+      "AI drafts or proposes, human decides"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+       "page": 2,
+       "quote": "helps to identify gaps on the shelf"
+      },
+      {
+       "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+       "page": 2,
+       "quote": "provide digital feedback on whether the AI has recognised anomalies"
+      }
+     ]
+    },
+    {
+     "case_id": "03-Coupang",
+     "dimension": "U2",
+     "coding1": [
+      "AI drafts or proposes, human decides"
+     ],
+     "under_A": [
+      "AI drafts or proposes, human decides"
+     ],
+     "under_B": [
+      "AI informs"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+       "page": 6,
+       "quote": "informs the vendor of the appropriate number of trucks"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Otto",
+     "dimension": "U2",
+     "coding1": [
+      "AI drafts or proposes, human decides"
+     ],
+     "under_A": [
+      "AI drafts or proposes, human decides"
+     ],
+     "under_B": [
+      "AI informs"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+       "page": 4,
+       "quote": "prompts for text and image creation"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Tchibo",
+     "dimension": "U2",
+     "coding1": [
+      "AI drafts or proposes, human decides"
+     ],
+     "under_A": [
+      "AI drafts or proposes, human decides"
+     ],
+     "under_B": [
+      "AI drafts or proposes, human decides"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf",
+       "page": 3,
+       "quote": "Handlungsempfehlungen. Auf Anfrage kann der Agent"
+      },
+      {
+       "pdf": "01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf",
+       "page": 3,
+       "quote": "Entscheidungen im Außendienst"
+      }
+     ]
+    },
+    {
+     "case_id": "04-bonprix",
+     "dimension": "U2",
+     "coding1": [
+      "AI drafts or proposes, human decides"
+     ],
+     "under_A": [
+      "AI drafts or proposes, human decides"
+     ],
+     "under_B": [
+      "AI drafts or proposes, human decides"
+     ],
+     "evidence": [
+      {
+       "pdf": "Bonprix_1.pdf",
+       "page": 1,
+       "quote": "recommends a suitable size to existing customers"
+      },
+      {
+       "pdf": "Bonprix_2.pdf",
+       "page": 1,
+       "quote": "help Bonprix customers order the correct clothing size"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Kroger",
+     "dimension": "U2",
+     "coding1": [
+      "AI informs"
+     ],
+     "under_A": [
+      "AI informs"
+     ],
+     "under_B": [
+      "AI informs"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+       "page": 2,
+       "quote": "behavior so companies can make informed decisions around"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q4",
+   "dimension": "U2",
+   "question": "Does an assistant that answers by itself act, or does it only inform?",
+   "readings": {
+    "A": "It acts. The answer is the output, and it reaches the user without a check.",
+    "B": "It informs. The user decides what to do with the answer."
+   },
+   "recommended": "A",
+   "certainty": "leaning",
+   "reason": "'AI informs' stands for insight. These assistants settle a request in conversation, the answer reaches the user without a check, and they pass cases on, which section 6 puts under 'AI acts without review'. Best Buy and the JD.com chatbot work in the same way and already have this value.",
+   "cases": [
+    {
+     "case_id": "01-Rossmann",
+     "dimension": "U2",
+     "coding1": [
+      "AI acts without review"
+     ],
+     "under_A": [
+      "AI acts without review"
+     ],
+     "under_B": [
+      "AI informs"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+       "page": 4,
+       "quote": "führe auf dieser Basis eine natürliche Konversation"
+      },
+      {
+       "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+       "page": 3,
+       "quote": "automatisch den passenden Wissensartikel finden"
+      },
+      {
+       "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+       "page": 2,
+       "quote": "Weiterleitung vollständig aufbereiteter Fälle an menschliche Servicekräfte"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Best-Buy",
+     "dimension": "U2",
+     "coding1": [
+      "AI acts without review"
+     ],
+     "under_A": [
+      "AI acts without review"
+     ],
+     "under_B": [
+      "AI informs"
+     ],
+     "evidence": [
+      {
+       "pdf": "Best Buy case study _ Google Cloud.pdf",
+       "page": 3,
+       "quote": "walks them through the fix if possible"
+      },
+      {
+       "pdf": "Best Buy case study _ Google Cloud.pdf",
+       "page": 5,
+       "quote": "Customers handled routine tasks without needing assistance"
+      }
+     ]
+    },
+    {
+     "case_id": "04-JD.com",
+     "dimension": "U2",
+     "coding1": [
+      "AI acts without review"
+     ],
+     "under_A": [
+      "AI acts without review"
+     ],
+     "under_B": [
+      "AI informs"
+     ],
+     "evidence": [
+      {
+       "pdf": "JD.com_1.pdf",
+       "page": 1,
+       "quote": "efficiently handle customer queries"
+      },
+      {
+       "pdf": "JD.com_1.pdf",
+       "page": 3,
+       "quote": "the system redirected it to"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q5",
+   "dimension": "U4",
+   "question": "Does a claimed benefit count as a goal?",
+   "readings": {
+    "A": "No. Only what the sources name as an aim, a need or a purpose counts. If they name only a business target, rule P2 decides.",
+    "B": "Yes. A benefit that the company or the vendor reports counts as well."
+   },
+   "recommended": "A",
+   "certainty": "clear",
+   "reason": "Section 6 ticks 'every logic the sources name as a goal', and U4 asks what value the case is 'meant to create'. Reported effects belong to the profile. GUESS reports the freed energy as a result, Sam's Club only 'notes' the freed staff time, and for the JD.com chatbot matching the tone is a capability, not a stated aim. In all other cases the source states the aim itself.",
+   "cases": [
+    {
+     "case_id": "02-GUESS",
+     "dimension": "U4",
+     "coding1": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_A": [
+      "Automation"
+     ],
+     "under_B": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+       "page": 1,
+       "quote": "empowered us to dedicate our energy to what really matters"
+      },
+      {
+       "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+       "page": 1,
+       "quote": "The collaboration aimed to resolve challenges such as rigid store"
+      }
+     ]
+    },
+    {
+     "case_id": "04-JD.com",
+     "dimension": "U4",
+     "coding1": [
+      "Automation",
+      "Hyper-personalization",
+      "Innovation"
+     ],
+     "under_A": [
+      "Automation",
+      "Innovation"
+     ],
+     "under_B": [
+      "Automation",
+      "Hyper-personalization",
+      "Innovation"
+     ],
+     "evidence": [
+      {
+       "pdf": "JD.com_1.pdf",
+       "page": 3,
+       "quote": "respond with a tone that matches or acknowledges the tone"
+      },
+      {
+       "pdf": "JD.com_1.pdf",
+       "page": 4,
+       "quote": "lowering costs, increasing efficiency and enhancing experience"
+      }
+     ]
+    },
+    {
+     "case_id": "03-Sams-Club",
+     "dimension": "U4",
+     "coding1": [
+      "Automation"
+     ],
+     "under_A": [
+      "Automation"
+     ],
+     "under_B": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+       "page": 2,
+       "quote": "to instead help people as they shop"
+      },
+      {
+       "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+       "page": 2,
+       "quote": "developed the equipment to address what it said is a"
+      }
+     ]
+    },
+    {
+     "case_id": "02-Kotsovolos",
+     "dimension": "U4",
+     "coding1": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_A": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_B": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+       "page": 1,
+       "quote": "reacting to issues instead of focusing on strategic analysis"
+      }
+     ]
+    },
+    {
+     "case_id": "02-ShopRite",
+     "dimension": "U4",
+     "coding1": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_A": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_B": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+       "page": 1,
+       "quote": "help retail associates do more impactful, customer-facing work"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Best-Buy",
+     "dimension": "U4",
+     "coding1": [
+      "Automation",
+      "Complementarity of people and AI",
+      "Hyper-personalization"
+     ],
+     "under_A": [
+      "Automation",
+      "Complementarity of people and AI",
+      "Hyper-personalization"
+     ],
+     "under_B": [
+      "Automation",
+      "Complementarity of people and AI",
+      "Hyper-personalization"
+     ],
+     "evidence": [
+      {
+       "pdf": "Best Buy case study _ Google Cloud.pdf",
+       "page": 4,
+       "quote": "deliver self-service to callers and support customers who need"
+      },
+      {
+       "pdf": "Best Buy case study _ Google Cloud.pdf",
+       "page": 2,
+       "quote": "aims to bring the quality personal service of its physical"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Ocado",
+     "dimension": "U4",
+     "coding1": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_A": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_B": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "evidence": [
+      {
+       "pdf": "Ocado_3.pdf",
+       "page": 2,
+       "quote": "people who should be focused on resolving customer issues"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Rossmann",
+     "dimension": "U4",
+     "coding1": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_A": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_B": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+       "page": 2,
+       "quote": "den Mitarbeitern vor Ort den Arbeitsalltag zu erleichtern"
+      },
+      {
+       "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+       "page": 4,
+       "quote": "könnten mehr Zeit für den direkten Kundenkontakt"
+      }
+     ]
+    },
+    {
+     "case_id": "03-Zalando",
+     "dimension": "U4",
+     "coding1": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_A": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_B": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Zalando_FashionUnited-2026.pdf",
+       "page": 2,
+       "quote": "automation that works with our people, not alongside them"
+      },
+      {
+       "pdf": "03-Zalando_Rogerson-2025.pdf",
+       "page": 2,
+       "quote": "both to make the work of employees easier"
+      }
+     ]
+    },
+    {
+     "case_id": "02-ALDI-SÜD",
+     "dimension": "U4",
+     "coding1": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_A": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_B": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+       "page": 3,
+       "quote": "combined with enhanced responsibility among store employees"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Michaels",
+     "dimension": "U4",
+     "coding1": [
+      "Hyper-personalization",
+      "Complementarity of people and AI"
+     ],
+     "under_A": [
+      "Hyper-personalization",
+      "Complementarity of people and AI"
+     ],
+     "under_B": [
+      "Hyper-personalization",
+      "Complementarity of people and AI"
+     ],
+     "evidence": [
+      {
+       "pdf": "Michaels_2.pdf",
+       "page": 3,
+       "quote": "insights that would allow Michaels to make creative, strategic"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Tchibo",
+     "dimension": "U4",
+     "coding1": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_A": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "under_B": [
+      "Automation",
+      "Complementarity of people and AI"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_Tchibo investiert in KI-Agenten.pdf",
+       "page": 2,
+       "quote": "Ziel sei, Mitarbeiter aller Business-Bereiche für den"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Kroger",
+     "dimension": "U4",
+     "coding1": [
+      "Hyper-personalization",
+      "Innovation",
+      "Selling data"
+     ],
+     "under_A": [
+      "Hyper-personalization",
+      "Innovation",
+      "Selling data"
+     ],
+     "under_B": [
+      "Hyper-personalization",
+      "Innovation",
+      "Selling data"
+     ],
+     "evidence": [
+      {
+       "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+       "page": 2,
+       "quote": "personalized and valuable experiences for shoppers across the path"
+      },
+      {
+       "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+       "page": 2,
+       "quote": "as it tries to build a robust retail media business"
+      }
+     ]
+    },
+    {
+     "case_id": "04-bonprix",
+     "dimension": "U4",
+     "coding1": [
+      "Hyper-personalization"
+     ],
+     "under_A": [
+      "Hyper-personalization"
+     ],
+     "under_B": [
+      "Hyper-personalization"
+     ],
+     "evidence": [
+      {
+       "pdf": "Bonprix_1.pdf",
+       "page": 3,
+       "quote": "strategic focus on data-driven personalisation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q6",
+   "dimension": "C1",
+   "question": "Is \"Task level\" right if the sources show the AI in a work step but not how staff work changed?",
+   "readings": {
+    "A": "Yes. The level describes the step the AI has entered. What staff do differently belongs to C2.",
+    "B": "No. Without a reported change in staff work the value is \"not reported\"."
+   },
+   "recommended": "A",
+   "certainty": "leaning",
+   "reason": "Section 6 defines the level by steps, not by people: 'steps inside an unchanged process'. The sources name the step the AI has entered (copy development at Michaels, picking and scanning at Zalando, texts and questions at OTTO). What staff do differently is a matter for C2. Reading B would change all three cases.",
+   "cases": [
+    {
+     "case_id": "04-Michaels",
+     "dimension": "C1",
+     "coding1": [
+      "Task level"
+     ],
+     "under_A": [
+      "Task level"
+     ],
+     "under_B": [
+      "not reported"
+     ],
+     "evidence": [
+      {
+       "pdf": "Michaels_1.pdf",
+       "page": 3,
+       "quote": "platform to help with copy development"
+      },
+      {
+       "pdf": "Michaels_1.pdf",
+       "page": 2,
+       "quote": "off-the-shelf pilots integrated into existing workflows"
+      }
+     ]
+    },
+    {
+     "case_id": "03-Zalando",
+     "dimension": "C1",
+     "coding1": [
+      "Task level"
+     ],
+     "under_A": [
+      "Task level"
+     ],
+     "under_B": [
+      "not reported"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Zalando_FashionUnited-2026.pdf",
+       "page": 2,
+       "quote": "delegating simple processes to AI-powered robots"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Otto",
+     "dimension": "C1",
+     "coding1": [
+      "Task level"
+     ],
+     "under_A": [
+      "Task level"
+     ],
+     "under_B": [
+      "not reported"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+       "page": 4,
+       "quote": "prompts for text and image creation"
+      },
+      {
+       "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+       "page": 3,
+       "quote": "this was the start of a new way of working"
+      }
+     ]
+    },
+    {
+     "case_id": "01-REWE",
+     "dimension": "C1",
+     "coding1": [
+      "Task level"
+     ],
+     "under_A": [
+      "Task level"
+     ],
+     "under_B": [
+      "Task level"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_How HOLMES finds missing articles — one.pdf",
+       "page": 1,
+       "quote": "market employees now support the work on the list with"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Ocado",
+     "dimension": "C1",
+     "coding1": [
+      "Task level"
+     ],
+     "under_A": [
+      "Task level"
+     ],
+     "under_B": [
+      "Task level"
+     ],
+     "evidence": [
+      {
+       "pdf": "Ocado_1.pdf",
+       "page": 1,
+       "quote": "have to spend hours categorising thousands of emails manually"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q7",
+   "dimension": "C2",
+   "question": "How concrete must a changed task be?",
+   "readings": {
+    "A": "The source must name at least one task that staff gave up, took on or now do differently.",
+    "B": "A general statement is enough, for example that work has changed or got easier."
+   },
+   "recommended": "A",
+   "certainty": "clear",
+   "reason": "Section 6 says 'same job, different tasks'; without a named task there is nothing to code. OTTO's sentence on a 'new way of working' names none, and the ambassador programme is company-wide (section 5). With reading B, Zalando would need the tick as well. GUESS stays as the weakest case: the manual work is named and the decisions are now automated.",
+   "cases": [
+    {
+     "case_id": "01-Otto",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles"
+     ],
+     "under_A": [
+      "none reported"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+       "page": 3,
+       "quote": "this was the start of a new way of working"
+      },
+      {
+       "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+       "page": 5,
+       "quote": "are also involved in our company-wide GenAI ambassador program"
+      }
+     ]
+    },
+    {
+     "case_id": "03-Zalando",
+     "dimension": "C2",
+     "coding1": [
+      "none reported"
+     ],
+     "under_A": [
+      "none reported"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Zalando_FashionUnited-2026.pdf",
+       "page": 2,
+       "quote": "delegating simple processes to AI-powered robots"
+      },
+      {
+       "pdf": "03-Zalando_Rogerson-2025.pdf",
+       "page": 2,
+       "quote": "both to make the work of employees easier"
+      }
+     ]
+    },
+    {
+     "case_id": "02-GUESS",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+       "page": 1,
+       "quote": "manual inventory adjustments"
+      },
+      {
+       "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+       "page": 1,
+       "quote": "automated inventory decisions"
+      },
+      {
+       "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+       "page": 1,
+       "quote": "empowered us to dedicate our energy to what really matters"
+      }
+     ]
+    },
+    {
+     "case_id": "03-Sams-Club",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+       "page": 2,
+       "quote": "stationed at the door to examine the contents of shopping"
+      },
+      {
+       "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+       "page": 2,
+       "quote": "to instead help people as they shop"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Best-Buy",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "Best Buy case study _ Google Cloud.pdf",
+       "page": 3,
+       "quote": "freeing call center staff to focus on more complex issues"
+      }
+     ]
+    },
+    {
+     "case_id": "01-REWE",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+       "page": 2,
+       "quote": "provide digital feedback on whether the AI has recognised anomalies"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Rossmann",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles",
+      "New roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles",
+      "New roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles",
+      "New roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+       "page": 2,
+       "quote": "Weiterleitung vollständig aufbereiteter Fälle an menschliche Servicekräfte"
+      },
+      {
+       "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+       "page": 5,
+       "quote": "von den Mitarbeitern im Filial-Support überprüft und gezielt optimiert"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Tchibo",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles",
+      "New roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles",
+      "New roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles",
+      "New roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+       "page": 5,
+       "quote": "continuously refine the necessary documentation"
+      }
+     ]
+    },
+    {
+     "case_id": "02-ALDI-SÜD",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+       "page": 10,
+       "quote": "tasks such as stacking and counting"
+      }
+     ]
+    },
+    {
+     "case_id": "02-Kotsovolos",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+       "page": 1,
+       "quote": "planners have moved from reactive firefighting to proactive optimization"
+      }
+     ]
+    },
+    {
+     "case_id": "02-Shoeby",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+       "page": 2,
+       "quote": "time to manually optimize the high and low"
+      }
+     ]
+    },
+    {
+     "case_id": "02-ShopRite",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-ShopRite_Swedberg-2023.pdf",
+       "page": 1,
+       "quote": "saving hours that previously were spent by staff members walking"
+      }
+     ]
+    },
+    {
+     "case_id": "03-JD.com",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-JD.com_Maiello-2021.pdf",
+       "page": 2,
+       "quote": "workers stay at stations while robots bring them products"
+      }
+     ]
+    },
+    {
+     "case_id": "03-REWE",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-REWE_Klopsch-2024.pdf",
+       "page": 6,
+       "quote": "Der Mitarbeiter muss kein Programm mehr auswählen"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Ocado",
+     "dimension": "C2",
+     "coding1": [
+      "Tasks shift within roles"
+     ],
+     "under_A": [
+      "Tasks shift within roles"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "Ocado_1.pdf",
+       "page": 1,
+       "quote": "have to spend hours categorising thousands of emails manually"
+      },
+      {
+       "pdf": "Ocado_1.pdf",
+       "page": 1,
+       "quote": "The customer service representative can then focus on solving"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Kroger",
+     "dimension": "C2",
+     "coding1": [
+      "none reported"
+     ],
+     "under_A": [
+      "none reported"
+     ],
+     "under_B": [
+      "none reported"
+     ],
+     "evidence": [
+      {
+       "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+       "page": 4,
+       "quote": "data scientists could spend more time on data science"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q8",
+   "dimension": "C2",
+   "question": "Do staff of suppliers and clients count in C2?",
+   "readings": {
+    "A": "No. C2 covers roles in the retailer's own organization.",
+    "B": "Yes. C2 covers everyone whose tasks change through the application."
+   },
+   "recommended": "A",
+   "certainty": "leaning",
+   "reason": "Where the rules mean staff of other organizations, they say so (U1); C2 does not. For applications that link organizations they name U1 and C1 as the place to record it, and Coupang has both values. The source speaks of vendors as firms and names no role. With reading B, Kroger (clients in self-service) and the JD.com chatbot (hotline staff in Datong) would have to change as well.",
+   "cases": [
+    {
+     "case_id": "03-Coupang",
+     "dimension": "C2",
+     "coding1": [
+      "none reported"
+     ],
+     "under_A": [
+      "none reported"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+       "page": 7,
+       "quote": "when vendors had predicted the appropriate number of"
+      },
+      {
+       "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+       "page": 7,
+       "quote": "trucks by themselves and registered it on the reservation system"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Kroger",
+     "dimension": "C2",
+     "coding1": [
+      "none reported"
+     ],
+     "under_A": [
+      "none reported"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_Kroger_s new private programmatic marke...-optimized audiences_ Marketing Dive.pdf",
+       "page": 2,
+       "quote": "KPM previously offered only managed services"
+      },
+      {
+       "pdf": "02_Kroger_s new private programmatic marke...-optimized audiences_ Marketing Dive.pdf",
+       "page": 2,
+       "quote": "marks the first time clients can get self-service access"
+      }
+     ]
+    },
+    {
+     "case_id": "04-JD.com",
+     "dimension": "C2",
+     "coding1": [
+      "none reported"
+     ],
+     "under_A": [
+      "none reported"
+     ],
+     "under_B": [
+      "Tasks shift within roles"
+     ],
+     "evidence": [
+      {
+       "pdf": "JD.com_1.pdf",
+       "page": 4,
+       "quote": "first handled by the robot customer service and seamlessly"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q9",
+   "dimension": "C4",
+   "question": "Must the AI team have been set up for this case?",
+   "readings": {
+    "A": "No. It is enough that the sources name a team for AI or data science and say that it built, runs or owns the application.",
+    "B": "Yes. The sources must say that the team was set up for this application."
+   },
+   "recommended": "A",
+   "certainty": "leaning",
+   "reason": "Section 6 defines the unit by its work ('a team whose main job is AI or data science') and asks whether it sets processes for the business units or advises them, which only a standing unit does. The condition 'set up for the case' in section 5 concerns the work and is met if the team built this application. General AI programmes do not count (OTTO's hub, Rossmann's AI team), because the sources do not tie them to the application.",
+   "cases": [
+    {
+     "case_id": "01-REWE",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_A": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_B": [
+      "Cross-functional or partner team"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_How HOLMES finds missing articles — one.pdf",
+       "page": 1,
+       "quote": "Our analytics team is constantly on the lookout"
+      }
+     ]
+    },
+    {
+     "case_id": "04-JD.com",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit"
+     ],
+     "under_A": [
+      "Dedicated AI unit"
+     ],
+     "under_B": [
+      "none reported"
+     ],
+     "evidence": [
+      {
+       "pdf": "JD.com_1.pdf",
+       "page": 1,
+       "quote": "used to be 10 people and has since expanded to"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Ocado",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_A": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_B": [
+      "Cross-functional or partner team"
+     ],
+     "evidence": [
+      {
+       "pdf": "Ocado_1.pdf",
+       "page": 2,
+       "quote": "developed by the Ocado Technology data science team"
+      }
+     ]
+    },
+    {
+     "case_id": "04-bonprix",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit"
+     ],
+     "under_A": [
+      "Dedicated AI unit"
+     ],
+     "under_B": [
+      "none reported"
+     ],
+     "evidence": [
+      {
+       "pdf": "Bonprix_1.pdf",
+       "page": 2,
+       "quote": "by a team of AI experts and programmers at bonprix"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Kroger",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+       "page": 1,
+       "quote": "data and analytics unit 84.51° unveiled a collaborative"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Otto",
+     "dimension": "C4",
+     "coding1": [
+      "Governance rules",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Governance rules",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Governance rules",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+       "page": 5,
+       "quote": "We have a large central AI hub"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Rossmann",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_ki-bei-rossmann.pdf",
+       "page": 1,
+       "quote": "interdisziplinäres KI-Team aus den Bereichen HR, IT und"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q10",
+   "dimension": "C4",
+   "question": "Do job titles prove a dedicated AI unit?",
+   "readings": {
+    "A": "No. The source must speak of a team and its AI work.",
+    "B": "Yes. Such a title shows that there is a unit."
+   },
+   "recommended": "A",
+   "certainty": "leaning",
+   "reason": "The rule asks for a team; a title names a person. For Tchibo the sources mention the manager's own teams but not what they do, and the only team named as developer belongs to the partner codecentric. bonprix also has a title, but there the source says that a team of AI experts built the feature.",
+   "cases": [
+    {
+     "case_id": "01-Tchibo",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_Tchibo investiert in KI-Agenten.pdf",
+       "page": 2,
+       "quote": "Head of Data & AI bei Tchibo"
+      },
+      {
+       "pdf": "02_Tchibo investiert in KI-Agenten.pdf",
+       "page": 2,
+       "quote": "die eigenen Teams im Blick"
+      },
+      {
+       "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+       "page": 6,
+       "quote": "Lead AI Platform & Engineering, Tchibo GmbH"
+      }
+     ]
+    },
+    {
+     "case_id": "04-bonprix",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit"
+     ],
+     "under_A": [
+      "Dedicated AI unit"
+     ],
+     "under_B": [
+      "Dedicated AI unit"
+     ],
+     "evidence": [
+      {
+       "pdf": "Bonprix_1.pdf",
+       "page": 2,
+       "quote": "Domain Lead AI & Data Science Services at bonprix"
+      },
+      {
+       "pdf": "Bonprix_1.pdf",
+       "page": 2,
+       "quote": "by a team of AI experts and programmers at bonprix"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Otto",
+     "dimension": "C4",
+     "coding1": [
+      "Governance rules",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Governance rules",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Governance rules",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+       "page": 3,
+       "quote": "we created the role of a chief AI officer"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q11",
+   "dimension": "C4",
+   "question": "Does a supplier's normal work count as a partner team?",
+   "readings": {
+    "A": "No. The source must show people of both sides working together on the application. Delivering, adapting or installing a product is covered by T2.",
+    "B": "Yes. Every named supplier or partner that works on the application counts."
+   },
+   "recommended": "A",
+   "certainty": "leaning",
+   "reason": "The value speaks of a team, and C4 asks what the organization set up. The rules name vendor and partner side by side, so a supplier is not a partner just because it delivers; delivery is covered by T2. At Michaels the supplier does all described steps alone, and for the REWE ovens suppliers only join or are wished for. Where the sources describe work side by side (ShopRite, Kotsovolos, Zalando, Best Buy, Tchibo), the tick stays.",
+   "cases": [
+    {
+     "case_id": "03-REWE",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-REWE_Klopsch-2024.pdf",
+       "page": 3,
+       "quote": "2018 kam Welbilt mit dem Convotherm ins Boot"
+      },
+      {
+       "pdf": "03-REWE_Klopsch-2024.pdf",
+       "page": 5,
+       "quote": "hätte allerdings gerne weitere technische Partner mit an Bord"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Michaels",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "Michaels_2.pdf",
+       "page": 3,
+       "quote": "Persado worked with Michaels with two goals in mind"
+      },
+      {
+       "pdf": "Michaels_2.pdf",
+       "page": 4,
+       "quote": "Persado then generated and deployed language experiments to feed"
+      }
+     ]
+    },
+    {
+     "case_id": "02-GUESS",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+       "page": 1,
+       "quote": "Guess partnered with Nextail to revolutionize their in-season"
+      }
+     ]
+    },
+    {
+     "case_id": "02-Shoeby",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+       "page": 2,
+       "quote": "AI Replenisher provides Shoeby with a custom machine learning model"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Rossmann",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+       "page": 2,
+       "quote": "auf Basis von ServiceNow Retail Service Management (RSM)"
+      }
+     ]
+    },
+    {
+     "case_id": "02-Kotsovolos",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Governance rules",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Governance rules",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Governance rules",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+       "page": 1,
+       "quote": "Working closely with Kotsovolos, we progressively refined models, data, and"
+      }
+     ]
+    },
+    {
+     "case_id": "02-ShopRite",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Training and enablement"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Training and enablement"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Training and enablement"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+       "page": 1,
+       "quote": "Simbe worked shoulder to shoulder with teams to integrate insights"
+      }
+     ]
+    },
+    {
+     "case_id": "03-Zalando",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team"
+     ],
+     "under_A": [
+      "Cross-functional or partner team"
+     ],
+     "under_B": [
+      "Cross-functional or partner team"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Zalando_FashionUnited-2026.pdf",
+       "page": 6,
+       "quote": "Zalando has a great team we collaborate with, both on"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Best-Buy",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation",
+      "Cross-functional or partner team"
+     ],
+     "under_A": [
+      "Data and system foundation",
+      "Cross-functional or partner team"
+     ],
+     "under_B": [
+      "Data and system foundation",
+      "Cross-functional or partner team"
+     ],
+     "evidence": [
+      {
+       "pdf": "Best Buy case study _ Google Cloud.pdf",
+       "page": 2,
+       "quote": "Google Cloud Consulting, to build an AI-powered foundation"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Tchibo",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+       "page": 4,
+       "quote": "In close collaboration with Tchibo, an expert team from codecentric"
+      },
+      {
+       "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+       "page": 5,
+       "quote": "the tech team works closely with the respective business units"
+      }
+     ]
+    },
+    {
+     "case_id": "03-JD.com",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-JD.com_Maiello-2021.pdf",
+       "page": 2,
+       "quote": "a team of researchers from JD.com, Shanghai University of Finance"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Kroger",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+       "page": 4,
+       "quote": "84.51° gathered a cross-functional team to rethink everything from"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q12",
+   "dimension": "C4",
+   "question": "Must the source name a team when people from several functions contribute?",
+   "readings": {
+    "A": "No. It is enough that the source shows people from at least two functions working on the application.",
+    "B": "Yes. The source must speak of a team or of close collaboration."
+   },
+   "recommended": "A",
+   "certainty": "leaning",
+   "reason": "The definition asks for people from several functions working on the use case, not for a named team. Coupang and REWE HOLMES have the tick on this basis; at Rossmann the IT team produced the knowledge articles and the store-support staff checked and improved them, so it must be treated alike. Watching staff (JD.com chatbot) or listing stakeholders (ALDI SÜD) is not enough.",
+   "cases": [
+    {
+     "case_id": "01-Rossmann",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+       "page": 5,
+       "quote": "Metzner und sein Team analysierten"
+      },
+      {
+       "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+       "page": 5,
+       "quote": "von den Mitarbeitern im Filial-Support überprüft und gezielt optimiert"
+      }
+     ]
+    },
+    {
+     "case_id": "03-Coupang",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+       "page": 4,
+       "quote": "interviews with the Coupang logistics managers"
+      },
+      {
+       "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+       "page": 6,
+       "quote": "After discussing with relevant departments, we agreed that it would"
+      }
+     ]
+    },
+    {
+     "case_id": "01-REWE",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_A": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_B": [
+      "Dedicated AI unit"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_How HOLMES finds missing articles — one.pdf",
+       "page": 1,
+       "quote": "but also help to keep improving them"
+      },
+      {
+       "pdf": "02_How HOLMES finds missing articles — one.pdf",
+       "page": 2,
+       "quote": "Projects and Processes - Sales Department at PENNY"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Ocado",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_A": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "evidence": [
+      {
+       "pdf": "Ocado_Medium_2.pdf",
+       "page": 6,
+       "quote": "the close collaboration between three departments"
+      }
+     ]
+    },
+    {
+     "case_id": "04-JD.com",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit"
+     ],
+     "under_A": [
+      "Dedicated AI unit"
+     ],
+     "under_B": [
+      "Dedicated AI unit"
+     ],
+     "evidence": [
+      {
+       "pdf": "JD.com_1.pdf",
+       "page": 2,
+       "quote": "We went to the frontlines to study from the top"
+      }
+     ]
+    },
+    {
+     "case_id": "02-ALDI-SÜD",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation",
+      "Changed performance criteria and incentives"
+     ],
+     "under_A": [
+      "Data and system foundation",
+      "Changed performance criteria and incentives"
+     ],
+     "under_B": [
+      "Data and system foundation",
+      "Changed performance criteria and incentives"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2024-Inventory-Control.pdf",
+       "page": 1,
+       "quote": "stakeholders involved (stores, national buying, project management, German board)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q13",
+   "dimension": "C4",
+   "question": "Does connecting the AI to existing systems count as a data and system foundation?",
+   "readings": {
+    "A": "Yes. It counts if the source reports that the AI was connected to another system of the retailer, or that data sources were linked for it. The size of the work does not matter. Naming the data the AI uses is not enough.",
+    "B": "No. The sources must report work on the data or systems themselves: sources brought together, data cleaned, systems merged."
+   },
+   "recommended": "A",
+   "certainty": "open",
+   "reason": "Section 6 names 'data integration' without a minimum size; reading B adds a threshold that is not in the rule and that the sources rarely allow to judge. With A, ShopRite (robot data run into the company's store app) and Ocado (the model sits in the contact-centre system) need the tick, as Coupang has it for the same kind of link. Close to a coin toss: a plug-in is hardly a foundation.",
+   "cases": [
+    {
+     "case_id": "02-ShopRite",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Training and enablement"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Training and enablement"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+       "page": 1,
+       "quote": "roll right into our technology ecosystem, sending real-time shelf condition"
+      },
+      {
+       "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+       "page": 1,
+       "quote": "our in-store mobile application presents a prioritized aisle by aisle"
+      },
+      {
+       "pdf": "02-ShopRite_Swedberg-2023.pdf",
+       "page": 1,
+       "quote": "It does not require any new infrastructure or"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Ocado",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_A": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "evidence": [
+      {
+       "pdf": "Ocado_3.pdf",
+       "page": 3,
+       "quote": "The model is now deployed within the contact system"
+      },
+      {
+       "pdf": "Ocado_Medium_2.pdf",
+       "page": 6,
+       "quote": "Working together allowed us to share data"
+      }
+     ]
+    },
+    {
+     "case_id": "02-Shoeby",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "none reported"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+       "page": 2,
+       "quote": "Shoeby implemented the AI Replenisher"
+      },
+      {
+       "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+       "page": 2,
+       "quote": "with Microsoft Dynamics 365, powered by ACA"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Otto",
+     "dimension": "C4",
+     "coding1": [
+      "Governance rules",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Governance rules",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Governance rules",
+      "Training and enablement"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+       "page": 4,
+       "quote": "ogGPT has connectors to the Otto"
+      }
+     ]
+    },
+    {
+     "case_id": "03-JD.com",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-JD.com_Maiello-2021.pdf",
+       "page": 3,
+       "quote": "integrated management layer meshes fulfillment with other systems"
+      }
+     ]
+    },
+    {
+     "case_id": "03-Coupang",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+       "page": 4,
+       "quote": "Integrated the trained model with the reservation system"
+      },
+      {
+       "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+       "page": 4,
+       "quote": "incorporating them with the data on the number of trucks"
+      }
+     ]
+    },
+    {
+     "case_id": "02-Kotsovolos",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Governance rules",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Governance rules",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Governance rules",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+       "page": 1,
+       "quote": "Automated daily data ingestion from SAP and connected systems"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Tchibo",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_Tchibo investiert in KI-Agenten.pdf",
+       "page": 3,
+       "quote": "vergangenen Jahren alle relevanten Daten zusammengetragen und verfügbar"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Best-Buy",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation",
+      "Cross-functional or partner team"
+     ],
+     "under_A": [
+      "Data and system foundation",
+      "Cross-functional or partner team"
+     ],
+     "under_B": [
+      "Data and system foundation",
+      "Cross-functional or partner team"
+     ],
+     "evidence": [
+      {
+       "pdf": "Best Buy case study _ Google Cloud.pdf",
+       "page": 2,
+       "quote": "link its customer records with its internal knowledge bases"
+      }
+     ]
+    },
+    {
+     "case_id": "03-REWE",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-REWE_Klopsch-2024.pdf",
+       "page": 3,
+       "quote": "Die Daten werden zentral bei der Rewe digital in"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Rossmann",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+       "page": 5,
+       "quote": "musste Rossmann die Datenbasis deutlich verbessern"
+      }
+     ]
+    },
+    {
+     "case_id": "02-ALDI-SÜD",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation",
+      "Changed performance criteria and incentives"
+     ],
+     "under_A": [
+      "Data and system foundation",
+      "Changed performance criteria and incentives"
+     ],
+     "under_B": [
+      "Data and system foundation",
+      "Changed performance criteria and incentives"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+       "page": 3,
+       "quote": "We established an advanced database to"
+      }
+     ]
+    },
+    {
+     "case_id": "02-GUESS",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+       "page": 1,
+       "quote": "making sure that our data was ready"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Kroger",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+       "page": 4,
+       "quote": "created templates, processes and automation in Databricks to"
+      }
+     ]
+    },
+    {
+     "case_id": "04-bonprix",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit"
+     ],
+     "under_A": [
+      "Dedicated AI unit"
+     ],
+     "under_B": [
+      "Dedicated AI unit"
+     ],
+     "evidence": [
+      {
+       "pdf": "Bonprix_1.pdf",
+       "page": 2,
+       "quote": "purchase and return history with detailed item data, such as"
+      }
+     ]
+    },
+    {
+     "case_id": "03-Sams-Club",
+     "dimension": "C4",
+     "coding1": [
+      "none reported"
+     ],
+     "under_A": [
+      "none reported"
+     ],
+     "under_B": [
+      "none reported"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+       "page": 2,
+       "quote": "match them with their payments"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q14",
+   "dimension": "C4",
+   "question": "Do training data and model building count as a data and system foundation?",
+   "readings": {
+    "A": "No. The definition names three kinds of work: data integration, data quality work, system consolidation. Training a model is none of them. It goes to the profile.",
+    "B": "Yes. Section 5 sends work on the AI itself to C4 if it was set up for the case."
+   },
+   "recommended": "A",
+   "certainty": "leaning",
+   "reason": "Section 5 says where work on the AI is recorded; section 6 says what the value means, and P6 refers to the definitions in section 6 when two codes are possible. Training a model is neither data integration nor data quality work nor system consolidation. Now only Michaels has the tick on this ground; Ocado, REWE HOLMES, bonprix, Sam's Club and the JD.com chatbot do not.",
+   "cases": [
+    {
+     "case_id": "04-Michaels",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Cross-functional or partner team"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "Michaels_2.pdf",
+       "page": 4,
+       "quote": "content to build a custom language model that is"
+      },
+      {
+       "pdf": "Michaels_2.pdf",
+       "page": 4,
+       "quote": "Persado then generated and deployed language experiments to feed"
+      }
+     ]
+    },
+    {
+     "case_id": "04-Ocado",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_A": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "Ocado_1.pdf",
+       "page": 2,
+       "quote": "data sets created by Ocado Technology"
+      }
+     ]
+    },
+    {
+     "case_id": "01-REWE",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_A": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+       "page": 2,
+       "quote": "the AI with billions of lines of till receipts so"
+      }
+     ]
+    },
+    {
+     "case_id": "04-bonprix",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit"
+     ],
+     "under_A": [
+      "Dedicated AI unit"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "Bonprix_1.pdf",
+       "page": 2,
+       "quote": "and transaction data, we have developed an AI model that"
+      }
+     ]
+    },
+    {
+     "case_id": "03-Sams-Club",
+     "dimension": "C4",
+     "coding1": [
+      "none reported"
+     ],
+     "under_A": [
+      "none reported"
+     ],
+     "under_B": [
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Sams-Club_Chain-Store-Age-2024.pdf",
+       "page": 2,
+       "quote": "constantly learning and improving across thousands of exit transactions"
+      }
+     ]
+    },
+    {
+     "case_id": "04-JD.com",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit"
+     ],
+     "under_A": [
+      "Dedicated AI unit"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "JD.com_1.pdf",
+       "page": 3,
+       "quote": "fully-customized to suit the unique needs of"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "Q15",
+   "dimension": "C4",
+   "question": "Do limits built into the system count as governance rules?",
+   "readings": {
+    "A": "No. Governance rules say how AI or data may be used: who approves, what must be checked, what the AI may not do. Business limits do not count. The word \"governance\" alone does not count.",
+    "B": "Yes. The words \"agreed limits\" cover every limit that the company sets for the output."
+   },
+   "recommended": "A",
+   "certainty": "clear",
+   "reason": "Section 6 speaks of 'rules the company sets for AI and data use in the case'; 'agreed limits' is an example of such rules. Assortment and shelf rules are commercial policy, and the partner's 'strong focus on governance' names no rule. With reading B, ALDI SÜD, Coupang, Shoeby and bonprix would need the tick as well. OTTO keeps it, because its guidelines are about the use of generative AI.",
+   "cases": [
+    {
+     "case_id": "02-Kotsovolos",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Governance rules",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Governance rules",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+       "page": 1,
+       "quote": "approved product mix and planogram rules as defined by"
+      },
+      {
+       "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+       "page": 1,
+       "quote": "combined with a strong focus on governance and continuous improvement"
+      }
+     ]
+    },
+    {
+     "case_id": "02-ALDI-SÜD",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation",
+      "Changed performance criteria and incentives"
+     ],
+     "under_A": [
+      "Data and system foundation",
+      "Changed performance criteria and incentives"
+     ],
+     "under_B": [
+      "Governance rules",
+      "Data and system foundation",
+      "Changed performance criteria and incentives"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+       "page": 7,
+       "quote": "DAVE also limits the number of markdowns per period"
+      }
+     ]
+    },
+    {
+     "case_id": "03-Coupang",
+     "dimension": "C4",
+     "coding1": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Cross-functional or partner team",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Cross-functional or partner team",
+      "Governance rules",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+       "page": 6,
+       "quote": "maintaining the ratio of underprediction at an appropriate level"
+      }
+     ]
+    },
+    {
+     "case_id": "02-Shoeby",
+     "dimension": "C4",
+     "coding1": [
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Governance rules",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+       "page": 2,
+       "quote": "override recommendations, set business rules"
+      }
+     ]
+    },
+    {
+     "case_id": "04-bonprix",
+     "dimension": "C4",
+     "coding1": [
+      "Dedicated AI unit"
+     ],
+     "under_A": [
+      "Dedicated AI unit"
+     ],
+     "under_B": [
+      "Dedicated AI unit",
+      "Governance rules"
+     ],
+     "evidence": [
+      {
+       "pdf": "Bonprix_1.pdf",
+       "page": 2,
+       "quote": "only makes a recommendation if the forecast accuracy is sufficiently"
+      }
+     ]
+    },
+    {
+     "case_id": "01-Otto",
+     "dimension": "C4",
+     "coding1": [
+      "Governance rules",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_A": [
+      "Governance rules",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "under_B": [
+      "Governance rules",
+      "Training and enablement",
+      "Data and system foundation"
+     ],
+     "evidence": [
+      {
+       "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+       "page": 5,
+       "quote": "providing clear governance guidelines and a data protection-compliant framework"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "single": [
+  {
+   "case_id": "01-Kroger",
+   "dimension": "T2",
+   "coding1": [
+    "Acquired"
+   ],
+   "recommended": [
+    "Acquired"
+   ],
+   "alternative": [
+    "In-house"
+   ],
+   "certainty": "leaning",
+   "reason": "The rule defines Acquired as buying the developer or its assets. The unit that built the application was formed from Kroger's purchase of Dunnhumby's assets. The later products (2017, 2021) speak for In-house, but the rule looks at the developer, not at the product.",
+   "evidence": [
+    {
+     "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+     "page": 3,
+     "quote": "formed as part of its acquisition of"
+    },
+    {
+     "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+     "page": 3,
+     "quote": "media, debuted two years later"
+    }
+   ]
+  },
+  {
+   "case_id": "01-Otto",
+   "dimension": "U1",
+   "coding1": [
+    "Specialists and planners"
+   ],
+   "recommended": [
+    "Specialists and planners"
+   ],
+   "alternative": [
+    "Front-line staff"
+   ],
+   "certainty": "open",
+   "reason": "The list has no value for 'all employees', so the choice is forced. The source places ogGPT in the business units and names texts, images and questions, which is office work. Keep the flag 'primary not stated' and do not use the value as a finding.",
+   "evidence": [
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "available to all employees"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 5,
+     "quote": "the heart of our business units"
+    },
+    {
+     "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+     "page": 4,
+     "quote": "prompts for text and image creation"
+    }
+   ]
+  },
+  {
+   "case_id": "02-ALDI-SÜD",
+   "dimension": "U1",
+   "coding1": [
+    "Front-line staff"
+   ],
+   "recommended": [
+    "Front-line staff"
+   ],
+   "alternative": [
+    "Specialists and planners"
+   ],
+   "certainty": "open",
+   "reason": "No source names a main user. P4 then takes the group named first in the company source, and both company texts name the stores before the buying department. For Specialists and planners speaks that the main model sets order quantities for the buying department and that Figure 3 gives the weekly price changes to the buying committee's project management.",
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2024-Inventory-Control.pdf",
+     "page": 1,
+     "quote": "stakeholders involved (stores, national buying, project management, German board)"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 2,
+     "quote": "positively impacting the daily operations of 40,000 store employees"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "centrally prescribed markdowns through DAVE"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "National Buying and Services (NB&S) 12 months in"
+    }
+   ]
+  },
+  {
+   "case_id": "02-Kotsovolos",
+   "dimension": "U2",
+   "coding1": [
+    "AI acts, human supervises or overrides"
+   ],
+   "recommended": [
+    "AI acts, human supervises or overrides"
+   ],
+   "alternative": [
+    "AI drafts or proposes, human decides"
+   ],
+   "certainty": "open",
+   "reason": "The only source calls the same output autonomous and speaks of proposals. P6 leads to the definitions, which fit both, and then to P4: the answer named first is the headline 'Autonomous Replenishment'. Planners work by exception, so people supervise. Against it: 'supplier order proposals' is close to the rule's own example for a proposal.",
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "With AI-Driven Forecasting and Autonomous Replenishment"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "automating store replenishment for Major Domestic Appliances (MDA)"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "This exception-driven planning approach allows planners to focus"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Daily replenishment and supplier order proposals"
+    }
+   ]
+  },
+  {
+   "case_id": "03-Coupang",
+   "dimension": "U2",
+   "coding1": [
+    "AI drafts or proposes, human decides"
+   ],
+   "recommended": [
+    "AI drafts or proposes, human decides"
+   ],
+   "alternative": [
+    "AI acts without review"
+   ],
+   "certainty": "open",
+   "reason": "The source does not say whether the supplier may change the number. Same path as for Kotsovolos: P6, then P4. The wording named first is that the number is displayed when suppliers make a request, which is a proposal. For 'AI acts without review' speaks that slots are later said to be allocated to suppliers.",
+   "evidence": [
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 4,
+     "quote": "displayed on the system right away when vendors make"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "informs the vendor of the appropriate number of trucks"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "too few slots are allocated to them"
+    }
+   ]
+  },
+  {
+   "case_id": "04-bonprix",
+   "dimension": "C1",
+   "coding1": [
+    "No direct work change"
+   ],
+   "recommended": [
+    "not reported"
+   ],
+   "alternative": [
+    "No direct work change"
+   ],
+   "certainty": "leaning",
+   "reason": "Section 5 allows 'No direct work change' only if the process is described in full, no employee appears in it and the AI does something nobody did before. The first two hold; for the third there is no passage, because no source says how size advice worked before. Section 5 then asks for 'not reported'. One article even links the feature to returns work that ties up staff, without details.",
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "then appears automatically on the product page"
+    },
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 2,
+     "quote": "has introduced a new tool for determining sizes"
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 3,
+     "quote": "tie up personnel resources in quality control and product"
+    }
+   ]
+  },
+  {
+   "case_id": "01-Tchibo",
+   "dimension": "C2",
+   "coding1": [
+    "Tasks shift within roles",
+    "New roles"
+   ],
+   "recommended": [
+    "Tasks shift within roles",
+    "New roles"
+   ],
+   "alternative": [
+    "Tasks shift within roles"
+   ],
+   "certainty": "leaning",
+   "reason": "The rule defines new roles as roles that did not exist before and lists 'enabler' as a type. The source says that AI Champions were established, in the paragraph on the platform. It may be only an extra duty, but no source says so. Rossmann's knowledge managers count in any case; OTTO's ambassadors belong to a company-wide programme.",
+   "evidence": [
+    {
+     "pdf": "01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf",
+     "page": 3,
+     "quote": "Ergänzend wurden AI Champions etabliert, die als Multiplikatoren"
+    }
+   ]
+  },
+  {
+   "case_id": "03-Zalando",
+   "dimension": "U2",
+   "coding1": [
+    "AI acts without review"
+   ],
+   "recommended": [
+    "AI acts without review"
+   ],
+   "alternative": [
+    "not reported"
+   ],
+   "certainty": "leaning",
+   "reason": "The value holds, only the quotes were weak: one belongs to the shoebox robot. Better passages show that the robots adjust their grip themselves and hand the item straight to the sorter; section 6 puts sorting and routing here. No source mentions a check.",
+   "evidence": [
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 2,
+     "quote": "seamless induction into automated pocket sorters"
+    },
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 2,
+     "quote": "recognise materials and shapes to adjust their grip in real-time"
+    }
+   ]
+  }
+ ],
+ "final_if_recommended": {
+  "01-Kroger": {
+   "T1": [
+    "Analyze and explain"
+   ],
+   "T2": [
+    "Acquired"
+   ],
+   "U1": [
+    "Suppliers and partners"
+   ],
+   "U2": [
+    "AI informs"
+   ],
+   "U3": [
+    "Live at scale"
+   ],
+   "U4": [
+    "Hyper-personalization",
+    "Innovation",
+    "Selling data"
+   ],
+   "C1": [
+    "Offering and business model"
+   ],
+   "C2": [
+    "none reported"
+   ],
+   "C4": [
+    "Dedicated AI unit",
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ]
+  },
+  "01-Otto": {
+   "T1": [
+    "Generate and converse"
+   ],
+   "T2": [
+    "In-house"
+   ],
+   "U1": [
+    "Specialists and planners"
+   ],
+   "U2": [
+    "AI drafts or proposes, human decides"
+   ],
+   "U3": [
+    "Live at scale"
+   ],
+   "U4": [
+    "Complementarity of people and AI"
+   ],
+   "C1": [
+    "Task level"
+   ],
+   "C2": [
+    "none reported"
+   ],
+   "C4": [
+    "Governance rules",
+    "Training and enablement",
+    "Data and system foundation"
+   ]
+  },
+  "01-REWE": {
+   "T1": [
+    "Recognize"
+   ],
+   "T2": [
+    "In-house"
+   ],
+   "U1": [
+    "Front-line staff"
+   ],
+   "U2": [
+    "AI informs"
+   ],
+   "U3": [
+    "Pilot"
+   ],
+   "U4": [
+    "Complementarity of people and AI"
+   ],
+   "C1": [
+    "Task level"
+   ],
+   "C2": [
+    "Tasks shift within roles"
+   ],
+   "C4": [
+    "Dedicated AI unit",
+    "Cross-functional or partner team"
+   ]
+  },
+  "01-Rossmann": {
+   "T1": [
+    "Generate and converse"
+   ],
+   "T2": [
+    "Vendor product"
+   ],
+   "U1": [
+    "Front-line staff"
+   ],
+   "U2": [
+    "AI acts without review"
+   ],
+   "U3": [
+    "Partial rollout"
+   ],
+   "U4": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "C1": [
+    "Process level"
+   ],
+   "C2": [
+    "Tasks shift within roles",
+    "New roles"
+   ],
+   "C4": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ]
+  },
+  "01-Tchibo": {
+   "T1": [
+    "Analyze and explain"
+   ],
+   "T2": [
+    "Co-development"
+   ],
+   "U1": [
+    "Specialists and planners"
+   ],
+   "U2": [
+    "AI drafts or proposes, human decides"
+   ],
+   "U3": [
+    "Live at scale"
+   ],
+   "U4": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "C1": [
+    "Internal integration"
+   ],
+   "C2": [
+    "Tasks shift within roles",
+    "New roles"
+   ],
+   "C4": [
+    "Cross-functional or partner team",
+    "Training and enablement",
+    "Data and system foundation"
+   ]
+  },
+  "02-ALDI-SÜD": {
+   "T1": [
+    "Recommend and optimize"
+   ],
+   "T2": [
+    "In-house"
+   ],
+   "U1": [
+    "Front-line staff"
+   ],
+   "U2": [
+    "AI acts, human supervises or overrides"
+   ],
+   "U3": [
+    "Live at scale"
+   ],
+   "U4": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "C1": [
+    "Process level"
+   ],
+   "C2": [
+    "Tasks shift within roles"
+   ],
+   "C4": [
+    "Data and system foundation",
+    "Changed performance criteria and incentives"
+   ]
+  },
+  "02-GUESS": {
+   "T1": [
+    "Recommend and optimize"
+   ],
+   "T2": [
+    "Vendor product"
+   ],
+   "U1": [
+    "Specialists and planners"
+   ],
+   "U2": [
+    "AI acts without review"
+   ],
+   "U3": [
+    "Partial rollout"
+   ],
+   "U4": [
+    "Automation"
+   ],
+   "C1": [
+    "Process level"
+   ],
+   "C2": [
+    "Tasks shift within roles"
+   ],
+   "C4": [
+    "Data and system foundation"
+   ]
+  },
+  "02-Kotsovolos": {
+   "T1": [
+    "Recommend and optimize"
+   ],
+   "T2": [
+    "Vendor product"
+   ],
+   "U1": [
+    "Specialists and planners"
+   ],
+   "U2": [
+    "AI acts, human supervises or overrides"
+   ],
+   "U3": [
+    "Live at scale"
+   ],
+   "U4": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "C1": [
+    "Process level"
+   ],
+   "C2": [
+    "Tasks shift within roles"
+   ],
+   "C4": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ]
+  },
+  "02-Shoeby": {
+   "T1": [
+    "Predict"
+   ],
+   "T2": [
+    "Vendor product"
+   ],
+   "U1": [
+    "Specialists and planners"
+   ],
+   "U2": [
+    "AI acts, human supervises or overrides"
+   ],
+   "U3": [
+    "Live at scale"
+   ],
+   "U4": [
+    "Automation"
+   ],
+   "C1": [
+    "Process level"
+   ],
+   "C2": [
+    "Tasks shift within roles"
+   ],
+   "C4": [
+    "Data and system foundation"
+   ]
+  },
+  "02-ShopRite": {
+   "T1": [
+    "Recognize"
+   ],
+   "T2": [
+    "Vendor product"
+   ],
+   "U1": [
+    "Front-line staff"
+   ],
+   "U2": [
+    "AI drafts or proposes, human decides"
+   ],
+   "U3": [
+    "Partial rollout"
+   ],
+   "U4": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "C1": [
+    "Internal integration"
+   ],
+   "C2": [
+    "Tasks shift within roles"
+   ],
+   "C4": [
+    "Cross-functional or partner team",
+    "Training and enablement",
+    "Data and system foundation"
+   ]
+  },
+  "03-Coupang": {
+   "T1": [
+    "Predict"
+   ],
+   "T2": [
+    "In-house"
+   ],
+   "U1": [
+    "Suppliers and partners"
+   ],
+   "U2": [
+    "AI drafts or proposes, human decides"
+   ],
+   "U3": [
+    "Live at scale"
+   ],
+   "U4": [
+    "Automation"
+   ],
+   "C1": [
+    "Network redesign"
+   ],
+   "C2": [
+    "none reported"
+   ],
+   "C4": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ]
+  },
+  "03-JD.com": {
+   "T1": [
+    "Act physically"
+   ],
+   "T2": [
+    "Co-development"
+   ],
+   "U1": [
+    "Front-line staff"
+   ],
+   "U2": [
+    "AI acts without review"
+   ],
+   "U3": [
+    "Live at scale"
+   ],
+   "U4": [
+    "Automation"
+   ],
+   "C1": [
+    "Process level"
+   ],
+   "C2": [
+    "Tasks shift within roles"
+   ],
+   "C4": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ]
+  },
+  "03-REWE": {
+   "T1": [
+    "Act physically"
+   ],
+   "T2": [
+    "Vendor product"
+   ],
+   "U1": [
+    "Front-line staff"
+   ],
+   "U2": [
+    "AI acts, human supervises or overrides"
+   ],
+   "U3": [
+    "Partial rollout"
+   ],
+   "U4": [
+    "Automation"
+   ],
+   "C1": [
+    "Process level"
+   ],
+   "C2": [
+    "Tasks shift within roles"
+   ],
+   "C4": [
+    "Data and system foundation"
+   ]
+  },
+  "03-Sams-Club": {
+   "T1": [
+    "Recognize"
+   ],
+   "T2": [
+    "In-house"
+   ],
+   "U1": [
+    "Customers"
+   ],
+   "U2": [
+    "AI acts without review"
+   ],
+   "U3": [
+    "Partial rollout"
+   ],
+   "U4": [
+    "Automation"
+   ],
+   "C1": [
+    "Process level"
+   ],
+   "C2": [
+    "Tasks shift within roles"
+   ],
+   "C4": [
+    "none reported"
+   ]
+  },
+  "03-Zalando": {
+   "T1": [
+    "Act physically"
+   ],
+   "T2": [
+    "Vendor product"
+   ],
+   "U1": [
+    "No direct user"
+   ],
+   "U2": [
+    "AI acts without review"
+   ],
+   "U3": [
+    "Partial rollout"
+   ],
+   "U4": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "C1": [
+    "Task level"
+   ],
+   "C2": [
+    "none reported"
+   ],
+   "C4": [
+    "Cross-functional or partner team"
+   ]
+  },
+  "04-Best-Buy": {
+   "T1": [
+    "Generate and converse"
+   ],
+   "T2": [
+    "In-house"
+   ],
+   "U1": [
+    "Customers"
+   ],
+   "U2": [
+    "AI acts without review"
+   ],
+   "U3": [
+    "Live at scale"
+   ],
+   "U4": [
+    "Automation",
+    "Complementarity of people and AI",
+    "Hyper-personalization"
+   ],
+   "C1": [
+    "Process level"
+   ],
+   "C2": [
+    "Tasks shift within roles"
+   ],
+   "C4": [
+    "Data and system foundation",
+    "Cross-functional or partner team"
+   ]
+  },
+  "04-JD.com": {
+   "T1": [
+    "Generate and converse"
+   ],
+   "T2": [
+    "In-house"
+   ],
+   "U1": [
+    "Customers"
+   ],
+   "U2": [
+    "AI acts without review"
+   ],
+   "U3": [
+    "Live at scale"
+   ],
+   "U4": [
+    "Automation",
+    "Innovation"
+   ],
+   "C1": [
+    "Offering and business model"
+   ],
+   "C2": [
+    "none reported"
+   ],
+   "C4": [
+    "Dedicated AI unit"
+   ]
+  },
+  "04-Michaels": {
+   "T1": [
+    "Generate and converse"
+   ],
+   "T2": [
+    "Vendor product"
+   ],
+   "U1": [
+    "Customers"
+   ],
+   "U2": [
+    "not reported"
+   ],
+   "U3": [
+    "Live at scale"
+   ],
+   "U4": [
+    "Hyper-personalization",
+    "Complementarity of people and AI"
+   ],
+   "C1": [
+    "Task level"
+   ],
+   "C2": [
+    "none reported"
+   ],
+   "C4": [
+    "none reported"
+   ]
+  },
+  "04-Ocado": {
+   "T1": [
+    "Recognize"
+   ],
+   "T2": [
+    "In-house"
+   ],
+   "U1": [
+    "Front-line staff"
+   ],
+   "U2": [
+    "AI acts without review"
+   ],
+   "U3": [
+    "Live at scale"
+   ],
+   "U4": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "C1": [
+    "Task level"
+   ],
+   "C2": [
+    "Tasks shift within roles"
+   ],
+   "C4": [
+    "Dedicated AI unit",
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ]
+  },
+  "04-bonprix": {
+   "T1": [
+    "Predict"
+   ],
+   "T2": [
+    "In-house"
+   ],
+   "U1": [
+    "Customers"
+   ],
+   "U2": [
+    "AI drafts or proposes, human decides"
+   ],
+   "U3": [
+    "Partial rollout"
+   ],
+   "U4": [
+    "Hyper-personalization"
+   ],
+   "C1": [
+    "not reported"
+   ],
+   "C2": [
+    "none reported"
+   ],
+   "C4": [
+    "Dedicated AI unit"
+   ]
+  }
+ }
+}

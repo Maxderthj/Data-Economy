@@ -460,5 +460,54 @@
   "with_group_codes": "8 of 20",
   "with_analysis_2_codes": "not checked",
   "how": "A/Cross_case_counts.md, section 1, recounted in the CSV"
+ },
+ {
+  "document": "1, 2, 3",
+  "statement": "Process level or above: output takes effect by default, against informs or proposes",
+  "with_group_codes": "9 of 12 against 3 of 7",
+  "with_analysis_2_codes": "9 of 12 against 3 of 7",
+  "how": "added after the check; recomputed from Coding_results.csv and 4_Final_coding/json"
+ },
+ {
+  "document": "1",
+  "statement": "Process level or above: bought AI, against all others",
+  "with_group_codes": "6 of 8 against 7 of 12",
+  "with_analysis_2_codes": "5 of 8 against 7 of 12",
+  "how": "added after the check; recomputed from Coding_results.csv and 4_Final_coding/json"
+ },
+ {
+  "document": "1",
+  "statement": "Process level without the inventory cases: bought AI, against all others",
+  "with_group_codes": "3 of 4 against 3 of 11",
+  "with_analysis_2_codes": "2 of 4 against 3 of 11",
+  "how": "added after the check; recomputed from Coding_results.csv and 4_Final_coding/json"
+ },
+ {
+  "document": "1",
+  "statement": "Data work with bought AI",
+  "with_group_codes": "6 of 8",
+  "with_analysis_2_codes": "6 of 8",
+  "how": "added after the check; recomputed from Coding_results.csv and 4_Final_coding/json"
+ },
+ {
+  "document": "1",
+  "statement": "Cases without a reported role change in which customers or other firms use the AI",
+  "with_group_codes": "4 of 6",
+  "with_analysis_2_codes": "5 of 7",
+  "how": "added after the check; recomputed from Coding_results.csv and 4_Final_coding/json"
+ },
+ {
+  "document": "3",
+  "statement": "Joint teams: bought AI, against in-house AI",
+  "with_group_codes": "6 of 8 against 4 of 9",
+  "with_analysis_2_codes": "4 of 8 against 4 of 9",
+  "how": "added after the check; recomputed from Coding_results.csv and 4_Final_coding/json"
+ },
+ {
+  "document": "1, 4",
+  "statement": "Finding 2 with ShopRite at process level",
+  "with_group_codes": "8 of 12 against 2 of 7",
+  "with_analysis_2_codes": "8 of 12 against 2 of 7",
+  "how": "added after the check; recomputed from Coding_results.csv and 4_Final_coding/json"
  }
 ]

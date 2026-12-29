@@ -2,13 +2,13 @@
 
 As of 2026-12-29 · Group 2 · draft, written by a Claude agent that worked on none of the earlier texts
 
-This text says where analysis 1 (`Cross_case/`, now version 0.2) and analysis 2 (`Cross_Case_Analysis_2/`, now version 1.1) disagree, which mistakes the comparison found, and what is still open. The findings themselves are in `1_Joint_analysis.md`, the decisions in `4_Decision_list.md` (A1 to C11). `Comparison.md` describes the earlier versions 0.1 and 1.0; this text checks its points against the current ones. Two numbers, such as "3 and 2 cases", give the group's codes first, then those of analysis 2.
+This text says where analysis 1 (`Cross_case/`, now version 0.2) and analysis 2 (`Cross_Case_Analysis_2/`, now version 1.1) disagree, which mistakes the comparison found, and what is still open. The findings themselves are in `1_Joint_analysis.md`, the decisions in `4_Decision_list.md` (A1 to C11). `Comparison.md` describes the earlier versions 0.1 and 1.0; this text checks its points against the current ones. PDF names: section 10 of the joint analysis, plus Maiello 2021 (`03-JD.com_Maiello-2021.pdf`) and Morgenschweis 2024 (`02_How HOLMES finds missing articles — one.pdf`). Two numbers, such as "3 and 2 cases", give the group's codes first, then those of analysis 2.
 
 ## 1 In brief
 
 - Both analyses agree on most counts: 155 of 180 codes are the same (the other 25 are in `Codes_vs_group.md`), and all eight findings in section 4 of the joint analysis hold with both codings.
 - Their statements differ most on people: new roles, fewer jobs, and how to read the REWE ovens (03-REWE).
-- Seven contradictions matter. Three are settled; four need a decision by the group.
+- Seven contradictions matter. Two are settled, four need a decision by the group, and one needs its confirmation (2.7).
 - Both texts had mistakes. All mistakes on the comparison's list are corrected in 0.2 and 1.1. Some statements that the joint analysis drops still stand in analysis 1 (section 3).
 - Both also share weaknesses that no comparison between them can remove (section 4).
 
@@ -31,7 +31,7 @@ This text says where analysis 1 (`Cross_case/`, now version 0.2) and analysis 2 
 ### 2.3 Do companies promise customer experience but report efficiency?
 
 - **Analysis 1** (6, message 4): yes; a goal in 11 cases, reported in 3 of them. **Analysis 2** (6.10): a goal in 14, reported in 9.
-- **Why:** analysis 1 counts only claims with a figure, analysis 2 also counts claims without one. The coding guide does not say which is right.
+- **Why:** for customer experience, the group's codes count only claims with a figure, for other benefits also claims without one (Tchibo). Analysis 2 always counts both. The coding guide does not say which is right.
 - **Sources:** such claims exist. At the REWE ovens "auch die Kunden lobten die verbesserte Qualität" (Klopsch 2024, p. 5): customers, too, praised the better quality.
 - **Joint analysis:** sentence dropped; both counts shown. **Status: open (A8).**
 
@@ -54,7 +54,7 @@ This text says where analysis 1 (`Cross_case/`, now version 0.2) and analysis 2 
 - **Analysis 1** (message 1 in 0.1): "informing changes tasks, acting changes processes". **Analysis 2** (finding 1 in 1.0): no redesigned process where the AI only informs or proposes.
 - **Why:** one code. In the group's coding Kotsovolos proposes; in analysis 2 it acted until version 1.0.
 - **Sources:** the only text says both "Autonomous Replenishment" and "supplier order proposals" (ToolsGroup 2026, p. 1). The coding guide names Kotsovolos as an example for "proposes".
-- **Joint analysis:** "mainly", 8 of 12 against 1 of 7 in both codings. **Status: settled.**
+- **Joint analysis:** "mainly", 8 of 12 against 1 of 7 in both codings. Coupang is a second exception, coded one level higher. **Status: settled.**
 
 ### 2.7 Five patterns or four forms?
 
@@ -99,10 +99,10 @@ This text says where analysis 1 (`Cross_case/`, now version 0.2) and analysis 2 
 | 4.1, 4.3 | New roles appear only where the AI acts ("supported") |
 | 4.1 | Training in 3 of 5 generative cases; Best Buy's training is coaching after call analysis, not training for the AI |
 | 4.2 | With robots or front-line users, tasks shift in every case (8 of 8); 7 of 8 with the codes of analysis 2 |
-| 4.4, message 2 | Bought AI came with more data work than own AI |
-| 4.6, 4.7, 4.9 | Goals, training, AI units and technology limitations go with certain levels of change |
+| 4.4, message 2 | Bought AI came with more data work than in-house AI, and with more joint teams (6 of 8 against 4 of 9; with the codes of analysis 2, 4 of 8 against 4 of 9) |
+| 4.6, 4.7, 4.9 | Goals, data work, training, AI units and technology limitations go with certain levels of change |
 | 2, 4.5 | REWE HOLMES counted as live |
-| 3, 5 | JD.com robots listed under fewer jobs; the REWE ovens called narrower work as a fact |
+| 3, 4.3, 5 | JD.com robots listed under fewer jobs (4.3, 5); the REWE ovens called narrower work as a fact (3, 5) |
 | 6, message 4 | Companies promise customer experience and report efficiency |
 | 8 | Five patterns |
 
@@ -135,5 +135,5 @@ The first four points come from the comparison; version 1.1 of analysis 2 has ad
 2. **Change comes in steps.** Five companies describe a limited test before the rollout. This says something about *how* they change.
 3. **Avoided hiring.** Otto speaks of growth "without having to scale our workforce to the same extent" (Müller-Wünsch et al. 2025, p. 6). Effects on jobs may show as posts that are never created. The sentence is not about ogGPT.
 4. **Principle and practice.** In 2024 Rossmann stressed that people still make the final decisions: "die endgültigen Entscheidungen weiterhin von Menschen getroffen werden" (Rossmann 2024, p. 2). In 2026 the aim is that the system solves problems on its own: "dass das System eigenständig Probleme löst" (Bremmer 2026, p. 4). The first sentence is about the whole company, the second about store support. Expect a question on this.
-5. **A further example in the coding guide.** It names the JD.com chatbot as an example for new roles. Both codings say "none reported". Neither analysis mentions the conflict; only the method file of analysis 2 does (`README.md`). With the guide's value, 5 and 6 cases would report no role, so roles would stay within the group's limit in its own coding (A2).
-6. **One pair does not hold.** Analysis 2 supports "what the AI replaces matters" with REWE HOLMES and ShopRite. With the group's codes, both are at task level.
+5. **A further example in the coding guide.** It names the JD.com chatbot as an example for new roles. Both codings say "none reported". Neither analysis mentions the conflict; only the method file of analysis 2 does (`README.md`). With the guide's value, 5 cases in the group's coding and 6 in analysis 2 would report no role; the limit of 5 would hold only in the first (A2).
+6. **One pair does not hold.** Analysis 2 (7.2) says that depth goes with what the AI replaces, and uses REWE HOLMES and ShopRite as one of two pairs. With the group's codes, both are at task level.

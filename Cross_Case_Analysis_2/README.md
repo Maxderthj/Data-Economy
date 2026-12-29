@@ -76,3 +76,4 @@ One Claude session coordinates the steps. It prepares the folders, starts the ag
 | 2026-12-29 | Step 7 finished: both analyses compared | `6_Comparison/Comparison.md`; all 81 quotes verified. It also found that the final coding differs from examples in the group's coding guide (see "Limits") |
 | 2026-12-29 | Three codes changed to follow the examples in the coding guide | 02-Kotsovolos U2, 04-bonprix U2, 03-Coupang C4 (`3_Check/Decisions.md`); 155 of 180 values now match the group's draft |
 | 2026-12-29 | Analysis revised to version 1.1 | recounted with the new codes, mistakes found by the comparison corrected (`5_Analysis/Changes_1.1.md`) |
+| 2026-12-29 | Both analyses merged into joint documents | `../Cross_case_joint/`: joint analysis, summary, contradictions and problems, decision list; written by a new agent, checked by another, 57 corrections applied |

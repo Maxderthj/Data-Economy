@@ -93,48 +93,45 @@
   },
   "U2": {
    "value": [
-    "AI acts, human supervises or overrides"
+    "AI drafts or proposes, human decides"
    ],
    "confidence": "low",
    "evidence": [
     {
      "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
      "page": 1,
+     "quote": "Daily replenishment and supplier order proposals",
+     "says": "The output is described as proposals."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "replenishment recommendations and supplier order proposals",
+     "says": "The passage on the platform's output speaks of recommendations and proposals."
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
      "quote": "With AI-Driven Forecasting and Autonomous Replenishment",
-     "says": "The title calls the replenishment autonomous."
-    },
-    {
-     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
-     "page": 1,
-     "quote": "automating store replenishment for Major Domestic Appliances (MDA)",
-     "says": "Store replenishment was automated in the focus category."
-    },
-    {
-     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
-     "page": 1,
-     "quote": "detect incorrect shelf usage and halt unnecessary replenishment",
-     "says": "The system stops replenishment by itself."
+     "says": "Counter-evidence: the title calls the replenishment autonomous."
     },
     {
      "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
      "page": 1,
      "quote": "This exception-driven planning approach allows planners to focus",
-     "says": "Planners handle exceptions instead of each calculation."
-    },
-    {
-     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
-     "page": 1,
-     "quote": "Daily replenishment and supplier order proposals",
-     "says": "Counter-evidence: the output is also called proposals."
+     "says": "Counter-evidence: planners handle exceptions, not every calculation."
     }
    ],
-   "rationale": "The only source calls the same output autonomous and also speaks of proposals. The definitions in section 6 fit both, so P4 decides: the title names autonomous replenishment first. The system switches items and halts replenishment by itself, and planners work by exception, which is read as supervision. Who approves orders is not stated.",
-   "alternative": "AI drafts or proposes, human decides: about equally defensible; the passage on the platform's output for all categories says 'recommendations' and 'supplier order proposals', close to the rule's own example. Automation is stated outright only for large appliances.",
+   "rationale": "The only source describes the output both as proposals and as autonomous. The coding guide names this case as its example for this value (\"proposes orders that planners review\"), so the guide decides. The source itself does not state who approves orders.",
+   "alternative": "AI acts, human supervises or overrides: the title says autonomous, the system halts replenishment by itself, and planners work by exception. Both blind codings, made without the guide's example, chose this value.",
    "flags": [
-    "conflict: autonomous/automated replenishment / recommendations and proposals, chosen: AI acts, human supervises or overrides because the title names autonomous first (P4) and planning is exception-driven",
+    "conflict: autonomous/automated replenishment / recommendations and proposals, chosen: AI drafts or proposes, human decides because the coding guide names the case as example",
     "primary not stated"
    ],
-   "decided_by": "S"
+   "decided_by": "anchor example of the coding guide, section 6 (2026-12-29)",
+   "changed_from": [
+    "AI acts, human supervises or overrides"
+   ]
   },
   "U3": {
    "value": [
@@ -567,6 +564,12 @@
    "what": "Pages, error effect and status of the manager quote corrected",
    "applied": true,
    "why": "Checked in the PDF"
+  },
+  {
+   "field": "U2",
+   "what": "value changed to AI drafts or proposes, human decides",
+   "applied": true,
+   "why": "The group's coding guide names this case as the example for the value; the example had been left out of the blind rules."
   }
  ]
 }

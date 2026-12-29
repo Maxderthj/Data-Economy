@@ -110,34 +110,36 @@
   },
   "U2": {
    "value": [
-    "AI drafts or proposes, human decides"
+    "AI acts without review"
    ],
    "confidence": "medium",
    "evidence": [
     {
      "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "then appears automatically on the product page",
+     "says": "The size reaches the customer without anyone at bonprix checking it."
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "if the forecast accuracy is sufficiently high",
+     "says": "Only an automatic threshold stands in between."
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
      "page": 1,
      "quote": "recommends a suitable size to existing customers",
-     "says": "The AI proposes a size."
-    },
-    {
-     "pdf": "Bonprix_2.pdf",
-     "page": 1,
-     "quote": "Passende Größe wird vorgeschlagen",
-     "says": "The bonprix infographic shows the fitting size being proposed to the customer.",
-     "image_only": true
-    },
-    {
-     "pdf": "Bonprix_2.pdf",
-     "page": 1,
-     "quote": "designed to help Bonprix customers order the correct clothing size",
-     "says": "The tool supports the customer, who places the order."
+     "says": "Counter-evidence: the size is a recommendation, and the customer orders."
     }
    ],
-   "rationale": "The AI proposes one size and the customer, the human in the task, orders. That the customer can choose another size is implied by 'recommends', not stated.",
-   "alternative": "AI acts without review: the recommendation appears automatically and no employee checks it, only an automatic accuracy check. Rejected because the output takes effect only when the customer orders.",
+   "rationale": "The recommended size appears automatically, and no employee reviews it. The coding guide names this case as its example (\"shows a size without review\"): the customer's choice is not a review.",
+   "alternative": "AI drafts or proposes, human decides: the customer decides on the order. Both blind codings, made without the guide's example, chose this value.",
    "flags": [],
-   "decided_by": "Q3"
+   "decided_by": "anchor example of the coding guide, section 6 (2026-12-29)",
+   "changed_from": [
+    "AI drafts or proposes, human decides"
+   ]
   },
   "U3": {
    "value": [
@@ -517,6 +519,12 @@
    "what": "Reliability, returns processes and origin of the facts corrected",
    "applied": true,
    "why": "Checked in the PDFs"
+  },
+  {
+   "field": "U2",
+   "what": "value changed to AI acts without review",
+   "applied": true,
+   "why": "The group's coding guide names this case as the example for the value; the example had been left out of the blind rules."
   }
  ]
 }

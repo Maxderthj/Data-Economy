@@ -229,7 +229,7 @@
    "Specialists and planners"
   ],
   "U2": [
-   "AI acts, human supervises or overrides"
+   "AI drafts or proposes, human decides"
   ],
   "U3": [
    "Live at scale"
@@ -337,6 +337,7 @@
   ],
   "C4": [
    "Cross-functional or partner team",
+   "Governance rules",
    "Data and system foundation"
   ]
  },
@@ -593,7 +594,7 @@
    "Customers"
   ],
   "U2": [
-   "AI drafts or proposes, human decides"
+   "AI acts without review"
   ],
   "U3": [
    "Partial rollout"

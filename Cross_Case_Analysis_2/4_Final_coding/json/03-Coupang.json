@@ -213,6 +213,7 @@
   "C4": {
    "value": [
     "Cross-functional or partner team",
+    "Governance rules",
     "Data and system foundation"
    ],
    "confidence": "medium",
@@ -240,12 +241,22 @@
      "page": 4,
      "quote": "Integrated the trained model with the reservation system",
      "says": "The model was connected to the existing reservation system"
+    },
+    {
+     "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+     "page": 6,
+     "quote": "maintaining the ratio of underprediction at an appropriate level",
+     "says": "The departments agreed on a limit for the error of the model"
     }
    ],
-   "rationale": "People from engineering, logistics and other departments shaped the model, and data were integrated and systems connected for the use case. The source describes interviews and consultation, not a formal standing team.",
-   "alternative": "Governance rules: the departments agreed to keep underprediction at 'an appropriate level' (p. 6), but this is a design target for the model, not a rule for its use. Dedicated AI unit: the authors write as Coupang Engineering, no AI unit is described.",
+   "rationale": "People from engineering, logistics and other departments shaped the model, and data were integrated and systems connected for the use case. The departments agreed on a limit for the model's error; the coding guide names this as an example of a governance rule.",
+   "alternative": "Without governance rules: the agreed level can be read as a design target for the model, not as a rule for its use (both blind codings). Dedicated AI unit: the authors write as Coupang Engineering, no AI unit is described.",
    "flags": [],
-   "decided_by": "Q12, Q13, Q15"
+   "decided_by": "Q12, Q13; governance rules: example of the coding guide, section 6 (2026-12-29)",
+   "changed_from": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ]
   }
  },
  "profile": {
@@ -514,6 +525,12 @@
    "what": "Expense claim weakened, benefit for vendors and pages added",
    "applied": true,
    "why": "Checked in the PDF"
+  },
+  {
+   "field": "C4",
+   "what": "Governance rules added",
+   "applied": true,
+   "why": "The group's coding guide names the agreed underprediction rate of this case as an example; the example had been left out of the blind rules."
   }
  ]
 }

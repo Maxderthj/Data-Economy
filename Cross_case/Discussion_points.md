@@ -1,6 +1,6 @@
 # Discussion points after the first cross-case comparison
 
-As of 2026-12-21 · Sushanth (first draft by Claude) · Folder `Cross_case`, draft 0.1 · For the group meeting before or after the session of 2026-12-22
+As of 2026-12-29 · Sushanth (first draft by Claude; corrections of 0.2 by Claude, Sushanth still has to confirm them) · Folder `Cross_case`, draft 0.2 (Z2 to Z4 corrected after the comparison with the second analysis) · For the group meeting before or after the session of 2026-12-22
 
 These are the new points that came up while comparing the 20 coded cases (`Cross_case/Cross_case_analysis.md`). Points already in `00_Framework/Open_decisions.md` are listed only where the comparison gives them new weight; their number is given. When the group settles a point, the rule goes into the leading file (`00_Framework/README.md`, "Which file leads").
 
@@ -33,9 +33,9 @@ These are the new points that came up while comparing the 20 coded cases (`Cross
 | No. | Point | Proposal |
 | --- | --- | --- |
 | Z1 | **Five patterns A–E** (Assist the employee, Automate the planning or service process, Automate physical work, Serve the customer directly, Sell the data) as the storyline (`Cross_case_analysis.md`, §8). | Agree the grouping or change it. Each area expert presents the pattern(s) their cases belong to, so the talk is cross-case and not area by area. |
-| Z2 | **Five key messages** (§8): informing changes tasks, acting changes processes; buying AI does not avoid organizational work; GenAI is rolled out like an office tool; companies promise customer experience and staff upskilling but report efficiency; change is least visible where AI faces the customer. | Pick three to four for the 30-minute talk; keep the rest for the Q&A. |
-| Z3 | **Counter-cases** worth a slide: 03-REWE ovens (deskilling), 03-JD.com (fewer jobs), 01-Kroger (business model). | Use them to show that the framework separates cases (test K5). |
-| Z4 | **Evidence quality** as its own slide: 9 of 20 cases without an independent source; workforce effect reported in 3 cases. | One slide on limits, also as the bridge to the discussion. |
+| Z2 | **Five key messages** (§8): processes are redesigned mainly where the AI's output takes effect by default; buying AI does not avoid organizational work; general GenAI assistants (Otto, Tchibo) are rolled out like an office tool; companies promise customer experience and staff upskilling but report efficiency; change is least visible where AI faces the customer. | Pick three to four for the 30-minute talk; keep the rest for the Q&A. |
+| Z3 | **Counter-cases** worth a slide: 03-REWE ovens (deskilling, our reading), 02-ALDI-SÜD (fewer working hours in the stores), 01-Kroger (business model). Not 03-JD.com: the source gives no figure for before and does not link the centre with four employees to the parts-to-picker system. | Use them to show that the framework separates cases (test K5). |
+| Z4 | **Evidence quality** as its own slide: 12 of 20 cases without an independent source by the rule of the coding guide (9 by the values in the CSV); workforce effect reported in 3 cases. | One slide on limits, also as the bridge to the discussion. |
 | Z5 | **Presentation length** | We have 45 minutes: 30 minutes talk, at least 5 minutes per member, plus 15 minutes Q&A (`Course_information.md`, TU09 slide 9). The "20 + 10 minutes" on the new slide is for the three groups on 2027-01-26 only. Plan about 6 minutes per person and decide who covers framework, patterns and limits. |
 | Z6 | **Taxonomy update after coding (B5)** | Empty characteristics (no direct work change, internal integration, redeployment and reskilling, pilot, scaled back) stay from the longlist; check the ending conditions of Nickerson et al. (2013) and record the changes (C2?) as the framework's next iteration in `Development_history.md`. |
 

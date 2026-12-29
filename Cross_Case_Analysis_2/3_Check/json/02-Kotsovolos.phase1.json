@@ -1,0 +1,213 @@
+{
+ "case_id": "02-Kotsovolos",
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Recommend and optimize"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "dynamically optimizes inventory targets to meet service-level objectives"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "generating daily replenishment recommendations and supplier order proposals"
+    }
+   ],
+   "reason": "The probabilistic forecast is the core technique, but the system itself computes inventory targets, store replenishment quantities and supplier orders. Section 6: recommend and optimize when the AI itself computes orders or allocations.",
+   "alternative": "Predict: the title names forecasting first and the source calls probabilistic forecasting 'the heart of the solution'. Rejected because no person or fixed ERP rule turns the forecast into the order quantity."
+  },
+  "T2": {
+   "value": [
+    "Vendor product"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Kotsovolos implemented ToolsGroup's supply chain planning suite"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "in partnership with local ToolsGroup partner THellas"
+    }
+   ],
+   "reason": "A ready planning suite of the vendor ToolsGroup, introduced with its local implementation partner THellas.",
+   "alternative": "Co-development: THellas says it 'progressively refined models, data, and ways of working' with Kotsovolos. This is configuration of a ready suite, not a joint build."
+  },
+  "U1": {
+   "value": [
+    "Specialists and planners"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "allows planners to focus on root cause analysis"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "vast majority of planning activities executed within ToolsGroup's solution"
+    }
+   ],
+   "reason": "The central demand and supply planners work in the system. Stores receive the goods, not the system output.",
+   "alternative": "Front-line staff: store staff benefit from fewer stock queries, but the source does not show them working with the output. No direct user: excluded because planners plan in the tool."
+  },
+  "U2": {
+   "value": [
+    "AI acts, human supervises or overrides"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "AI-Driven Forecasting and Autonomous Replenishment"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "automating store replenishment for Major Domestic Appliances (MDA)"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "detect incorrect shelf usage and halt unnecessary replenishment"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "This exception-driven planning approach allows planners to focus"
+    }
+   ],
+   "reason": "Mixed wording in one source. The headline calls replenishment autonomous, store replenishment for large appliances is automated, the system switches models back and halts replenishment by itself, and planners work by exception. No passage describes planners reviewing or approving each order. The definitions leave it open, so P6 and then P4 apply: the reading named first (headline) is taken. Flag: primary not stated.",
+   "alternative": "AI drafts or proposes, human decides: nearly as strong. The passage on the platform's output for all categories speaks of 'daily replenishment recommendations and supplier order proposals'; the automation is stressed only for the MDA category."
+  },
+  "U3": {
+   "value": [
+    "Live at scale"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "The solution now serves as the intelligent core"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "vast majority of planning activities executed within ToolsGroup's solution"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "A unified, network-wide view of on-shelf availability"
+    }
+   ],
+   "reason": "In regular daily use as the core of planning, for MDA plus nine further product categories, with results for the store network and no limit named. Flag P1: Live* (scale not stated), because the source does not say outright that all stores and categories are covered.",
+   "alternative": "Partial rollout: ten categories are named and it is not said whether they are the whole range."
+  },
+  "U4": {
+   "value": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "need for a more automated, data-driven planning solution"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "freed our people to focus on higher-value work"
+    }
+   ],
+   "reason": "The need is stated as a more automated solution that takes over manual calculation. The planning team was meant to get from reacting to strategic analysis, and the company's head of planning names freeing people for higher-value work.",
+   "alternative": "Automation alone, if the freed time is read as an effect and not as a goal."
+  },
+  "C1": {
+   "value": [
+    "Process level"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "overhaul its demand forecasting, replenishment, and inventory optimization processes"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "This exception-driven planning approach allows planners to focus"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "planners have moved from reactive firefighting to proactive optimization"
+    }
+   ],
+   "reason": "The planning logic changed from manual spreadsheet planning and reaction to store calls to a nightly, rule-enforced, exception-driven process run centrally for the stores. Decision logic is redesigned, not only the systems coupled.",
+   "alternative": "Internal integration: one integrated planning system fed by SAP, shelf labels and digital twin data, with one network-wide view. This is evidenced too, but process level is the higher level. Network redesign is not evidenced: supplier order proposals are an output, no process with suppliers is described as redesigned."
+  },
+  "C2": {
+   "value": [
+    "Tasks shift within roles"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "planners have moved from reactive firefighting to proactive optimization"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "working more closely with commercial teams"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "freeing both store staff and central teams"
+    }
+   ],
+   "reason": "Planners keep their job but move from manual calculation and firefighting to root cause analysis, optimization and coordination with the commercial team. Store staff spend less time on stock queries to headquarters. Planners change most.",
+   "alternative": "None. No new role, redeployment or retraining is reported."
+  },
+  "C4": {
+   "value": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "in partnership with local ToolsGroup partner THellas"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "we progressively refined models, data, and ways of working"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Automated daily data ingestion from SAP and connected systems"
+    },
+    {
+     "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+     "page": 1,
+     "quote": "Integration with electronic shelf labels and store digital twin data"
+    }
+   ],
+   "reason": "Partner THellas worked closely with Kotsovolos on models, data and ways of working. The case rests on daily data integration from SAP and other systems, shelf labels and digital twin data.",
+   "alternative": "Governance rules in addition: THellas names 'a strong focus on governance', and the system enforces product mix and planogram rules defined by the commercial team. Left out because no concrete rule for AI or data use is described and the assortment rules are commercial policy. Borderline."
+  }
+ }
+}

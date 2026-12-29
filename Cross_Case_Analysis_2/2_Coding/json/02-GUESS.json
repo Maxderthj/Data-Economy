@@ -1,0 +1,519 @@
+{
+ "case_id": "02-GUESS",
+ "company": "GUESS",
+ "use_case": "AI-based inventory forecasting and automated replenishment",
+ "main_application": "Machine-learning demand forecasting with automated in-season DC-to-store allocation and replenishment (Nextail)",
+ "other_applications": [
+  "Store transfers (Nextail module, listed on the customer page without detail)"
+ ],
+ "sources": [
+  {
+   "key": "Thomson & Almanza Turrado (2025)",
+   "pdf": "02-GUESS_Thomson-C-2025.pdf",
+   "type": "Cs",
+   "independent": true,
+   "date": "2025-06-06",
+   "note": "Gartner analyst case study; only the public abstract (two sentences on GUESS) is in the folder, the full text is behind a paywall."
+  },
+  {
+   "key": "Nextail (2025a)",
+   "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+   "type": "V",
+   "independent": false,
+   "date": "2025-07-22",
+   "note": "Vendor blog, but an interview with Daniel Botey, VP of Global Inventory Management at GUESS; his statements and figures are company statements (C) published by the vendor."
+  },
+  {
+   "key": "Nextail (2025b)",
+   "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+   "type": "V",
+   "independent": false,
+   "date": "2025-09-09",
+   "note": "Vendor news post that quotes passages of the paywalled Gartner study; selection by the vendor."
+  },
+  {
+   "key": "Nextail (n.d.)",
+   "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+   "type": "V",
+   "independent": false,
+   "date": "n.d.",
+   "note": "Vendor customer page with two quotes by GUESS managers. The section 'Impact' and the bullet list of the download box are blank in the capture."
+  }
+ ],
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Recommend and optimize"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "optimize allocation quantities with greater accuracy",
+     "says": "The ML output is the allocation quantity per store, not only a forecast"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "fully automated, AI replenishment",
+     "says": "The AI system carries out replenishment"
+    },
+    {
+     "pdf": "02-GUESS_Thomson-C-2025.pdf",
+     "page": 1,
+     "quote": "optimize forecasting, allocation and replenishment",
+     "says": "Forecasting is one step next to allocation and replenishment"
+    }
+   ],
+   "rationale": "The AI computes allocation and replenishment quantities itself; under section 6 that is recommend and optimize.",
+   "alternative": "Predict: the title names forecasting first and demand forecasts are an input. Rejected because no source says that people or fixed rules turn the forecast into orders.",
+   "flags": []
+  },
+  "T2": {
+   "value": [
+    "Vendor product"
+   ],
+   "confidence": "high",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "We are not a software company, we are a fashion brand",
+     "says": "GUESS decided against building the technology"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "externalizing replenishment in this way has spoken for itself",
+     "says": "Replenishment technology comes from outside"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "Nextail’s solutions are designed specifically for fashion retail",
+     "says": "A ready industry product of a vendor"
+    }
+   ],
+   "rationale": "GUESS bought ready specialized solutions from Nextail instead of building them.",
+   "alternative": "Co-development: the sources speak of a partnership and collaboration, but never of joint building of the technology.",
+   "flags": []
+  },
+  "U1": {
+   "value": [
+    "Specialists and planners"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "Head of Planning & Allocation",
+     "says": "The user-side spokesperson for the solution leads planning and allocation"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "more data-driven approach to merchandise planning via Nextail",
+     "says": "The tool is used in merchandise planning"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "above all, how your team works",
+     "says": "The inventory management team works differently with it"
+    }
+   ],
+   "rationale": "The tool sits in merchandise planning and allocation, and the inventory and planning managers speak for it. No source describes the user explicitly.",
+   "alternative": "No direct user: 'fully automated' could mean that orders go straight into systems. Rejected because the sources place the tool in the work of planning teams that had to adopt it. Front-line staff: stores only receive the goods.",
+   "flags": []
+  },
+  "U2": {
+   "value": [
+    "AI acts without review"
+   ],
+   "confidence": "low",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "fully automated, AI replenishment",
+     "says": "Headline: replenishment runs fully automated"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "automated inventory decisions",
+     "says": "The company's VP speaks of automated decisions"
+    }
+   ],
+   "rationale": "Both the vendor headline and the company quote describe the decisions as automated, and no source mentions review, approval or override. The value rests on short promotional wording; the full mechanism is not described.",
+   "alternative": "AI acts, human supervises or overrides: plausible because planners stay involved, but no passage shows supervision or override. Not reported: rejected because 'fully automated' is a statement on the level of automation.",
+   "flags": []
+  },
+  "U3": {
+   "value": [
+    "Partial rollout"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "months to go live across EMEA",
+     "says": "The documented go-live covers the EMEA region (6 months)"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "in one region, adoption was rapid",
+     "says": "Adoption differed between regions; which regions is not said"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "year-over-year sales in the EMEA region",
+     "says": "Regional result reported for EMEA"
+    }
+   ],
+   "rationale": "Regular use is documented for EMEA only, while GUESS also operates in the US and Asia; under P1 a named regional limit makes it a partial rollout.",
+   "alternative": "Live at scale: the company VP speaks of several regions and of 1,600 stores, but no source says that the system is live outside EMEA.",
+   "flags": [
+    "state as of 2025-07-22"
+   ]
+  },
+  "U4": {
+   "value": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "manual inventory adjustments",
+     "says": "Manual adjustments were one of the problems to be solved"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "automated inventory decisions",
+     "says": "Decisions are automated"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "dedicate our energy to what really matters",
+     "says": "People concentrate on the fashion business while the system handles inventory"
+    }
+   ],
+   "rationale": "The project aimed to replace manual work with automated decisions (automation). The VP adds that people can now focus on what matters in the fashion business (complementarity).",
+   "alternative": "Automation only: the complementarity passage states a result rather than an explicit goal. Kept because it names a division of labor between people and system. Hyper-personalization: treating each store as its own cluster concerns stores, not customers.",
+   "flags": [
+    "same passage as C2"
+   ]
+  },
+  "C1": {
+   "value": [
+    "Process level"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "each store as a unique ‘cluster’",
+     "says": "Allocation logic changed from store clusters to single stores"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "rigid store clustering, high initial stock allocations",
+     "says": "Old logic: fixed clusters and large first allocations"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "Each region was working differently, without global consistency",
+     "says": "Starting point; the VP's goal was to harmonize operations across regions"
+    }
+   ],
+   "rationale": "The decision logic of allocation was redesigned: from fixed clusters, large first pushes and manual adjustment to calculation per SKU, store and day. Harmonization across regions points the same way but is stated only as a goal.",
+   "alternative": "Task level: only manual steps automated. Rejected because the basis of the allocation decision itself changed. Network redesign: no supplier process is described.",
+   "flags": []
+  },
+  "C2": {
+   "value": [
+    "Tasks shift within roles"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "empowered us to dedicate our energy to what really matters",
+     "says": "Work shifts away from inventory handling to the fashion business"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "above all, how your team works",
+     "says": "The way the team works had to change"
+    }
+   ],
+   "rationale": "The company VP reports that effort moved from manual inventory work to the core of the fashion business. The statement is general and names no jobs or tasks.",
+   "alternative": "New roles: the VP set out to build an inventory management organization of specialists 'from scratch'. Rejected because it is stated as a goal, next to and not because of the AI tool, and no new role in the AI process is named.",
+   "flags": [
+    "same passage as U4"
+   ]
+  },
+  "C4": {
+   "value": [
+    "Data and system foundation"
+   ],
+   "confidence": "medium",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "making sure that our data was ready",
+     "says": "Preparing the data was part of the implementation"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "forces you to professionalize it and keep it clean",
+     "says": "Using the tool led to better data upkeep"
+    }
+   ],
+   "rationale": "The company VP describes data preparation and lasting data quality work for the tool. No details on systems or owners.",
+   "alternative": "Cross-functional or partner team: involving all teams, co-creation and a project manager who talks to business and IT are advice and lessons learned, not a reported team; one passage even says that teams were not involved at first. Dedicated AI unit: the new inventory organization is not an AI unit. Training and governance are not mentioned.",
+   "flags": []
+  }
+ },
+ "profile": {
+  "data_basis_origin": {
+   "value": [
+    "own"
+   ],
+   "note": "Company data at SKU, store and day level; external data are not mentioned.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "making sure that our data was ready",
+     "says": "GUESS's own data feed the tool"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "leverage granular SKU-store-day calculations",
+     "says": "Level of detail of the data"
+    }
+   ]
+  },
+  "genai": {
+   "value": [
+    "no"
+   ],
+   "note": "Technique named: machine learning for demand forecasting, allocation and replenishment. Vendor: Nextail. No generative function is mentioned.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Thomson-C-2025.pdf",
+     "page": 1,
+     "quote": "transforming apparel inventory planning using ML",
+     "says": "Technique is ML"
+    }
+   ]
+  },
+  "segment": {
+   "value": [
+    "Fashion and apparel"
+   ],
+   "note": "Apparel, denim, handbags, footwear, eyewear.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "The brand offers apparel, denim, handbags, footwear, and eyewear",
+     "says": "Product range"
+    }
+   ]
+  },
+  "country": {
+   "value": [
+    "not reported"
+   ],
+   "note": "The sources name no main market. Operations across the US, Asia and Europe; go-live and results reported for EMEA.",
+   "evidence": []
+  },
+  "trigger_type": {
+   "value": [
+    "manual effort",
+    "technology limitation",
+    "volume or capacity pressure",
+    "cost or loss"
+   ],
+   "note": "Everything in Excel, more than 34,000 SKUs per year, excess stock and best-seller stock-outs, legacy planning tools.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "inefficient and time-consuming manual processes",
+     "says": "Manual effort (Gartner, quoted by the vendor)"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "everything was managed in Excel",
+     "says": "Technology limitation"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "more than 34,000 SKUs per year",
+     "says": "Volume"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "excess stock, best-seller stockouts, and general inefficiency",
+     "says": "Inventory losses"
+    }
+   ]
+  },
+  "intended_outcome": {
+   "value": [
+    "cost and efficiency",
+    "availability and forecast quality"
+   ],
+   "note": "Less excess stock and fewer stock-outs of best sellers, faster response to demand.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "excess stock, best-seller stockouts, and general inefficiency",
+     "says": "Problems the VP was hired to solve"
+    }
+   ]
+  },
+  "reported_impact": {
+   "value": [
+    "cost and efficiency",
+    "revenue and sales",
+    "availability and forecast quality"
+   ],
+   "note": "Main KPI: 7.5% lower store inventory coverage (Gartner quoted by V, 2025-09-09; also V, n.d.). Further: average stock -4%, units sold +7%, sell-through +5 pp (C, in vendor interview, 2025-07-22); full-price in-season sales +5%, stock-outs in full-price stores -1%, year-over-year sales in EMEA +7% (V reporting on Gartner, 2025-09-09). The Gartner abstract itself confirms significant improvements but no figures. No forecast accuracy figure.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+     "page": 1,
+     "quote": "7.5% reduction in store inventory coverage",
+     "says": "Main KPI"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "lowered average stock by 4% and increased units sold by",
+     "says": "Company figures; units sold +7%"
+    },
+    {
+     "pdf": "02-GUESS_Thomson-C-2025.pdf",
+     "page": 1,
+     "quote": "improvements to both sales and inventory carrying costs",
+     "says": "Independent confirmation without figures"
+    }
+   ]
+  },
+  "main_challenge": {
+   "value": [
+    "employee acceptance and skills",
+    "data quality and integration"
+   ],
+   "note": "Resistance in regions whose teams were not involved from the start; data readiness as second challenge.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "the most difficult part has been change management",
+     "says": "Main challenge"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "we didn’t involve these teams from the beginning",
+     "says": "Cause of the resistance"
+    },
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+     "page": 1,
+     "quote": "Another challenge was data",
+     "says": "Second challenge"
+    }
+   ]
+  },
+  "scale_outlook": {
+   "value": [
+    "EMEA; number of stores using the system and start year not reported"
+   ],
+   "note": "6 months to go live across EMEA (V, n.d.). Company size: 1,600 stores (C, 2025-07-22) or over 1,000 stores plus partner-managed locations (V, n.d.). No next steps are reported.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "months to go live across EMEA",
+     "says": "Region and duration"
+    }
+   ]
+  },
+  "customer_role": {
+   "value": [
+    "unchanged or no customer part"
+   ],
+   "note": "Back-office process without a customer part.",
+   "evidence": []
+  },
+  "workforce_effect": {
+   "value": [
+    "not reported"
+   ],
+   "note": "No source mentions jobs, hires or working hours.",
+   "evidence": []
+  },
+  "direction_of_work_change": {
+   "value": [
+    "toward judgment, empathy and advice"
+   ],
+   "note": "Low confidence: the only hint is that the team can turn to 'the art of the fashion business' and the brand; concrete tasks are not named.",
+   "evidence": [
+    {
+     "pdf": "02-GUESS_Nextail-GUESS-Case.pdf",
+     "page": 1,
+     "quote": "the art of the fashion business",
+     "says": "Direction of the remaining work"
+    }
+   ]
+  }
+ },
+ "story": {
+  "before": "GUESS managed about 1,600 stores and more than 34,000 SKUs per year in Excel. Each region worked differently (Nextail 2025a, p. 1). Stores were grouped in rigid clusters, first allocations were high and stock was adjusted by hand (Nextail n.d., p. 1). Excess stock and best-seller stock-outs followed.",
+  "ai": "Nextail's machine learning forecasts demand and sets allocation and replenishment quantities from distribution center to store, calculated per SKU, store and day. The sources place it in merchandise planning; they call replenishment fully automated.",
+  "after": "Each store is treated as its own cluster instead of part of a fixed group. The VP says the team can devote its energy to the fashion business. Data upkeep became more professional and gained top management attention. Adoption was fast in one region; others resisted because they had not been involved early. In parallel, the VP aimed to build a specialized inventory organization and to harmonize the regions; whether this was completed is not said. Also open: who checks the automated decisions, which tasks and jobs changed, training, and use outside EMEA.",
+  "result": "GUESS reports 4% less average stock, 7% more units sold and 5 pp higher sell-through (C, 2025). Nextail, quoting Gartner, reports 7.5% lower store coverage. The Gartner abstract confirms better sales and inventory costs without figures."
+ },
+ "notable": [
+  "The technology came as one of three parallel changes: team, tools and processes. The VP was hired to solve the inventory problems and now covers the US, Asia and Europe; an organizational restructuring accompanied the AI and was not caused by it (Nextail 2025a, p. 1).",
+  "Resistance depended on involvement: regions not included from the start saw the tool as imposed from outside. Lesson drawn: co-create, start small, show results, then scale.",
+  "The tool acted on data discipline and management attention: because the data directly drive which product goes to which store, top management started to care about data quality ('virtuous circle').",
+  "Deliberate sourcing stance: several best-in-class tools instead of one end-to-end suite, after a bad experience with an over-customized solution at a previous employer."
+ ],
+ "questions": [
+  "U2 rests on two short phrases ('fully automated', 'automated inventory decisions'). The rules do not say how to code 'fully automated' in marketing text when review is simply not mentioned.",
+  "U1 and U2 are in tension: if nobody reviews the output, planners are users only in the wider sense that the tool replaces their manual work.",
+  "U3: is 'live across EMEA' a limit under P1, or only the first go-live? The interview suggests several regions without naming them.",
+  "C2 and C4: does the new inventory management organization 'from scratch' belong to the use case? It is not an AI unit and only stated as a mission; it was therefore recorded under 'notable'.",
+  "Figures differ and may not measure the same thing: stock -4% (C) against coverage -7.5% (Gartner via V); sell-through +5 pp (C, V) against full-price sales +5% (V on Gartner); units sold +7% (C) against year-over-year sales in EMEA +7% (V on Gartner).",
+  "The capture of the Nextail customer page lacks the text of the 'Impact' section and of the download box, and the full Gartner study is not in the folder; both could change U2, C1 and C2."
+ ]
+}

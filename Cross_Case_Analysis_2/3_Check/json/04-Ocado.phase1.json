@@ -1,0 +1,66 @@
+{"case_id": "04-Ocado",
+ "dimensions": {
+  "T1": {"value": ["Recognize"],
+   "evidence": [
+    {"pdf": "Ocado_1.pdf", "page": 1, "quote": "software model to categorise customer emails"},
+    {"pdf": "Ocado_3.pdf", "page": 3, "quote": "assess whether the tone of incoming emails is positive, negative"},
+    {"pdf": "Ocado_Medium_2.pdf", "page": 5, "quote": "identifies that the email contains general feedback"}],
+   "reason": "The main output is a classification of each email: type, tone (positive, negative, neutral) and a priority tag. The rule names text and mood as recognition. The use-case title names sentiment detection, so the 'empathetic' note applies (the AI recognizes emotions).",
+   "alternative": "Recommend and optimize, because the priority tag suggests a handling order; weaker, since the tag is a class label and no option is computed. The press release also mentions a 'useful summary', which no other source describes."},
+  "T2": {"value": ["In-house"],
+   "evidence": [
+    {"pdf": "Ocado_1.pdf", "page": 2, "quote": "built using an in-house AI model and data sets"},
+    {"pdf": "Ocado_Medium_2.pdf", "page": 6, "quote": "Our in-house team of data scientists"},
+    {"pdf": "Ocado_3.pdf", "page": 3, "quote": "paving the way for it to build bespoke machine learning"}],
+   "reason": "Built by the data science team of Ocado Technology, the group's own technology division. TensorFlow and Google Cloud are foundation and platform, which the rule counts as in-house. The ready-made Google Cloud Natural Language API was considered first and judged insufficient.",
+   "alternative": "Co-development with Google; rejected, because Google appears only as provider of the toolkit and the cloud, not as joint builder."},
+  "U1": {"value": ["Front-line staff"],
+   "evidence": [
+    {"pdf": "Ocado_Medium_2.pdf", "page": 5, "quote": "tags that help contact center workers determine the priority"},
+    {"pdf": "Ocado_3.pdf", "page": 3, "quote": "so the customer service team knows how high a priority"}],
+   "reason": "Customer service representatives in the contact centre work with the tags; service agents are front-line staff under the rule.",
+   "alternative": "None close. Customers only notice faster replies and do not receive the output."},
+  "U2": {"value": ["AI acts without review"],
+   "evidence": [
+    {"pdf": "Ocado_1.pdf", "page": 1, "quote": "the AI model parses the email and provides"},
+    {"pdf": "Ocado_3.pdf", "page": 3, "quote": "the triage and tagging of customer emails"},
+    {"pdf": "Ocado_4.pdf", "page": 1, "quote": "It now replies to the most urgent ones first"}],
+   "reason": "The task of the AI is triage. It assigns tag and colour code itself, and the inbox is worked in that order; no source describes staff checking, correcting or overriding a tag. The rule places an AI that sorts or routes items here even if people then work on the sorted items. The success measurement in October 2016 concerns the model as a whole, not a review of single emails.",
+   "alternative": "AI informs: the Medium text says the tags 'help' workers determine the priority, which leaves the priority decision with the agent. A serious second reading; decided by the explicit sorting rule for this dimension."},
+  "U3": {"value": ["Live at scale"],
+   "evidence": [
+    {"pdf": "Ocado_4.pdf", "page": 1, "quote": "uses AI to detect the prevailing sentiment in them"},
+    {"pdf": "Ocado_3.pdf", "page": 3, "quote": "The model is now deployed within the contact system"},
+    {"pdf": "Ocado_3.pdf", "page": 5, "quote": "from conception to production in a matter of months"}],
+   "reason": "State as of 2018-03-28: regular use on customer emails, around 10,000 a day, with no limit to a part of the emails or users named. Flag P1: Live* (scale not stated). Flag P8: earlier state October 2016, deployed but in a 'learning state' with the full scale still to be proven.",
+   "alternative": "Partial rollout, if the October 2016 'learning state' were taken as the state; the 2018 source supersedes it. The restriction to the email channel is the scope of the application, not a limit of the rollout."},
+  "U4": {"value": ["Automation", "Complementarity of people and AI"],
+   "evidence": [
+    {"pdf": "Ocado_3.pdf", "page": 2, "quote": "finding a way to automate this task using machine"},
+    {"pdf": "Ocado_1.pdf", "page": 1, "quote": "customers are still getting that familiar human touch while also"},
+    {"pdf": "Ocado_4.pdf", "page": 1, "quote": "trying to make humans more"}],
+   "reason": "Automation: the stated aim was to automate the manual sifting and tagging. Complementarity: company and CTO name the combination as a goal; technology gives speed, people keep the human touch and solve the problems, and AI should make humans more efficient and not take them out of the process.",
+   "alternative": "Automation only. Hyper-personalization does not apply: the priority follows the content of the email, the service is not tailored to the individual customer. Innovation is not named as a goal."},
+  "C1": {"value": ["Task level"],
+   "evidence": [
+    {"pdf": "Ocado_1.pdf", "page": 1, "quote": "have to spend hours categorising thousands of emails manually"},
+    {"pdf": "Ocado_3.pdf", "page": 2, "quote": "sifted through manually to assess the urgency and nature"},
+    {"pdf": "Ocado_3.pdf", "page": 3, "quote": "essentially replicate, but at a large automated scale, the triage"}],
+   "reason": "One step, the reading, categorising and prioritising of emails, moves from staff to the AI. The process stays the same: central mailbox, triage by urgency, reply by an agent. Triage by urgency existed before in manual form and the model is said to replicate it. Same passage as C2 for the first quote.",
+   "alternative": "Process level, because urgent emails are now answered first (The Economist, 2018). Rejected: the prioritising logic is not new, and routing complaints to agents with expertise is only planned in 2018, so it belongs in scale and outlook."},
+  "C2": {"value": ["Tasks shift within roles"],
+   "evidence": [
+    {"pdf": "Ocado_1.pdf", "page": 1, "quote": "then focus on solving the customers"},
+    {"pdf": "Ocado_3.pdf", "page": 2, "quote": "people who should be focused on resolving customer issues"}],
+   "reason": "The representatives keep their job, lose the manual sorting and spend the time on solving customer problems. Only company statements at launch describe the shift; no source reports it as measured. No new roles, no redeployment and no retraining are reported. Same passage as C1.",
+   "alternative": "None reported, if the launch wording ('can then focus') were read as expectation; the sentence that representatives do not have to categorise manually is in the present tense and tied to the deployed system."},
+  "C4": {"value": ["Dedicated AI unit", "Cross-functional or partner team", "Data and system foundation"],
+   "evidence": [
+    {"pdf": "Ocado_Medium_2.pdf", "page": 3, "quote": "includes a data science team that constantly finds new ways"},
+    {"pdf": "Ocado_Medium_2.pdf", "page": 6, "quote": "close collaboration between three departments"},
+    {"pdf": "Ocado_3.pdf", "page": 5, "quote": "between the business and the technology team to solve"},
+    {"pdf": "Ocado_1.pdf", "page": 2, "quote": "data sets created by Ocado Technology"},
+    {"pdf": "Ocado_3.pdf", "page": 3, "quote": "million genuine customer emails that were hosted in Google"}],
+   "reason": "Dedicated AI unit: the data science team in Ocado Technology built and runs the model; it existed before the case and serves the business units. Cross-functional team: data science, contact centre systems, and quality and development worked together. Data and system foundation: data sets created for the application from about three million past emails, hosted in the cloud and shared between the departments; the weakest of the three. Not coded: the filter for personal data is a standard safeguard (profile), the two success metrics measure the model and are neither a governance rule nor changed staff targets, and no training is reported.",
+   "alternative": "Dedicated AI unit and cross-functional team only, if training data is seen as part of every model build and not as data integration, data quality work or system consolidation."}
+ }}

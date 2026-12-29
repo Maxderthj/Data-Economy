@@ -1,0 +1,479 @@
+{
+  "case_id": "03-JD.com",
+  "company": "JD.com",
+  "use_case": "Robot-based 'parts-to-picker' fulfilment with operations-research algorithms (Asia No. 1 warehouses)",
+  "main_application": "Algorithms that assign shelves to packers and steer the warehouse robots in parts-to-picker fulfilment",
+  "other_applications": [
+    "Self-driving trucks and delivery drones (in development, LeVine 2018, p. 2)",
+    "Automated Shanghai fulfilment center with four staff (LeVine 2018, p. 1): used as context, its link to parts-to-picker is not stated"
+  ],
+  "sources": [
+    {
+      "key": "LeVine (2018)",
+      "pdf": "03-JD.com_Axios-2018.pdf",
+      "type": "NM",
+      "independent": true,
+      "date": "2018-06-13",
+      "note": "Axios. Own framing of job loss; facts on site, capacity and plans come from JD.com executives at a press visit (repeats Co for these)."
+    },
+    {
+      "key": "Maiello (2021)",
+      "pdf": "03-JD.com_Maiello-2021.pdf",
+      "type": "Ac*",
+      "independent": false,
+      "date": "2021-06-21",
+      "note": "Chicago Booth Review, magazine of a partner university; summarizes research co-written by JD.com staff and the developers. The underlying paper is not in the folder."
+    }
+  ],
+  "dimensions": {
+    "T1": {
+      "value": [
+        "Act physically"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "which shelves to bring to which packers once every five seconds",
+          "says": "The algorithms assign shelves to packers and move hundreds of robots without collisions."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 3,
+          "quote": "algorithms to improve the functioning of the warehouse robots",
+          "says": "The developed algorithms steer the warehouse robots."
+        }
+      ],
+      "rationale": "The output is robot movement: the algorithms control hardware that carries racks to packers.",
+      "alternative": "Recommend and optimize: the algorithms choose shelf-packer assignments, but the choice is executed directly by robots, and controlling hardware is coded act physically.",
+      "flags": []
+    },
+    "T2": {
+      "value": [
+        "Co-development"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "from JD.com, Shanghai University of Finance and Economics, Chicago Booth",
+          "says": "Developer team of JD.com staff and researchers of three universities (also University of Southern California)."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "commercial software proved too slow",
+          "says": "Off-the-shelf AI software was tried first and failed on speed."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 3,
+          "quote": "the researchers began developing algorithms",
+          "says": "Development started about five years before June 2021."
+        }
+      ],
+      "rationale": "The algorithms in use were developed by a joint team of JD.com and named universities. Vendor software was only the earlier attempt.",
+      "alternative": "Vendor product: true for the first state (off-the-shelf software), replaced later. In-house: JD.com staff took part, but with named external partners.",
+      "flags": [
+        "state as of 2021-06-21"
+      ]
+    },
+    "U1": {
+      "value": [
+        "Front-line staff"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "workers stay at stations while robots bring them products",
+          "says": "Workers no longer fetch goods; they pack at fixed stations."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "to humans waiting to grab and package products",
+          "says": "Packers receive the racks the robots bring."
+        }
+      ],
+      "rationale": "Warehouse workers at the stations receive the racks and act on them as part of the application.",
+      "alternative": "No direct user: fits the Shanghai center in Axios (2018), where four people only service robots; rejected because the source that describes the parts-to-picker system puts packers at its end.",
+      "flags": [
+        "conflict: warehouse workers at stations (Maiello 2021) / only robot service staff (LeVine 2018), chosen: warehouse workers because the 2021 source is closest to the company, later, and describes the parts-to-picker system itself",
+        "state as of 2021-06-21"
+      ]
+    },
+    "U2": {
+      "value": [
+        "AI acts without review"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "which shelves to bring to which packers once every five seconds",
+          "says": "The algorithms assign shelves to packers and move hundreds of robots without collisions."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 3,
+          "quote": "integrated management layer meshes fulfillment with other systems",
+          "says": "A layer of the solution connects fulfilment with other systems such as order processing."
+        }
+      ],
+      "rationale": "Assignments for hundreds of robots are made every five seconds and take effect directly; no check or override is described. An AI that routes items counts here even if people then work on them.",
+      "alternative": "AI acts, human supervises or overrides: the text says people are needed for oversight (p. 3) and algorithms are continuously monitored, but this concerns the warehouse and upkeep in general, not a check or override of the assignments.",
+      "flags": []
+    },
+    "U3": {
+      "value": [
+        "Live at scale"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "JD.com has largely automated its warehouses",
+          "says": "Automation covers most of the company's warehouses; not all are said to use parts-to-picker."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 3,
+          "quote": "JD.com’s warehouses were able to operate thanks to the algorithm-driven",
+          "says": "The system carried regular operation during the pandemic."
+        }
+      ],
+      "rationale": "Regular use in the company's warehouses, also at peaks of 10 times normal orders, with no limit named. The number of sites is not given.",
+      "alternative": "Partial rollout: 'many of its automated warehouses' and 'largely' hint at incomplete coverage, but no limit is stated.",
+      "flags": [
+        "Live* (scale not stated)",
+        "state as of 2021-06-21"
+      ]
+    },
+    "U4": {
+      "value": [
+        "Automation"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "robot-driven automation",
+          "says": "Named as the possible solution to the logistics challenge."
+        },
+        {
+          "pdf": "03-JD.com_Axios-2018.pdf",
+          "page": 2,
+          "quote": "just as important is automation",
+          "says": "Automation is to make fulfilment faster and more reliable; the journalist adds eliminating costly workers."
+        }
+      ],
+      "rationale": "Both sources present the case as automation: robots and algorithms take over fetching goods and coordinating it.",
+      "alternative": "Complementarity of people and AI: robots bring, people pack, and '100% automation is not ideal' (Maiello, p. 3), but this is described as a limit of automation, not as a goal. Innovation: selling the methods is only announced and company-wide.",
+      "flags": []
+    },
+    "C1": {
+      "value": [
+        "Process level"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "JD.com flips the conventional human-driven fulfillment-center model",
+          "says": "Order picking is reversed: racks come to people instead of people walking to shelves."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "workers stay at stations while robots bring them products",
+          "says": "Workers no longer fetch goods; they pack at fixed stations."
+        }
+      ],
+      "rationale": "The sequence of order picking is redesigned from picker-to-parts to parts-to-picker, and assignment logic moves to algorithms.",
+      "alternative": "Offering and business model: 'retail as a service' is announced, not reported as happened, and not specific to this application. Internal integration: evidenced by the management layer, but a lower level.",
+      "flags": [
+        "same passage as C2"
+      ]
+    },
+    "C2": {
+      "value": [
+        "Tasks shift within roles"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "workers stay at stations while robots bring them products",
+          "says": "Workers no longer fetch goods; they pack at fixed stations."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "JD.com flips the conventional human-driven fulfillment-center model",
+          "says": "Order picking is reversed: racks come to people instead of people walking to shelves."
+        }
+      ],
+      "rationale": "Warehouse workers still pick and pack but no longer walk or drive to the shelves; they stay at stations. The change affects pickers and packers most. The source contrasts with a 'standard warehouse', not with a measured earlier state at JD.com.",
+      "alternative": "Redeployment and reskilling: only announced ('will shift its warehouse people'). New roles: people who service and oversee robots are mentioned, but no source calls these roles new.",
+      "flags": [
+        "same passage as C1"
+      ]
+    },
+    "C4": {
+      "value": [
+        "Cross-functional or partner team",
+        "Data and system foundation"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "from JD.com, Shanghai University of Finance and Economics, Chicago Booth",
+          "says": "Developer team of JD.com staff and researchers of three universities (also University of Southern California)."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 3,
+          "quote": "integrated management layer meshes fulfillment with other systems",
+          "says": "A layer of the solution connects fulfilment with other systems such as order processing."
+        }
+      ],
+      "rationale": "A joint team of JD.com and university researchers worked on the use case at JD.com. An integrated management layer links fulfilment with order processing and other systems.",
+      "alternative": "Dedicated AI unit: Axios mentions a research and development team for automation in general (p. 2), not an AI unit. Only partner team: possible if the management layer is read as part of the algorithm rather than as system integration; that second tick is the less certain one.",
+      "flags": [
+        "same passage as T2"
+      ]
+    }
+  },
+  "profile": {
+    "data_basis_origin": {
+      "value": [
+        "own"
+      ],
+      "note": "Inferred only from the link to JD.com's order processing and its own inventories and fulfilment; no source describes the data.",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 3,
+          "quote": "integrated management layer meshes fulfillment with other systems",
+          "says": "A layer of the solution connects fulfilment with other systems such as order processing."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "JD.com manages its own inventories and fulfillment",
+          "says": "Inventory and fulfilment are in JD.com's own hands."
+        }
+      ]
+    },
+    "genai": {
+      "value": [
+        "no"
+      ],
+      "note": "Layered algorithms for assigning and moving robots (title: operations-research algorithms); technique family not detailed. Vendor of the first software not named. Partners: Shanghai University of Finance and Economics, Chicago Booth, University of Southern California.",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 3,
+          "quote": "Each layer is defined by multiple algorithms",
+          "says": "Technique: several layers of algorithms."
+        }
+      ]
+    },
+    "segment": {
+      "value": [
+        "General-merchandise e-commerce with own inventory and logistics"
+      ],
+      "note": "Books to appliances; 470 million customers in China (Maiello 2021, p. 2).",
+      "evidence": []
+    },
+    "country": {
+      "value": [
+        "CN"
+      ],
+      "note": "Shanghai site named in Axios (2018).",
+      "evidence": []
+    },
+    "trigger_type": {
+      "value": [
+        "volume or capacity pressure",
+        "technology limitation",
+        "cost or loss"
+      ],
+      "note": "Parcel boom and same-day delivery; commercial software too slow; many automated warehouses did not ship enough to justify construction costs.",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "This online-shopping boom creates massive logistics problems",
+          "says": "Volume as trigger."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "commercial software proved too slow",
+          "says": "Off-the-shelf AI software was tried first and failed on speed."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "didn’t ship enough packages to justify the construction costs",
+          "says": "Automated sites did not pay off before the new algorithms."
+        }
+      ]
+    },
+    "intended_outcome": {
+      "value": [
+        "cost and efficiency",
+        "customer engagement and experience"
+      ],
+      "note": "Efficiency of fulfilment; JD.com itself names speed and reliability, in the context of same-day delivery.",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "helped the company improve the efficiency of its fulfillment warehouses",
+          "says": "Aim of the research work."
+        },
+        {
+          "pdf": "03-JD.com_Axios-2018.pdf",
+          "page": 2,
+          "quote": "to get faster and more reliable",
+          "says": "Objective stated by JD.com."
+        }
+      ]
+    },
+    "reported_impact": {
+      "value": [
+        "cost and efficiency",
+        "employee productivity"
+      ],
+      "note": "Main KPI: fulfilment expense ratio 6.5% in 2020 vs 7.2% in 2016 (researchers incl. JD.com staff, Ac*, 2021-06-21); company-wide, not isolated to the case. System 'increases productivity' without a figure. Also: 90% of JD.com's own orders delivered same or next day in 2020 (no baseline); smooth operation at 10 times normal orders; preserves worker safety. No independent confirmation.",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 3,
+          "quote": "to 6.5 percent in 2020",
+          "says": "Fulfilment expense ratio fell from 7.2 percent in 2016."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "The system increases productivity",
+          "says": "Researchers' claim, no figure."
+        }
+      ]
+    },
+    "main_challenge": {
+      "value": [
+        "cost, ROI and scalability"
+      ],
+      "note": "Commercial software did not scale to hundreds of robots, so sites did not justify their cost. Vendor dependence is not named as a problem.",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "commercial software proved too slow",
+          "says": "Off-the-shelf AI software was tried first and failed on speed."
+        }
+      ]
+    },
+    "scale_outlook": {
+      "value": [
+        "Number of warehouses not stated; hundreds of robots per warehouse; algorithm development from about 2016"
+      ],
+      "note": "Earlier states: off-the-shelf software (before the algorithms); 2018 Shanghai center with capacity of 200,000 orders a day (C, reported by Axios). Next steps: selling methods to other companies ('retail as a service', announced 2018), shifting warehouse staff to other jobs (announced 2018), possible drone or robot delivery (researcher's idea, 2021).",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Axios-2018.pdf",
+          "page": 2,
+          "quote": "it will sell the efficient methods it's developed to other companies",
+          "says": "Announced 'retail as a service'."
+        },
+        {
+          "pdf": "03-JD.com_Axios-2018.pdf",
+          "page": 1,
+          "quote": "200,000 orders a day",
+          "says": "Capacity of the Shanghai center."
+        }
+      ]
+    },
+    "customer_role": {
+      "value": [
+        "unchanged or no customer part"
+      ],
+      "note": "Internal warehouse process.",
+      "evidence": []
+    },
+    "workforce_effect": {
+      "value": [
+        "fewer jobs, hires or working hours"
+      ],
+      "note": "Low confidence. The independent source presents a new center run by four people as a picture of vanishing jobs, but gives no before/after figure. Conflict: JD.com says it does not aim to eliminate workers and will move them (announced). Effects follow the independent source (P6). Maiello (2021) reports no job effect.",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Axios-2018.pdf",
+          "page": 1,
+          "quote": "It employs four people",
+          "says": "New Shanghai fulfillment center for 200,000 orders a day has four staff, all servicing robots."
+        },
+        {
+          "pdf": "03-JD.com_Axios-2018.pdf",
+          "page": 2,
+          "quote": "will shift its warehouse people to other jobs",
+          "says": "JD.com announces redeployment; not reported as done."
+        }
+      ]
+    },
+    "direction_of_work_change": {
+      "value": [
+        "in several directions"
+      ],
+      "note": "Low confidence. Packers: narrower, stationary work fed by robots. Others: servicing robots and oversight. The sources do not say which direction dominates.",
+      "evidence": [
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 2,
+          "quote": "workers stay at stations while robots bring them products",
+          "says": "Workers no longer fetch goods; they pack at fixed stations."
+        },
+        {
+          "pdf": "03-JD.com_Maiello-2021.pdf",
+          "page": 3,
+          "quote": "conduct oversight, service the robots, and pack nonstandard items",
+          "says": "Work that stays with people even in the most automated warehouses."
+        }
+      ]
+    }
+  },
+  "story": {
+    "before": "JD.com's own earlier process is hardly described. In a standard warehouse people walk or drive to the shelves to collect and pack goods (picker-to-parts; Maiello 2021, p. 2). JD.com first ran its warehouse robots with off-the-shelf AI software, which was too slow; many automated sites did not ship enough to justify their construction costs (p. 2).",
+    "ai": "Layered algorithms, developed by JD.com staff and university researchers, decide every five seconds which shelf goes to which packer and steer hundreds of robots without collisions (pp. 2-3). Packers at stations receive the racks.",
+    "after": "The picking sequence is reversed (parts-to-picker): robots fetch, workers stay at stations and pack. A management layer links fulfilment with order processing (p. 3). People still oversee, service robots and pack nonstandard items (p. 3). A new Shanghai center runs with four people who service the robots (LeVine 2018, p. 1). JD.com announced moving warehouse staff to other jobs (p. 2). Open: whether that happened, training, job numbers, who owns the system, number of sites.",
+    "result": "The researchers, including JD.com staff, report a fulfilment expense ratio of 6.5% in 2020 against 7.2% in 2016 and stable operation at 10 times normal orders (Maiello 2021, p. 3). No independent source confirms these effects or isolates the share of the algorithms."
+  },
+  "notable": [
+    "The first attempt with vendor software failed on speed; the company moved from buying to joint development with universities.",
+    "The process redesign (parts-to-picker) only paid off once the control algorithms were good enough: robots and buildings came before the working algorithm.",
+    "Tension between the company's statement (no elimination, staff will be moved) and the journalist's framing (jobs vanish).",
+    "The researchers themselves state that 100% automation is not ideal.",
+    "JD.com wants to sell the internal capability to other companies (announced)."
+  ],
+  "questions": [
+    "Neither source uses the name 'Asia No. 1'. LeVine (2018) does not mention parts-to-picker, so it is unclear whether the four-person center belongs to the main application.",
+    "U2: general 'oversight' of warehouses against unreviewed robot assignments; the rules on routing favour 'AI acts without review'.",
+    "C2: is a contrast with a 'standard warehouse' enough to show change at JD.com itself?",
+    "Workforce effect: does a new site with very few staff count as 'fewer jobs' without a comparison figure?",
+    "Only one source describes the application, and it is not independent; the reported effects are uncorroborated."
+  ]
+}

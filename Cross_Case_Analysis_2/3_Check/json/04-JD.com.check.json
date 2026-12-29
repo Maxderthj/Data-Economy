@@ -1,0 +1,312 @@
+{
+ "case_id": "04-JD.com",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Generate and converse"
+   ],
+   "own_phase1": [
+    "Generate and converse"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Generate and converse"
+   ],
+   "reason": "Both codings agree. The p. 3 passage concerns JD's system and carries the value. The coder's first passage (p. 1, 'enable AI such as chatbots to interact with people') is a general sentence on conversational AI, not on JD's system; the sentence on JD's own chatbot on the same page is the better anchor.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "but also detect emotion and respond to consumers"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "respond with a tone that matches or acknowledges the tone"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "In-house"
+   ],
+   "own_phase1": [
+    "In-house"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "In-house"
+   ],
+   "reason": "Both codings agree; both passages stand in context and name JD as the builder. No vendor or development partner appears anywhere in the text.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "built a highly complex and sophisticated AI chatbot system"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "emotion detection system that JD has developed"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Customers"
+   ],
+   "own_phase1": [
+    "Customers"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Customers"
+   ],
+   "reason": "Both codings agree; consumers receive the replies directly.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "detect emotion and respond to consumers"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI acts without review"
+   ],
+   "own_phase1": [
+    "AI acts without review"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "AI acts without review"
+   ],
+   "reason": "Both codings agree. The bot replies to consumers and redirects a query by itself. The rule counts an AI that routes items here even if people then work on them, so the Life Channel hand-over is no supervision. Residual doubt: the source never says explicitly that nobody checks the replies, so confidence medium is right.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "efficiently handle customer queries"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "the system redirected it to JD’s “Life Channel” suicide hotline"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Live at scale"
+   ],
+   "own_phase1": [
+    "Live at scale"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Live at scale"
+   ],
+   "reason": "Both codings agree, by rule P1 with the flag. The p. 2 passage carries it, and the p. 3 example shows use with real customers. The coder's second passage (p. 6, 'At this scale, we are doing something') should be dropped: it closes the outlook on the future market and refers to the technical challenge, not to the rollout in JD's service.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 2,
+     "quote": "real-world application scenario of having over 471 million"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "last year a customer asked how many sleeping pills"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Automation",
+    "Hyper-personalization",
+    "Innovation"
+   ],
+   "own_phase1": [
+    "Automation",
+    "Hyper-personalization",
+    "Innovation"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "Automation",
+    "Hyper-personalization",
+    "Innovation"
+   ],
+   "reason": "Automation and Innovation are safe. Only the Hyper-personalization tick is open; both codings set it and both called it the weakest. For it: the rule defines it as service tailored to each customer, and the reply follows the tone of the individual user. Against it: U4 ticks logics the sources name as a goal, the source presents the tone matching as a capability ('is able to') and names trust, cost, efficiency and experience as goals; no customer data or profile is mentioned; and the rules already record emotion handling as the note 'empathetic' in T1. I keep the tick because the definition's wording is met and no passage contradicts it, but Automation + Innovation is equally defensible. The group should decide this once for all chatbot cases. Also: Automation is inferred from a business target plus what the AI does, so the flag 'U4 inferred' is missing for that tick.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "efficiently handle customer queries"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 4,
+     "quote": "lowering costs, increasing efficiency and enhancing"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "respond with a tone that matches or acknowledges the tone"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "transforming this into a product which is widely commercialized"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Offering and business model"
+   ],
+   "own_phase1": [
+    "Offering and business model"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Offering and business model"
+   ],
+   "reason": "Both codings agree. The source says of the customer service system itself (the 'Ferrari') that it was turned into a widely commercialized product and that this 'is what Dr. He's team has done'; so the offering belongs to the main application, is reported as having happened, and falls under P9 (sold to third parties). Two corrections: the coder lists the Datong hotline under other applications yet uses it as C1 evidence, so the API passage and the commercialization passage on p. 3 should carry the value; and the rationale calls Datong a 'first external user', which the source does not say. For the cross-case analysis: the value describes JD's offering; nothing is reported on change in JD's own service work.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "broken up into modular APIs which business can directly use"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "transforming this into a product which is widely commercialized"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "This is what Dr. He’s team has done"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "none reported"
+   ],
+   "own_phase1": [
+    "none reported"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "none reported"
+   ],
+   "reason": "Both codings agree. The only candidate is the Life Channel team: people with front-line experience who are trained in counseling. The source describes the team as it is, names no earlier state and no link between its creation or training and the chatbot, so the rules 'only reported change' and 'belongs to the case' exclude it. Redeployment and reskilling remains the second reading; a JD article on the hotline, linked on p. 3 but not in the case folder, could settle it.",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "Comprised of staff with years of front-line service"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 3,
+     "quote": "the team is trained in psychological counseling"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Dedicated AI unit"
+   ],
+   "own_phase1": [
+    "Dedicated AI unit"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Dedicated AI unit"
+   ],
+   "reason": "Both codings agree and the evidence is direct. Checked and rejected: Cross-functional or partner team (p. 2: developers went to study service professionals, no joint team), Training and enablement (counseling training, not training to work with the AI), Governance rules (not discussed by the coder: redirecting suicidal queries is described as system behavior, not as a rule JD set), Data and system foundation (nothing reported).",
+   "evidence": [
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "to be 10 people and has since expanded to 300"
+    },
+    {
+     "pdf": "JD.com_1.pdf",
+     "page": 1,
+     "quote": "deputy managing director of JD AI Research"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "reported_impact",
+   "problem": "'cost and efficiency' rests only on the Datong city hotline, which the coder lists under other applications. No cost or efficiency effect is reported for JD's own customer service, so the value attributes an outside client's effect to the main application.",
+   "correction": "Value ['customer engagement and experience'] only (tens of lives saved at JD, a loose fit); keep +31.7% daily calls, 100% pickup rate and reduced costs in the note as effects at an external client. If Datong is meant to count because of C1, take it out of other_applications and say so.",
+   "evidence": {
+    "pdf": "JD.com_1.pdf",
+    "page": 4,
+    "quote": "local government service of residents while reducing costs"
+   }
+  },
+  {
+   "field": "scale_outlook",
+   "problem": "The coder says the start year is not stated but leaves out that the source dates real customer use to 'last year', i.e. 2020 at the latest.",
+   "correction": "Add: in use with customers by 2020 at the latest; start year not stated. Add the Datong deployment as 'recently announced' (April 2021).",
+   "evidence": {
+    "pdf": "JD.com_1.pdf",
+    "page": 3,
+    "quote": "last year a customer asked how many sleeping pills"
+   }
+  },
+  {
+   "field": "main_challenge",
+   "problem": "Incomplete rather than wrong: several values are allowed, and the source also names robustness and scenarios that cannot be simulated as part of the challenge. The coder has this only in the note.",
+   "correction": "Consider adding 'accuracy and reliability' as a second value.",
+   "evidence": {
+    "pdf": "JD.com_1.pdf",
+    "page": 4,
+    "quote": "robustness and diverse scenario application"
+   }
+  },
+  {
+   "field": "customer_role",
+   "problem": "The value follows the example in section 7 of the rules, but no passage is given, although one exists. Minor.",
+   "correction": "Keep 'takes over tasks', add the passage; keep the note that the source reports no change in the customer's part.",
+   "evidence": {
+    "pdf": "JD.com_1.pdf",
+    "page": 1,
+    "quote": "efficiently handle customer queries"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "notable: The AI unit's task shifted from research to commercial products ('from Art and Science to engineering', p. 5).",
+   "problem": "Misreading. On p. 5 Dr. He speaks about the development of the technology in the next five years, not about the task of JD's AI unit. The shift from research to commercial application is reported on p. 1, and only for Dr. He as a person when joining JD.",
+   "correction": "Dr. He moved from pure research to extensive commercial applications when joining JD (p. 1); he expects the field to move from 'Art and Science' to engineering (p. 5)."
+  },
+  {
+   "text": "notable: Front-line expertise went into the AI: developers studied top service professionals and modelled the order 'emotion first, then problem' (p. 2).",
+   "problem": "The source reports the observation and calls it instrumental in getting the product right; it does not say that the system reproduces this order. 'emotion first, then problem' stands in quotation marks but is not a quotation.",
+   "correction": "Developers studied top service professionals, who establish emotional resonance before the technical issue; JD calls this observation instrumental for the product (p. 2). Remove the quotation marks."
+  },
+  {
+   "text": "C1 rationale: names a first external user",
+   "problem": "The source only says that the application in Datong was recently announced, not that Datong is the first client.",
+   "correction": "names an external user (city of Datong, recently announced, p. 4)"
+  }
+ ],
+ "missed": [
+  "p. 1: Dr. He's own role moved from pure research to extensive commercial applications in addition to research. One executive's change, no C2 code, but the only role change the source reports at JD.",
+  "p. 4: the product is designed so that users need 'no knowledge of technology'. It bears on enablement: JD puts the effort into the product instead of training its users. No C4 tick, but worth a note.",
+  "p. 4: change at the external client Datong: before, service staff relied on standard replies, with many missed calls and vague answers; now the robot answers first and staff take over as necessary. The coder has the 'after' in the story but the 'before' only in the trigger note. It is the only before/after of service work in the source, and it is not JD's own.",
+  "p. 3-4: three stages of development (technological breakthrough, product businesses can use, value for the end user), the source's own account of how a research unit became a product supplier.",
+  "p. 3: the words 'Life Channel' link to a JD article on the suicide prevention hotline (jdcorporateblog.com) that is not in the case folder. It could clarify whether the team was created or trained because of the AI (C2). Not opened."
+ ]
+}

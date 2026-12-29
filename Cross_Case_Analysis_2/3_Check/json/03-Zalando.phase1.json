@@ -1,0 +1,181 @@
+{
+ "case_id": "03-Zalando",
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Act physically"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 2,
+     "quote": "specialise in item-level picking, scanning, and seamless induction"
+    },
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 3,
+     "quote": "Advanced computer vision is guiding the physical hardware"
+    }
+   ],
+   "reason": "The main output is a physical action: the AI controls a robot arm that picks, scans and inducts items into pocket sorters. Recognition of materials and shapes only serves the grip.",
+   "alternative": "Recognize (computer vision detects product type and orientation), but the rule limits recognize to recognition without control."
+  },
+  "T2": {
+   "value": [
+    "Vendor product"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Zalando_Rogerson-2025.pdf",
+     "page": 1,
+     "quote": "has selected Polish firm Nomagic"
+    },
+    {
+     "pdf": "03-Zalando_Rogerson-2025.pdf",
+     "page": 1,
+     "quote": "to provide AI-powered robotics for its fulfilment"
+    },
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 2,
+     "quote": "AI and computer vision, these robots recognise materials"
+    }
+   ],
+   "reason": "Zalando selected Nomagic as supplier and installs Nomagic's own robots and AI, which are also deployed elsewhere ('existing deployments'). No source says that Zalando helped to build the technology.",
+   "alternative": "Co-development, because of 'partnership', the minority investment and the Shoebox Picker; no joint development is stated. Acquired does not hold: only a minority stake."
+  },
+  "U1": {
+   "value": [
+    "No direct user"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Zalando_Rogerson-2025.pdf",
+     "page": 2,
+     "quote": "picking, scanning and induction to automated"
+    },
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 2,
+     "quote": "seamless induction into automated pocket sorters"
+    }
+   ],
+   "reason": "The robot's output (the picked and scanned item) goes straight into an automated pocket sorter, so another machine receives it. No person is described as operating the robot or acting on its output.",
+   "alternative": "Front-line staff (warehouse staff): 'supporting employees with daily tasks' and 'works with our people', but no interaction with the output is described."
+  },
+  "U2": {
+   "value": [
+    "AI acts without review"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 3,
+     "quote": "automatically adjusting its grip type and picking technique"
+    },
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 2,
+     "quote": "shapes to adjust their grip in real-time"
+    }
+   ],
+   "reason": "The robot recognizes the item, chooses the grip and inducts the item in real time; no source mentions a check, release or override by a person. Rule: an AI that sorts or routes items counts here even if people work on the items later.",
+   "alternative": "Not reported, because the sources never state explicitly whether staff monitor the robots or handle exceptions."
+  },
+  "U3": {
+   "value": [
+    "Partial rollout"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 4,
+     "quote": "The first units are already in use in Germany"
+    },
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 2,
+     "quote": "the first ten units, we have decided to scale"
+    },
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 6,
+     "quote": "rollout is already underway"
+    }
+   ],
+   "reason": "State as of 19 March 2026: pilot finished, about ten units in regular use at three sites (Lahr, Moenchengladbach, Verona); up to 50 units and further sites are announced. Limited to part of the network.",
+   "alternative": "Pilot (state as of November 2025: pilot done, nine robots to be live in 2025); superseded by the later source (P8)."
+  },
+  "U4": {
+   "value": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 2,
+     "quote": "simple processes to AI-powered robots, we achieve the operational excellence"
+    },
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 2,
+     "quote": "automation that works with our people, not alongside them"
+    },
+    {
+     "pdf": "03-Zalando_Rogerson-2025.pdf",
+     "page": 2,
+     "quote": "both to make the work of employees"
+    }
+   ],
+   "reason": "Automation: the robots take over picking and induction, and the company names delegating simple processes as the aim. Complementarity: the company names automation that works with its people, eases their work and supports their growth as a goal.",
+   "alternative": "Automation only, if the statements on employees are read as PR framing without a described division of work. Innovation does not hold: the 'world-first' shoebox solution is the vendor's technology, not a new offering of Zalando."
+  },
+  "C1": {
+   "value": [
+    "Task level"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 2,
+     "quote": "simple processes to AI-powered robots, we achieve the operational excellence"
+    },
+    {
+     "pdf": "03-Zalando_Rogerson-2025.pdf",
+     "page": 1,
+     "quote": "centres, supporting employees with daily tasks"
+    }
+   ],
+   "reason": "Robots take over single steps (item picking, scanning, induction) inside the existing fulfilment process. No source reports a changed sequence, decision logic or division between units.",
+   "alternative": "Not reported, because the sources never describe the work of staff before and after. Process level rests only on the vendor's phrase 'streamlined, automated process'."
+  },
+  "C2": {
+   "value": [
+    "none reported"
+   ],
+   "evidence": [],
+   "reason": "The sources say that simple processes are delegated to robots and that employees' growth is supported, but they do not say what staff do instead, whether anyone moved or was retrained, or whether new roles exist.",
+   "alternative": "Tasks shift within roles, inferred from delegating simple processes to robots and supporting employees with daily tasks; the changed task mix itself is not described."
+  },
+  "C4": {
+   "value": [
+    "Cross-functional or partner team"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 6,
+     "quote": "Zalando has a great team we collaborate with, both on"
+    },
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 6,
+     "quote": "level and in the warehouses"
+    }
+   ],
+   "reason": "The vendor's CEO describes collaboration with a Zalando team at project management level and in the warehouses, so people from several functions and from the partner work on the use case.",
+   "alternative": "None reported, if the CEO's remark is read as courtesy without a described team structure. The minority investment in Nomagic is no C4 value."
+  }
+ }
+}

@@ -1,0 +1,544 @@
+{
+  "case_id": "02-ShopRite",
+  "company": "ShopRite (Wakefern Food Corp.)",
+  "use_case": "AI-powered shelf monitoring and inventory management using autonomous robots",
+  "main_application": "Autonomous shelf-scanning robot (Simbe Tally) that detects out-of-stock, misplaced and mispriced items and feeds prioritized worklists to store associates",
+  "other_applications": [
+    "Simbe Virtual Tour: remote 360-degree store walks (in use, 2025)",
+    "Pick path optimization for online order picking (pilot, 2025)",
+    "Visual vendor compliance dashboards (pilot, 2025)",
+    "Tally Spot fixed cameras for fresh and prepared food (pilot, 2025)",
+    "RFID reading for store-prepared perishables (announced in 2023 for 2024; in 2024 stores still used computer vision only)"
+  ],
+  "sources": [
+    {
+      "key": "Simbe Robotics (2025)",
+      "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+      "type": "V",
+      "independent": false,
+      "date": "2025-10-14",
+      "note": "Vendor case study with quotes from member companies (Inserra, SRS). Latest source."
+    },
+    {
+      "key": "Simbe Robotics (2023)",
+      "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+      "type": "V",
+      "independent": false,
+      "date": "2023-08-17",
+      "note": "Vendor press release with a quote from Wakefern's VP Technology, Innovation & Strategy."
+    },
+    {
+      "key": "Levy (2023)",
+      "pdf": "02-ShopRite_Levy-2023.pdf",
+      "type": "TP",
+      "independent": false,
+      "date": "2023-08-18",
+      "note": "Repeats V: almost word for word the vendor press release of 2023-08-17."
+    },
+    {
+      "key": "Swedberg (2023)",
+      "pdf": "02-ShopRite_Swedberg-2023.pdf",
+      "type": "TP",
+      "independent": true,
+      "date": "2023-10-27",
+      "note": "Trade journalist; own interviews with Wakefern (McWeeney) and Simbe (Bogolea). No own measurement; statements by Bogolea repeat V."
+    },
+    {
+      "key": "Swedberg (2024)",
+      "pdf": "02-ShopRite_Swedberg-2024.pdf",
+      "type": "TP",
+      "independent": true,
+      "date": "2024-10-07",
+      "note": "Trade journalist, but only Simbe staff are quoted; effects and user reactions repeat V."
+    }
+  ],
+  "dimensions": {
+    "T1": {
+      "value": [
+        "Recognize"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "using artificial intelligence to identify an out-of-stock event",
+          "says": "AI output is the detection of stock-outs, misplaced items and wrong prices"
+        },
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+          "page": 1,
+          "quote": "to identify out-of-stock, misplaced, or mispriced products",
+          "says": "Same function in the vendor's words"
+        }
+      ],
+      "rationale": "The main output is the detection of objects and states on the shelf by computer vision and machine learning.",
+      "alternative": "Act physically: the robot drives through the store by itself, but driving only serves to capture data; it handles no goods. Recommend and optimize: prioritized lists are a step after recognition.",
+      "flags": []
+    },
+    "T2": {
+      "value": [
+        "Vendor product"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "The Tally robotic system from Simbe Robotics",
+          "says": "Finished system of a vendor, also used by other retailers"
+        },
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "After testing several systems that promised to help us",
+          "says": "Wakefern selected among available systems"
+        }
+      ],
+      "rationale": "Wakefern tested and bought a ready product of Simbe Robotics.",
+      "alternative": "Co-development: Simbe tailored reports and rollout per store and made the expansion plan with Wakefern, but the sources describe no joint building of the AI.",
+      "flags": []
+    },
+    "U1": {
+      "value": [
+        "Front-line staff"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+          "page": 1,
+          "quote": "real-time shelf condition data directly to retail associates’ handheld devices",
+          "says": "Store associates receive the output directly"
+        },
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "in the evening to provide insight to the night crews",
+          "says": "Store teams and night crews use the output"
+        }
+      ],
+      "rationale": "Store associates and night crews work with the alerts and worklists on handheld devices.",
+      "alternative": "Specialists and planners: people with portal access and remote oversight use the data too, but as a secondary use.",
+      "flags": []
+    },
+    "U2": {
+      "value": [
+        "AI drafts or proposes, human decides"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "to provide recommendations on restock that night",
+          "says": "The evening scan yields restocking recommendations (vendor CEO)"
+        },
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "which products need to be re-ordered from the warehouse",
+          "says": "Alerts say what to restock first, reorder or ignore"
+        },
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "Generate prioritized daily task lists by department and vendor",
+          "says": "System produces task lists for the teams"
+        }
+      ],
+      "rationale": "The output does not stop at shelf status: it names and ranks actions (restock first, reorder, ignore) that associates then carry out. The sources do not describe explicitly how far associates may deviate from the list.",
+      "alternative": "AI informs: most passages speak of 'insights' and 'shelf condition data', and in 2023 the worklist was presented by Wakefern's own app; rejected because recommendations and task lists are named expressly. AI acts without review: the scan itself runs unchecked, but nothing on the shelf changes without a person.",
+      "flags": []
+    },
+    "U3": {
+      "value": [
+        "Partial rollout"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "127 stores across 16 member-owners",
+          "says": "Number of stores in October 2025 (V)"
+        },
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "Fully deployed across 16 members; piloting across 4 more",
+          "says": "Part of the members only; pilots continue"
+        },
+        {
+          "pdf": "02-ShopRite_Swedberg-2024.pdf",
+          "page": 1,
+          "quote": "48 member-companies operating 365 supermarkets",
+          "says": "Size of the cooperative in 2024"
+        }
+      ],
+      "rationale": "Regular use, but limited to 16 owner groups and 127 of about 365 supermarkets.",
+      "alternative": "Live at scale: multi-year use and complete coverage at some members (Inserra, SRS), but a limit is named for the cooperative.",
+      "flags": [
+        "state as of 2025-10-14",
+        "conflict: Swedberg 2023 'permanently installed ... across most of its ShopRite stores' / same article: majority of stores is a goal for the next 6 to 12 months, and vendor names 127 stores in 2025; chosen: partial rollout because the vendor source is closest to the company and latest"
+      ]
+    },
+    "U4": {
+      "value": [
+        "Automation",
+        "Complementarity of people and AI"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "reduce time spent on manual shelf audits",
+          "says": "Goal: the robot takes over manual audits"
+        },
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "Tally frees retail associates to do more impactful, customer-facing work",
+          "says": "Goal of Wakefern: people do customer work, robot scans"
+        },
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+          "page": 1,
+          "quote": "Tally works in concert with retail store associates",
+          "says": "Division of work between robot and staff (V)"
+        }
+      ],
+      "rationale": "Taking over audits and scanning is a named goal, and so is letting associates concentrate on customers while the robot scans.",
+      "alternative": "Innovation: no new product or service is named as a goal. Selling data: vendor dashboards are piloted for accountability, not for sale.",
+      "flags": [
+        "same passage as C2"
+      ]
+    },
+    "C1": {
+      "value": [
+        "Internal integration"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+          "page": 1,
+          "quote": "our in-store mobile application presents a prioritized aisle by aisle",
+          "says": "Robot data feeds Wakefern's own app, which gives associates their worklist"
+        },
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+          "page": 1,
+          "quote": "it’s been able to roll right into our technology ecosystem",
+          "says": "Coupling of the vendor system with existing systems"
+        },
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "integrate insights into daily routines",
+          "says": "Insights built into the daily work of store teams (V)"
+        }
+      ],
+      "rationale": "Beyond the automated audit step, scanning, Wakefern's in-store app and associates' restocking work are now coupled in one data flow. The sources do not describe a redesigned process logic.",
+      "alternative": "Process level: the vendor mentions refined workflows, prioritized lists and more consistency across departments, but no source shows what sequence or decision right was changed, and execution stays store-specific. Task level: the best-documented change is the dropped manual audit; rejected because the highest level evidenced counts. The link to the computer-generated ordering system is only announced (Swedberg 2023).",
+      "flags": [
+        "same passage as U1 and U2"
+      ]
+    },
+    "C2": {
+      "value": [
+        "Tasks shift within roles"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "saving hours that previously were spent by staff members",
+          "says": "Staff no longer walk aisles to check stock and price labels"
+        },
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "while reallocating time to higher-value service",
+          "says": "Associates move time to service (V)"
+        }
+      ],
+      "rationale": "Same store jobs, other tasks: fewer manual checks, more action on lists and customer service. The work of store associates changes most.",
+      "alternative": "Redeployment and reskilling: no source reports a move to another role. New roles: none described (a 'scanning team' is mentioned in a quote without explanation).",
+      "flags": [
+        "same passage as U4"
+      ]
+    },
+    "C4": {
+      "value": [
+        "Cross-functional or partner team",
+        "Training and enablement"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "Simbe worked shoulder to shoulder with teams",
+          "says": "Vendor staff worked with store teams on integration into routines"
+        },
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "we worked with Simbe to create a comprehensive expansion plan",
+          "says": "Joint rollout planning by Wakefern and vendor"
+        },
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "Training and onboarding focused on empowering store teams",
+          "says": "Training of store teams to act on the insights"
+        }
+      ],
+      "rationale": "Joint work of vendor and store teams and training are both reported. Owner on Wakefern's side appears to be Technology, Innovation & Strategy; the member companies choose to deploy.",
+      "alternative": "Data and system foundation: Tally data runs into the existing app and handhelds, but the sources stress that no new infrastructure was needed and describe no data or consolidation project. Governance rules, a dedicated AI unit and changed KPIs are not mentioned.",
+      "flags": [
+        "conflict: Swedberg 2023 (Simbe CEO) 'doesn’t require any training for associates' / Simbe 2025 training and onboarding took place; chosen: training because it is the later source and describes this deployment"
+      ]
+    }
+  },
+  "profile": {
+    "data_basis_origin": {
+      "value": [
+        "own"
+      ],
+      "note": "Shelf images and price tags captured in own stores, compared with expected stocking and pricing; reports also flag receipt dates, auto-order activation and negative inventory.",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "flags for item status, receipt dates, auto-order activation, negative inventory",
+          "says": "Store data fields in the reports"
+        }
+      ]
+    },
+    "genai": {
+      "value": [
+        "not reported"
+      ],
+      "note": "Technique: computer vision and machine learning, lidar, edge and cloud processing on NVidia GPUs; vendor Simbe Robotics. GenAI is not mentioned; 'Aria Reporting' (2025) is not explained.",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+          "page": 1,
+          "quote": "powered by computer vision and machine learning",
+          "says": "Technique family"
+        }
+      ]
+    },
+    "segment": {
+      "value": [
+        "Grocery (supermarkets, retailer-owned cooperative)"
+      ],
+      "note": "ShopRite is the main banner; the stores belong to independent member companies.",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "Regional Grocery Cooperative",
+          "says": "Segment"
+        }
+      ]
+    },
+    "country": {
+      "value": [
+        "US"
+      ],
+      "note": "Northeast of the USA.",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "ShopRite stores number 280 across the Northeast",
+          "says": "Market"
+        }
+      ]
+    },
+    "trigger_type": {
+      "value": [
+        "manual effort",
+        "volume or capacity pressure"
+      ],
+      "note": "Time-consuming, inconsistent shelf checks and price audits; labor hard to find and keep. Gaps in ordering and availability also named.",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "were inconsistent and time-consuming",
+          "says": "Routine shelf checks and price audits before the AI"
+        },
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "Access to, and retention of, labor",
+          "says": "Labor as one of the biggest challenges (Wakefern VP)"
+        }
+      ]
+    },
+    "intended_outcome": {
+      "value": [
+        "availability and forecast quality",
+        "employee productivity",
+        "customer engagement and experience"
+      ],
+      "note": "Pricing accuracy is a further goal without its own category.",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "To better manage on-shelf availability",
+          "says": "Goal availability"
+        },
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "boost the efficiency of their workforce",
+          "says": "Goal productivity"
+        },
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics-2023.pdf",
+          "page": 1,
+          "quote": "help retail associates do more impactful, customer-facing work",
+          "says": "Goal customer service"
+        }
+      ]
+    },
+    "reported_impact": {
+      "value": [
+        "availability and forecast quality",
+        "employee productivity",
+        "customer engagement and experience"
+      ],
+      "note": "All figures are vendor figures (V), no independent measurement. Main KPI: +43% on-shelf availability in established stores (V, 2025-10-14). Also 25-40 hours per week and store (V, 2025), 40% better pricing accuracy in established non-ESL stores (V, 2025), 87% fewer price errors in ~30-day pilots (V, 2025), out-of-stock rate -50% in one store (member quote in V, 2025). Customer experience: general statements only, no figure.",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "43% increase in on-shelf availability",
+          "says": "Main KPI, established stores (V)"
+        },
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "25-40 hours/wk/store labor efficiency gains",
+          "says": "Hours saved (V)"
+        },
+        {
+          "pdf": "02-ShopRite_Swedberg-2024.pdf",
+          "page": 1,
+          "quote": "improved inventory stock levels and shopping experiences for store customers",
+          "says": "Impact on stock and shoppers, repeats V"
+        }
+      ]
+    },
+    "main_challenge": {
+      "value": [
+        "silos and coordination"
+      ],
+      "note": "Independent members with different formats, systems and staffing; deployment had to be fitted store by store. The data uncovered stale inventory and inactive tags, an existing data quality problem rather than a reported obstacle to the AI.",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "There is no one-size-fits-all approach. Execution varies by store",
+          "says": "Differences between stores and members"
+        }
+      ]
+    },
+    "scale_outlook": {
+      "value": [
+        "127 stores of 16 member-owners (October 2025, V); start January 2022"
+      ],
+      "note": "5 stores January 2022; 20 stores September 2022; expansion announced August 2023; 60 further stores of Inserra (23) and SRS (37) in 2024; 127 stores in October 2025. Outlook: pilots at 4 more members, further expansion; link to the computer-generated ordering system and RFID announced in 2023, realization not reported.",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "January 2022 in five stores",
+          "says": "Start"
+        },
+        {
+          "pdf": "02-ShopRite_Swedberg-2024.pdf",
+          "page": 1,
+          "quote": "in a total of 60 new stores",
+          "says": "Expansion 2024"
+        },
+        {
+          "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+          "page": 1,
+          "quote": "Wakefern continues expanding Simbe across its cooperative",
+          "says": "Outlook"
+        }
+      ]
+    },
+    "customer_role": {
+      "value": [
+        "unchanged or no customer part"
+      ],
+      "note": "Shoppers only meet the robot in the aisle; they take over no task.",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "just another part of the store environment",
+          "says": "Shoppers got used to the robot"
+        }
+      ]
+    },
+    "workforce_effect": {
+      "value": [
+        "not reported"
+      ],
+      "note": "Hours are freed and used for other tasks, but no source says whether jobs, hires or paid hours changed. 'Kept, staff redeployed' would be the next reading, but the sources only speak of reallocated time within the job.",
+      "evidence": []
+    },
+    "direction_of_work_change": {
+      "value": [
+        "toward judgment, empathy and advice"
+      ],
+      "note": "Sources name customer-facing work and service as the direction, stated by Wakefern and the vendor, not measured. Counter-current: restocking work is now guided by prioritized lists, which could mean more directed work; the sources do not discuss this.",
+      "evidence": [
+        {
+          "pdf": "02-ShopRite_Swedberg-2023.pdf",
+          "page": 1,
+          "quote": "to do more impactful, customer-facing work",
+          "says": "Direction according to Wakefern's VP"
+        }
+      ]
+    },
+    "independent_sources": {
+      "value": [
+        "2"
+      ],
+      "note": "Swedberg 2023 and 2024 by authorship; only Swedberg 2023 contains own interviews with the retailer. Levy 2023 repeats V.",
+      "evidence": []
+    }
+  },
+  "story": {
+    "before": "Staff walked the aisles to check stock and price labels (Swedberg 2023, p. 1). Shelf checks, price audits and the search for phantom inventory were inconsistent and time-consuming, and labor was scarce (Simbe 2025, p. 1). Each member company and store worked differently.",
+    "ai": "One Tally robot per store drives through the aisles two to four times a day. Computer vision and machine learning identify out-of-stock, misplaced and mispriced items. Associates receive alerts and prioritized worklists on handheld devices.",
+    "after": "The robot does the auditing; associates act on lists and are said to have more time for customers. The scan data flows into Wakefern's in-store app. Simbe trained store teams and tailored reports to each store. Physical restocking and price correction remain human work. The cooperative structure did not change: members decide on deployment. The sources leave open whether jobs or paid hours changed, how associates themselves judge the lists, whether staff can deviate from them, and whether the announced link to the ordering system was realized.",
+    "result": "The vendor reports 43% better on-shelf availability in established stores, 25-40 hours gained per store and week, and fewer price errors (Simbe 2025, p. 1). Wakefern's VP and member managers confirm the direction in quotes. There is no independent measurement. In October 2025, 127 stores of 16 members used the system."
+  },
+  "notable": [
+    "Adoption runs through a federation: the cooperative pilots and recommends, independent member companies decide, so the rollout moves member by member.",
+    "The AI made hidden process faults visible (inactive auto-order tags, stale and phantom inventory), 'often for the first time' (Simbe 2025).",
+    "Virtual store walks give people outside the store a view of the shelf; a possible shift toward remote oversight that the sources name but do not elaborate.",
+    "Store teams describe the robot as a teammate (Swedberg 2023, reported by the retailer).",
+    "Complete coverage became possible: 'the first time we have been able to cover every aisle every day' (member manager, Simbe 2025)."
+  ],
+  "questions": [
+    "U2: rules leave open whether a prioritized worklist is insight (AI informs) or a proposal; a clarification would affect similar cases.",
+    "C1: internal integration rests on short statements about system coupling; task level and process level are both defensible.",
+    "No company source (Co) in the folder; Wakefern speaks only through quotes in vendor and trade texts.",
+    "The 43% is called 'year over year' in the summary box but listed for established multi-year stores in the results; the baseline is unclear.",
+    "Swedberg (2024) counted as independent by author, but its content rests on Simbe staff only."
+  ]
+}

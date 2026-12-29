@@ -1,0 +1,452 @@
+{
+  "case_id": "03-Coupang",
+  "company": "Coupang",
+  "use_case": "ML prediction of truck slots for inbound deliveries to fulfilment centres",
+  "main_application": "Machine learning model that predicts the number of trucks (= dock slots) a vendor needs for an inbound delivery, shown in the inbound reservation system",
+  "other_applications": [],
+  "sources": [
+    {
+      "key": "Yang & Cho (2023)",
+      "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+      "type": "Co",
+      "independent": false,
+      "date": "2023-03-09",
+      "note": "Company engineering blog on Medium; the only source in the folder. Pages 8-16 hold only the blog footer and links to other posts, which are not evidence. The post carries a disclaimer that it reflects research activities, not product plans (p. 7)."
+    }
+  ],
+  "dimensions": {
+    "T1": {
+      "value": [
+        "Predict"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 4,
+          "quote": "Trained a machine learning model to predict an adequate number",
+          "says": "The model output is an estimate of the number of trucks needed"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 3,
+          "quote": "predicts the appropriate",
+          "says": "The system predicts the number of slots from characteristics of goods and vendors"
+        }
+      ],
+      "rationale": "The output is an estimate of slot need, which section 6 names as an example of predict.",
+      "alternative": "Recommend and optimize: the 'adequate' number works like an advice to the vendor, but the AI does not choose among options or compute an allocation of slots.",
+      "flags": []
+    },
+    "T2": {
+      "value": [
+        "In-house"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 4,
+          "quote": "Trained a machine learning model",
+          "says": "The authors (Coupang Engineering) describe feature work, training and integration as their own work"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 6,
+          "quote": "The model is deployed on SageMaker",
+          "says": "The company's own model runs on an external cloud platform"
+        }
+      ],
+      "rationale": "Coupang engineers built, trained and integrated the model; use of an external cloud platform still counts as in-house.",
+      "alternative": "Co-development: rejected, no partner is named as joint developer; SageMaker is only the platform.",
+      "flags": []
+    },
+    "U1": {
+      "value": [
+        "Suppliers and partners"
+      ],
+      "confidence": "high",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 6,
+          "quote": "informs the vendor of the appropriate number of trucks",
+          "says": "The reservation system calls the model for each vendor request and returns the number of trucks to the vendor"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 4,
+          "quote": "displayed on the system right away when vendors make a request",
+          "says": "Vendors see the predicted number when they request an inbound slot"
+        }
+      ],
+      "rationale": "Vendors, i.e. staff of other organizations, receive the prediction in the reservation system.",
+      "alternative": "No direct user: rejected, the number passes through the reservation system but is shown to the vendor. Coupang logistics staff appear only as interviewees.",
+      "flags": []
+    },
+    "U2": {
+      "value": [
+        "AI drafts or proposes, human decides"
+      ],
+      "confidence": "low",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 6,
+          "quote": "informs the vendor of the appropriate number of trucks",
+          "says": "The reservation system calls the model for each vendor request and returns the number of trucks to the vendor"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 6,
+          "quote": "too few slots are allocated to them",
+          "says": "The text also speaks of slots being allocated to vendors, which points to a binding number"
+        }
+      ],
+      "rationale": "The model answers the vendor's own reservation request with an 'appropriate' number, which is a concrete proposal at the point of the decision. The source does not say who sets the final number or whether vendors can deviate.",
+      "alternative": "AI acts without review: plausible, because the wording 'allocated' and the before/after comparison suggest that the model's number replaces the vendor's; rejected because the source only says the number is displayed and the vendor informed. AI informs: rejected, the number is a specific value for the reservation. Not reported would also be defensible.",
+      "flags": [
+        "primary not stated"
+      ]
+    },
+    "U3": {
+      "value": [
+        "Live at scale"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 6,
+          "quote": "We run this process on a monthly basis with new data",
+          "says": "The model is retrained monthly, which shows regular operation"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 7,
+          "quote": "As a result of using this learning model",
+          "says": "Results are reported from actual use"
+        }
+      ],
+      "rationale": "The model is deployed in the reservation system and in regular use, with no pilot and no limit named (rule P1). The number of centres and vendors covered is not stated.",
+      "alternative": "Partial rollout: the future plan says prediction for new product types and appliance centres must improve (p. 7), but this is not stated as a limit of the current use.",
+      "flags": [
+        "Live* (scale not stated)"
+      ]
+    },
+    "U4": {
+      "value": [
+        "Automation"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 4,
+          "quote": "adding this new automated prediction to the inbound reservation system",
+          "says": "The automated prediction was added to the existing reservation system"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 7,
+          "quote": "vendors had predicted the appropriate number of",
+          "says": "Before the model, vendors estimated the number of trucks themselves and registered it in the reservation system"
+        }
+      ],
+      "rationale": "The source names only an efficiency goal; under rule P2 the logic follows what the AI does: it takes over the estimate that vendors made themselves.",
+      "alternative": "Complementarity of people and AI: would fit if vendors still decide with the AI's support, but the source gives no division of work between vendor and AI and calls the prediction automated.",
+      "flags": [
+        "U4 inferred",
+        "same passage as C1"
+      ]
+    },
+    "C1": {
+      "value": [
+        "Network redesign"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 7,
+          "quote": "vendors had predicted the appropriate number of",
+          "says": "Before the model, vendors estimated the number of trucks themselves and registered it in the reservation system"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 6,
+          "quote": "informs the vendor of the appropriate number of trucks",
+          "says": "The reservation system calls the model for each vendor request and returns the number of trucks to the vendor"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 7,
+          "quote": "they can supply their",
+          "says": "Vendors can now deliver on the schedule they want; date changes due to lack of slots fell by 67.9% (C, 2023)"
+        }
+      ],
+      "rationale": "The changed process runs between Coupang and its vendors: the estimate of trucks per delivery moved from the vendors to Coupang's model inside the shared reservation process. Section 6 (U2) refers vendor-portal cases to this level.",
+      "alternative": "Task level: only one step (estimating trucks) is reported as changed, and the reservation system existed before. Process level: decision logic was centralized at Coupang, but the process crosses the company boundary, so the higher level applies.",
+      "flags": [
+        "same passage as U4"
+      ]
+    },
+    "C2": {
+      "value": [
+        "none reported"
+      ],
+      "confidence": "medium",
+      "evidence": [],
+      "rationale": "All pages checked: the source reports no change in jobs or roles of Coupang employees or of vendor staff. Logistics managers appear only as interview partners during development.",
+      "alternative": "Tasks shift within roles: vendors no longer estimate the trucks themselves (p. 7), but the source speaks of vendors as firms and not of the work of their staff; reading a role change into it would be inference.",
+      "flags": []
+    },
+    "C4": {
+      "value": [
+        "Cross-functional or partner team",
+        "Data and system foundation"
+      ],
+      "confidence": "medium",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 4,
+          "quote": "interviews with the Coupang logistics managers",
+          "says": "Engineers drew on the knowledge of logistics managers to find features"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 6,
+          "quote": "After discussing with relevant departments, we agreed",
+          "says": "Departments agreed on the balance between over- and underprediction"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 4,
+          "quote": "incorporating them with the data on the number of trucks",
+          "says": "Inbound requests and logistics data were combined with actual truck counts to build training data"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 4,
+          "quote": "Integrated the trained model with the reservation system",
+          "says": "The model was connected to the existing reservation system"
+        }
+      ],
+      "rationale": "People from engineering, logistics and other departments shaped the model, and data were integrated and systems connected for the use case. The source describes interviews and consultation, not a formal standing team.",
+      "alternative": "Governance rules: the departments agreed to keep underprediction at 'an appropriate level' (p. 6), but this is a design target for the model, not a rule for its use. Dedicated AI unit: the authors write as Coupang Engineering, no AI unit is described.",
+      "flags": []
+    }
+  },
+  "profile": {
+    "data_basis_origin": {
+      "value": [
+        "own"
+      ],
+      "note": "About 800,000 training records from inbound requests of over two years, plus logistics data and actual truck counts. The delivery information in the requests is entered by vendors.",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 4,
+          "quote": "massive",
+          "says": "Uses the logistics data accumulated at Coupang"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 4,
+          "quote": "about 800,000 training data sets from the inbound request data",
+          "says": "Size and origin of training data"
+        }
+      ]
+    },
+    "genai": {
+      "value": [
+        "no"
+      ],
+      "note": "LightGBM (tree-based gradient boosting), hyperparameters by Bayesian optimization, deployed on SageMaker.",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 4,
+          "quote": "We decided to use the LightGBM algorithm",
+          "says": "Technique"
+        }
+      ]
+    },
+    "segment": {
+      "value": [
+        "E-commerce"
+      ],
+      "note": "Online retailer that buys products from vendors and stores them in its own fulfilment centres; the blog profile also names food delivery and streaming services.",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 8,
+          "quote": "build Coupang’s e-commerce, food delivery, streaming services and beyond",
+          "says": "Business fields"
+        }
+      ]
+    },
+    "country": {
+      "value": [
+        "not reported"
+      ],
+      "note": "The source does not name the market. It only says that the post is also available in Korean (p. 2).",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 2,
+          "quote": "This post is also available in Korean",
+          "says": "Only hint at the market"
+        }
+      ]
+    },
+    "trigger_type": {
+      "value": [
+        "volume or capacity pressure",
+        "cost or loss"
+      ],
+      "note": "The number of docks per hour is fixed while thousands of vendors deliver daily; over-reserved slots waste capacity, too few slots delay inbound.",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 3,
+          "quote": "The number of docks at each center that can be",
+          "says": "Dock capacity per hour is fixed"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 3,
+          "quote": "wasting our limited resource",
+          "says": "Over-reservation wastes capacity"
+        }
+      ]
+    },
+    "intended_outcome": {
+      "value": [
+        "cost and efficiency",
+        "availability and forecast quality"
+      ],
+      "note": "Project goal is efficient slot operations through fewer wasted slots and fewer inbound delays. Faster sale and delivery to customers is named as the wider aim (p. 2).",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 4,
+          "quote": "efficiency in our slot operations",
+          "says": "Stated project goal"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 3,
+          "quote": "The system aimed to reduce the number of wasted slots",
+          "says": "Aim of the system"
+        }
+      ]
+    },
+    "reported_impact": {
+      "value": [
+        "cost and efficiency",
+        "availability and forecast quality"
+      ],
+      "note": "Main KPI: overprediction 44.45% to 5.04%, underprediction 8.71% to 2.53%; delivery-date changes by vendors due to lack of slots -67.9% (all C, 2023-03-09). Lower expenses are claimed without a figure. No independent confirmation; period and measurement basis not stated.",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 7,
+          "quote": "underpredicts the number of trucks by 2.53% and overpredicts it",
+          "says": "Forecast errors after the model"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 7,
+          "quote": "delivery date due to a lack of slots has decreased",
+          "says": "Fewer delivery-date changes, -67.9%"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 7,
+          "quote": "unnecessary expenses and receive as many products as needed",
+          "says": "Claimed savings, not quantified"
+        }
+      ]
+    },
+    "main_challenge": {
+      "value": [
+        "accuracy and reliability"
+      ],
+      "note": "Trade-off between over- and underprediction; new product types and appliance centres need better prediction. Data alone was not enough: domain knowledge of logistics managers was needed.",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 6,
+          "quote": "There is a trade-off",
+          "says": "Errors in one direction fall only as errors in the other rise"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 4,
+          "quote": "we needed knowledge",
+          "says": "Domain experts were needed to interpret the data"
+        }
+      ]
+    },
+    "scale_outlook": {
+      "value": [
+        "Thousands of vendors deliver daily; number of centres and vendors using the model and start year not reported"
+      ],
+      "note": "State as of 2023-03-09. Next step: improve the model with derived features and more data for new product types and fulfilment centres that handle only home appliances.",
+      "evidence": [
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 3,
+          "quote": "Every day, thousands of vendors",
+          "says": "Size of the inbound process, not of the model's coverage"
+        },
+        {
+          "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+          "page": 7,
+          "quote": "we will continuously improve the model",
+          "says": "Announced next step"
+        }
+      ]
+    },
+    "customer_role": {
+      "value": [
+        "unchanged or no customer part"
+      ],
+      "note": "The application runs between the retailer and its vendors; end customers have no part in it.",
+      "evidence": []
+    },
+    "workforce_effect": {
+      "value": [
+        "not reported"
+      ],
+      "note": "No statement on jobs, hires or working time.",
+      "evidence": []
+    },
+    "direction_of_work_change": {
+      "value": [
+        "not reported"
+      ],
+      "note": "No statement on how the remaining work of staff changes.",
+      "evidence": []
+    }
+  },
+  "story": {
+    "before": "Thousands of vendors deliver to Coupang's fulfilment centres every day, where the number of docks per hour is fixed. Vendors estimated the number of trucks themselves and registered it in the reservation system (Yang & Cho 2023, p. 3, 7). Overprediction stood at 44.45% and underprediction at 8.71% (C); the first wastes docks, the second can delay the inbound process.",
+    "ai": "A LightGBM model built by Coupang engineers predicts the trucks (slots) needed for each delivery. When a vendor requests a slot, the reservation system calls the model and shows the vendor the number at once (p. 4, 6). The model is retrained monthly.",
+    "after": "The estimate moved from the vendors to Coupang's model within the existing reservation system. Engineers interviewed logistics managers and agreed with other departments how to balance the two error types (p. 4, 6). The source leaves open whether vendors can deviate from the number, how many centres are covered, and whether the work or roles of Coupang or vendor staff changed.",
+    "result": "The company reports overprediction of 5.04%, underprediction of 2.53% and 67.9% fewer delivery-date changes caused by missing slots (p. 7, C, March 2023). It also claims lower expenses, without a figure. No independent source confirms this."
+  },
+  "notable": [
+    "Control over an estimate moved across the company boundary: the retailer, not the supplier, now computes how much dock capacity a supplier needs.",
+    "The error balance of the model was negotiated between departments with the vendors' interests in mind (p. 6); vendors themselves are not reported to have been consulted.",
+    "Tacit knowledge of logistics managers was turned into model features (p. 4)."
+  ],
+  "questions": [
+    "U2: the source does not say whether the predicted number is binding for the vendor. 'Informs' and 'allocated' (both p. 6) point in different directions.",
+    "C1: the rules do not say whether changing one step in a supplier process is enough for network redesign or stays task level.",
+    "C2: the rules do not say whether a task taken over from vendors (another organization) counts as a role change.",
+    "The country is not stated in the source; it was left as not reported instead of being filled from prior knowledge."
+  ]
+}

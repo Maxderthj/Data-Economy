@@ -1,0 +1,195 @@
+{
+ "case_id": "04-bonprix",
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Predict"
+   ],
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "capable of making accurate size predictions"
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "only makes a recommendation if the forecast accuracy is"
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 2,
+     "quote": "the system determines the statistically most probable fit"
+    }
+   ],
+   "reason": "The model's output is an estimate of the customer's fitting size with a confidence level; section 6 names size as an example of an estimate. The recommendation shown is that estimate, not an option optimized among offers.",
+   "alternative": "Recommend and optimize: all sources call the output a 'size recommendation' and one size is chosen for display. Second because the rule lists size explicitly under predict."
+  },
+  "T2": {
+   "value": [
+    "In-house"
+   ],
+   "evidence": [
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 2,
+     "quote": "The feature was developed in-house by a team of"
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 3,
+     "quote": "was developed internally by a specialized team of programmers"
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "team of AI experts and programmers at bonprix"
+    }
+   ],
+   "reason": "All three sources say bonprix's own AI experts and programmers built it; no vendor or partner is named.",
+   "alternative": "None seriously arguable; Co-development would need a named partner."
+  },
+  "U1": {
+   "value": [
+    "Customers"
+   ],
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 1,
+     "quote": "recommends a suitable size to existing customers"
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "then appears automatically on the product page"
+    }
+   ],
+   "reason": "The shopper receives the size directly on the product page in web shop and app; no employee sits in between.",
+   "alternative": "None seriously arguable."
+  },
+  "U2": {
+   "value": [
+    "AI drafts or proposes, human decides"
+   ],
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 1,
+     "quote": "recommends a suitable size to existing customers"
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 2,
+     "quote": "A recommendation is only displayed on the product page"
+    }
+   ],
+   "reason": "The AI proposes a size; the customer still chooses and orders. The proposal concerns a decision (which size to order), so it is more than informing.",
+   "alternative": "AI acts without review: the size is computed and shown automatically and nobody at bonprix checks it. Second because the output only takes effect when the customer picks the size. No source states the customer's choice explicitly; it follows from the word recommendation."
+  },
+  "U3": {
+   "value": [
+    "Partial rollout"
+   ],
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "for all existing customers in October 2025"
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "aimed at existing customers in Germany who have already placed"
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 3,
+     "quote": "plans to extend Size Advice to other product ranges"
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 4,
+     "quote": "With online shops in 16 European countries"
+    }
+   ],
+   "reason": "State as of March 2026: after a test with 20 per cent of customers (May 2025) it is in regular use, but limited to Germany (of 16 shop countries), to women's outerwear, and to existing repeat customers with cookie consent. These are named limits on market, range and users (P1, P8).",
+   "alternative": "Live at scale: in regular use for all existing customers in Germany since October 2025, called a nationwide rollout. Second because three limits are named."
+  },
+  "U4": {
+   "value": [
+    "Hyper-personalization"
+   ],
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 3,
+     "quote": "strategic focus on data-driven personalisation"
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "further expanding personalised offers"
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 1,
+     "quote": "The system calculates personalized recommendations based on existing data"
+    }
+   ],
+   "reason": "The company names data-driven personalisation as the strategic aim; the size is computed for each customer from the customer's own purchase and return history. Fewer returns and customer satisfaction are intended outcomes, not a value logic.",
+   "alternative": "Hyper-personalization + Innovation: 'setting a new standard' and a new feature; but no new product, service or business model is claimed. Automation is weaker still, since no source names a task taken over from staff."
+  },
+  "C1": {
+   "value": [
+    "No direct work change"
+   ],
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "then appears automatically on the product page"
+    },
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 1,
+     "quote": "existing bonprix customers do not have to do anything"
+    },
+    {
+     "pdf": "Bonprix_2.pdf",
+     "page": 2,
+     "quote": "has introduced a new tool for determining sizes"
+    }
+   ],
+   "reason": "P9, C1 boundary: a feature added to an existing channel. The sources describe the process from data check to display (also in the infographic, Bonprix_2.pdf p. 1), no employee appears in it, and a size computed per customer is new. No source reports changed staff work around it.",
+   "alternative": "not reported: no source says explicitly that staff work stays the same or that nobody gave size advice before, and Bonprix_3.pdf p. 3 mentions that returns tie up personnel, in general terms only. A close second. Process level (customer interface) fails because no change in staff work around the feature is reported."
+  },
+  "C2": {
+   "value": [
+    "none reported"
+   ],
+   "evidence": [],
+   "reason": "No source mentions changed, new or redeployed roles; employees appear only as developers and spokespersons. Flag (n/a?) under P3.",
+   "alternative": "Tasks shift within roles: only by inference from fewer returns to handle; no source reports it."
+  },
+  "C4": {
+   "value": [
+    "Dedicated AI unit"
+   ],
+   "evidence": [
+    {
+     "pdf": "Bonprix_1.pdf",
+     "page": 2,
+     "quote": "Domain Lead AI & Data Science Services at bonprix"
+    },
+    {
+     "pdf": "Bonprix_3.pdf",
+     "page": 3,
+     "quote": "by a specialized team of programmers and artificial intelligence experts"
+    }
+   ],
+   "reason": "The feature was built by a specialized AI team, and the company has a domain AI & Data Science Services whose lead speaks for the project. The sources do not say that the unit was set up for this case.",
+   "alternative": "Dedicated AI unit + Cross-functional or partner team, if AI experts and programmers count as several functions; both are technical, so not ticked. Governance rules could be argued from the reliability threshold ('only issues a recommendation if the predictive accuracy is sufficiently high'), but that is a model property, not a reported company rule. Data and system foundation not ticked: the model uses existing data, no integration work is reported."
+  }
+ }
+}

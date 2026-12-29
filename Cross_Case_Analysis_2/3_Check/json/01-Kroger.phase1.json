@@ -1,0 +1,236 @@
+{
+ "case_id": "01-Kroger",
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Analyze and explain"
+   ],
+   "evidence": [
+    {
+     "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+     "page": 2,
+     "quote": "behavior so companies can make informed decisions around"
+    },
+    {
+     "pdf": "03_About Us - 84.51°.pdf",
+     "page": 1,
+     "quote": "We create results-driving shopper"
+    },
+    {
+     "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+     "page": 2,
+     "quote": "84.51° provides actionable insights to The Kroger Co."
+    }
+   ],
+   "reason": "The common output of the data science unit is insight on Kroger's own transaction data, for CPG clients and for Kroger. The sources also show predictive/prescriptive models and optimized audiences, none of them named as primary. Rule P4: the independent text on 84.51° (Marketing Dive, Nov 2021) names the granular view of customer behavior first. Flag: primary not stated.",
+   "alternative": "Recommend and optimize: the retail media half yields 'pre-optimized audiences' (02, p. 2) and personalized offers (04, p. 4); 05, p. 3 names predictive and prescriptive algorithms. Close second."
+  },
+  "T2": {
+   "value": [
+    "Acquired"
+   ],
+   "evidence": [
+    {
+     "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+     "page": 3,
+     "quote": "formed as part of its acquisition of Dunnhumby’s assets in 2015"
+    },
+    {
+     "pdf": "02_Kroger_s new private programmatic marke...-optimized audiences_ Marketing Dive.pdf",
+     "page": 2,
+     "quote": "formed as part of its acquisition of Dunnhumby’s assets in 2015"
+    }
+   ],
+   "reason": "The definition of 'Acquired' (the company bought the developer or its assets) matches the wording of both independent articles. The company pages are silent on the origin, so there is no conflict under P6.",
+   "alternative": "In-house: 84.51° is a wholly owned subsidiary (05, p. 2) and built the later products (retail media 2017, Collaborative Cloud, Private Marketplace) itself; Azure, Databricks and Snowflake are cloud platforms, which the rule counts as in-house. Co-development only if 'built with tech partners' (01, p. 1) were read as joint development."
+  },
+  "U1": {
+   "value": [
+    "Suppliers and partners"
+   ],
+   "evidence": [
+    {
+     "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+     "page": 2,
+     "quote": "pairing its own experts with client-side data scientists"
+    },
+    {
+     "pdf": "02_Kroger_s new private programmatic marke...-optimized audiences_ Marketing Dive.pdf",
+     "page": 2,
+     "quote": "first time clients can get self-service access to KPM’s targeting"
+    },
+    {
+     "pdf": "02_Kroger_s new private programmatic marke...-optimized audiences_ Marketing Dive.pdf",
+     "page": 4,
+     "quote": "More than 1,300 brands engaged with KPM’s portfolio last year"
+    }
+   ],
+   "reason": "CPG brands, their data scientists and agencies work with the data environments, audiences and metrics. The independent sources name them as the users. Flag: primary not stated (Kroger itself is also a client).",
+   "alternative": "Specialists and planners: 84.51° data scientists and Kroger business stakeholders use the pricing and promotion analyses (05, pp. 3-6)."
+  },
+  "U2": {
+   "value": [
+    "AI informs"
+   ],
+   "evidence": [
+    {
+     "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+     "page": 2,
+     "quote": "companies can make informed decisions around everything from marketing spending"
+    },
+    {
+     "pdf": "04_Our Solutions - 84.51°.pdf",
+     "page": 1,
+     "quote": "advanced analytics help brands decide where to invest and why",
+     "image_only": true
+    },
+    {
+     "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+     "page": 3,
+     "quote": "what products The Kroger Co. should advertise or display"
+    }
+   ],
+   "reason": "Clients and Kroger's business side receive insight and decide themselves. The degree of automation is not discussed as such in the sources; the wording fits delivery of insight.",
+   "alternative": "AI drafts or proposes, human decides: data scientists present scenarios to business stakeholders and give recommendations (05, pp. 5-6), but these come from people using the analysis; audience targeting in programmatic media could be read as a proposal that brands choose from (02, p. 2)."
+  },
+  "U3": {
+   "value": [
+    "Live at scale"
+   ],
+   "evidence": [
+    {
+     "pdf": "02_Kroger_s new private programmatic marke...-optimized audiences_ Marketing Dive.pdf",
+     "page": 4,
+     "quote": "More than 1,300 brands engaged with KPM’s portfolio last year"
+    },
+    {
+     "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+     "page": 7,
+     "quote": "Now we have thousands of workflows running each day"
+    },
+    {
+     "pdf": "03_About Us - 84.51°.pdf",
+     "page": 2,
+     "quote": "from over 62 million US households"
+    }
+   ],
+   "reason": "Regular use for years with no named limit. State as of the 84.51° and Databricks pages printed 14 Dec 2026; earlier states: unit 2015, retail media 2017, Private Marketplace and Collaborative Cloud launched autumn 2021.",
+   "alternative": "Partial rollout: only for single products at launch (alpha test of the Private Marketplace, display first and other channels later, 02, pp. 2-3), not for the main application."
+  },
+  "U4": {
+   "value": [
+    "Hyper-personalization",
+    "Innovation",
+    "Selling data"
+   ],
+   "evidence": [
+    {
+     "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+     "page": 2,
+     "quote": "as it tries to build a robust retail media business"
+    },
+    {
+     "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+     "page": 2,
+     "quote": "Clients can pick the Kroger transaction data they think"
+    },
+    {
+     "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+     "page": 2,
+     "quote": "personalized and valuable experiences for shoppers across the path"
+    },
+    {
+     "pdf": "04_Our Solutions - 84.51°.pdf",
+     "page": 4,
+     "quote": "personalized offers and messages along the path"
+    },
+    {
+     "pdf": "02_Kroger_s new private programmatic marke...-optimized audiences_ Marketing Dive.pdf",
+     "page": 1,
+     "quote": "latest bid to attract more spending from the packaged goods"
+    }
+   ],
+   "reason": "Selling data: retail media and data access sold to CPGs. Hyper-personalization: relevant experiences and offers for every shopper. Innovation: a retail media business and new data products built on the data. Selling data and Innovation rest on the same passages as C1.",
+   "alternative": "Without Innovation, if building the retail media business counts only as Selling data. Complementarity is possible for data scientists freed for analysis (05, p. 4), but that effect comes from the platform and templates, not from an AI."
+  },
+  "C1": {
+   "value": [
+    "Offering and business model"
+   ],
+   "evidence": [
+    {
+     "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+     "page": 3,
+     "quote": "Kroger Precision Marketing at 84.51°, which is focused on retail media"
+    },
+    {
+     "pdf": "02_Kroger_s new private programmatic marke...-optimized audiences_ Marketing Dive.pdf",
+     "page": 1,
+     "quote": "has operated its own offering in the space since 2017"
+    },
+    {
+     "pdf": "02_Kroger_s new private programmatic marke...-optimized audiences_ Marketing Dive.pdf",
+     "page": 1,
+     "quote": "platform that allows clients to use their demand-side platform"
+    }
+   ],
+   "reason": "The sources present retail media and the data cloud as offerings sold to CPGs, a revenue stream beside grocery retail. Highest level evidenced. P9 fits: sold to third parties.",
+   "alternative": "Network redesign: work with suppliers changes through shared data environments and self-service (01, pp. 2-3; 02, p. 2). Internal integration for the unified templates of three data science teams (05, pp. 3-5). Both are lower levels."
+  },
+  "C2": {
+   "value": [
+    "none reported"
+   ],
+   "evidence": [
+    {
+     "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+     "page": 4,
+     "quote": "data scientists could spend more time on data science"
+    }
+   ],
+   "reason": "The only reported shift concerns 84.51°'s own data scientists (less support of legacy systems, more data science). It comes from the cloud platform and templates, not from an AI that takes over work the team did for the business, so section 5 excludes it and sends it to C4. Changes in CPG marketing structures (02, p. 4) concern other companies and are not tied to 84.51°.",
+   "alternative": "Tasks shift within roles: defensible if the data scientists count as the staff who do the case's business work (05, pp. 3-4: time moves from maintaining systems to analysis; 01, p. 2: 84.51° experts guide client-side data scientists)."
+  },
+  "C4": {
+   "value": [
+    "Dedicated AI unit",
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "evidence": [
+    {
+     "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+     "page": 1,
+     "quote": "Kroger’s data and analytics unit 84.51°"
+    },
+    {
+     "pdf": "03_About Us - 84.51°.pdf",
+     "page": 1,
+     "quote": "We are a retail data science"
+    },
+    {
+     "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+     "page": 4,
+     "quote": "84.51° gathered a cross-functional team to rethink everything from the ground up"
+    },
+    {
+     "pdf": "01_Kroger unveils collaborative cloud plat...retail_s new mandates _ Marketing Dive.pdf",
+     "page": 2,
+     "quote": "pairing its own experts with client-side data scientists"
+    },
+    {
+     "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+     "page": 4,
+     "quote": "created templates, processes and automation in Databricks to simplify sharing"
+    },
+    {
+     "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+     "page": 3,
+     "quote": "This fragmented approach often meant that reports, curated data"
+    }
+   ],
+   "reason": "84.51° is the dedicated unit; a cross-functional team and mixed teams with client data scientists are reported; fragmented legacy systems were consolidated on one cloud platform with shared templates.",
+   "alternative": "Plus Training and enablement (faster onboarding, developing data scientists across projects, guidance to clients), but no training to work with the AI is described. Governance rules not coded: anonymized household ID and deal ID are standard safeguards."
+  }
+ }
+}

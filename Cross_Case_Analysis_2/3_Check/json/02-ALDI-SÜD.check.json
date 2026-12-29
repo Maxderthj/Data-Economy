@@ -1,0 +1,340 @@
+{
+ "case_id": "02-ALDI-SÜD",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Recommend and optimize"
+   ],
+   "own_phase1": [
+    "Recommend and optimize"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Recommend and optimize"
+   ],
+   "reason": "All three quotes stand in context and concern the core components. The models compute order quantity, allocation, reallocation and markdown themselves; the LightGBM demand forecast is an input. Section 6 assigns this to recommend and optimize.",
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 2,
+     "quote": "optimizes the decision on stock order quantities"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 7,
+     "quote": "prediction and determines markdowns through"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "In-house"
+   ],
+   "own_phase1": [
+    "In-house"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "In-house"
+   ],
+   "reason": "Direct statement for all components and software modules; the external developers and vendors mentioned were tried or examined earlier and not used for the solution.",
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 12,
+     "quote": "in-house and rapidly deployed"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Front-line staff"
+   ],
+   "own_phase1": [
+    "Specialists and planners"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Front-line staff"
+   ],
+   "reason": "My phase 1 value was Specialists and planners; I change my mind. The sources name no primary user, so rule P4 decides, and I had set its flag without applying it: with no independent source, the answer named first in the company source counts. The webinar page lists stores before national buying, and the article's abstract names 40,000 store employees. The only people described as handling outputs are also front-line: warehouse operators adjust SAM, stores receive the DAVE markdowns, ANA is assigned to region and store. What speaks for planners is the MIP (orders are placed by NB&S, p. 3) and the assignment of DAVE to PM NBPC in Figure 3 (p. 5), but no planner is described as working with the tools. The coder should cite P4 and the webinar page as the basis: the quote on p. 2 shows who is affected, not who uses the output. The value depends on a tie-break rule, so it is a good candidate for the human sample.",
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2024-Inventory-Control.pdf",
+     "page": 1,
+     "quote": "satisfaction of all stakeholders involved (stores, national buying"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 7,
+     "quote": "adjustments by warehouse operators"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "centrally prescribed markdowns through DAVE"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 5,
+     "quote": "Region/Store",
+     "image_only": true
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI acts, human supervises or overrides"
+   ],
+   "own_phase1": [
+    "AI acts, human supervises or overrides"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "AI acts, human supervises or overrides"
+   ],
+   "reason": "The quotes carry the value for DAVE (prescribed), ANA (users exclude stores or fix quotas) and SAM (manual adjustment). For the MIP the sources are silent on a review step, as the coder says. No source describes a release of single proposals, so 'AI drafts or proposes' has no passage behind it.",
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "centrally prescribed markdowns through DAVE"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 7,
+     "quote": "exclude certain stores from the reallocation process"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 8,
+     "quote": "DAVE has automated these tasks"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Live at scale"
+   ],
+   "own_phase1": [
+    "Live at scale"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Live at scale"
+   ],
+   "reason": "Figure 1 checked as an image: every component ends in 'Operational'; DAVE SDP is in testing until about mid-2024. The coder's reading that MIP and SAM become operational only about mid-2023, against 2022 in the text, is correct. The article speaks of 'this writing in 2024', so 2024 describes the state better than the coder's 'January 2025' (publication date).",
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 4,
+     "quote": "approximately 100 stores prior to full deployment"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 11,
+     "quote": "a trend that has continued as of this writing in"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "own_phase1": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "reason": "Complementarity is a stated objective (central data-driven control combined with more responsibility for store staff). Automation is right, but the sources name it as an effect (p. 8), while the goal on p. 3 is a business target (lower personnel cost). Under rule P2 this value needs the flag 'U4 inferred', which the coder did not set. Innovation is rightly left out.",
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "combined with enhanced responsibility among store employees"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 8,
+     "quote": "DAVE has automated these tasks"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "reducing personnel costs related to stock keeping"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Process level"
+   ],
+   "own_phase1": [
+    "Process level"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Process level"
+   ],
+   "reason": "Decisions centralized, order logic redesigned and life cycle standardized; both sources report it as having happened. No supplier process is redesigned and no new offering is reported, so process level is the highest level evidenced.",
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 2,
+     "quote": "shift from decentralized to centralized approaches"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 5,
+     "quote": "significantly transformed its national order quantity determination process"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2024-Inventory-Control.pdf",
+     "page": 1,
+     "quote": "strategic shift from decentralized to centralized inventory control"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "Tasks shift within roles"
+   ],
+   "own_phase1": [
+    "Tasks shift within roles"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Tasks shift within roles"
+   ],
+   "reason": "The passages on p. 10 and p. 3 report changed tasks in an unchanged job. One statement in the rationale goes too far: the sources do not say that the work of store staff changes most, they only describe store staff in most detail. New roles: the biographies on p. 15 do not call any role new, so not ticking it is right.",
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 10,
+     "quote": "reducing labor-intensive tasks such as stacking and counting"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 10,
+     "quote": "enabling personnel to focus more on improving store presentation"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "additional budget for local markdowns on small leftover stock"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Data and system foundation",
+    "Changed performance criteria and incentives"
+   ],
+   "own_phase1": [
+    "Data and system foundation",
+    "Changed performance criteria and incentives"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Data and system foundation",
+    "Changed performance criteria and incentives"
+   ],
+   "reason": "Both values rest on direct statements. Governance rules is the only open point: DAVE caps the number of markdowns per period to prevent excessive discounting and enforces a 35% minimum by corporate policy (p. 7). I read these as business constraints inside the optimization model, not as rules for the use of AI, and agree with the coder. The project should treat such built-in limits the same way in all pricing and ordering cases ('agreed limits' in section 6). A cross-functional team is not described, only stakeholders and an author group from several functions.",
+   "evidence": [
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "established an advanced database to implement a comprehensive and integrated"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "defined loss targets to improve cooperation between NB&S and store"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 3,
+     "quote": "KPI dashboard to support effective decision"
+    },
+    {
+     "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+     "page": 7,
+     "quote": "DAVE also limits the number of markdowns per period"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "other_applications",
+   "problem": "The store budget model (component 6) is listed as a further application, yet its effects (local markdown budget) serve as evidence for C2, U4 and direction_of_work_change. Section 5 lets only change of the main application count, so the file contradicts itself.",
+   "correction": "Move the budget model into main_application: it takes over the markdown decision where DAVE stops and is part of the same inventory control. Only Market-Whispering stays a further application. No code changes; C2 would hold without the budget too (stacking, counting, p. 10).",
+   "evidence": {
+    "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+    "page": 8,
+    "quote": "DAVE cannot determine centralized markdowns after week 6"
+   }
+  },
+  {
+   "field": "reported_impact",
+   "problem": "The note says the total equals the sum of the component values in Table 1. This holds only for losses (0.9 + 6.8 + 20.5 + 0.9 = 29.1). For working hours the components add up to 974-1,462 thousand per year, but the table gives a total of 770-1,150 thousand. The source does not explain the gap.",
+   "correction": "Limit the statement to losses and note that the hours do not add up.",
+   "evidence": {
+    "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+    "page": 9,
+    "quote": "Average savings in working hours"
+   }
+  },
+  {
+   "field": "scale_outlook",
+   "problem": "'DAVE SDP since 2023' reads as in full use since 2023. In 2023 it was introduced in a field test; Figure 1 shows testing until about mid-2024 and operation after that, as the coder writes under U3.",
+   "correction": "DAVE SDP tested from July 2023, operational from about mid-2024.",
+   "evidence": {
+    "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+    "page": 9,
+    "quote": "From July 2023 to October 2023, 109 stores"
+   }
+  },
+  {
+   "field": "direction_of_work_change",
+   "problem": "The quote from p. 3 ('delegate more responsibility to store employees') belongs to a sentence on the need before the project, not to a reported change; section 5 counts only reported change. The value itself is defensible for store staff.",
+   "correction": "Cite the reported delegation on p. 10 instead. Second reading worth noting: 'in several directions', because the regular markdowns moved to central control.",
+   "evidence": {
+    "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+    "page": 10,
+    "quote": "The delegation of responsibilities has reduced the workload and stress"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "Centralization and delegation happen together: [...] stores get decision rights and a budget exactly where the data are too poor for the model (after week 6 of the life cycle, p. 8).",
+   "problem": "The time limit is wrong as a general statement. In Figure 3 (p. 5) stores mark down small leftover quantities from day 3 and again from day 28, so before and alongside the weekly DAVE price changes, which start on day 14. After week 6 only the central markdowns by DAVE end.",
+   "correction": "Stores decide on small leftover quantities from day 3 on; after week 6 DAVE sets no more central markdowns and the local budget carries the clearance."
+  },
+  {
+   "text": "Buying and store operations share loss targets (p. 3).",
+   "problem": "The source says that loss targets were defined to improve cooperation between NB&S and store operations. It does not say that both sides share the same targets. The same wording ('shared by') is in the C4 evidence.",
+   "correction": "Loss targets were defined to improve cooperation between national buying and store operations (p. 3)."
+  },
+  {
+   "text": "Open: what changed for buyers and regional managers [...]",
+   "problem": "Partly reported. Figure 3 leaves regional markdowns on small leftover quantities and reallocations from week two with the region, and central markdowns on very low-performing products until day 10 with NB&S. For buyers, the way order quantities are determined was transformed (p. 5).",
+   "correction": "Open is how the daily work of buyers and regional managers changed; which decisions they hold in the life cycle is shown in Figure 3."
+  }
+ ],
+ "missed": [
+  "p. 5, Figure 3 (image only): decision rights along the 56-day life cycle are split across four levels: stores (local markdowns from day 3), NB&S (low performers until day 10), PM NBPC (DAVE from day 14) and regions (regional markdowns from day 14, reallocations from week two). The coder uses it only for ANA and DAVE; it is the most precise evidence for C1 in the folder and shows a new division of decisions, not plain centralization.",
+  "p. 11: 'reduced inventory and staffing needs for special buys have kept personnel costs significantly lower'. Direct support for workforce_effect, not cited.",
+  "p. 10: delegation reduced workload and stress and freed time 'for tasks such as staff training'. Belongs to C2; it is not training for the AI and does not support 'Training and enablement'.",
+  "p. 8: involving store employees in markdown decisions is said to strengthen commitment, responsibility and ownership. The company's reason for keeping people in the process; relevant for U4 complementarity.",
+  "p. 5: the turnover KPI derived from the MIP 'aids management and store employees in planning future inventory allocations'. The only passage that names users of an MIP output, and it names both groups (U1).",
+  "p. 9 and Figure 7 (p. 11): in the controlled field test the profit advantage of DAVE SDP was 78,808 euros across 109 stores; the profit decline differed by 0.16 percentage points (-27.75% against -27.91%). This is the only field test the article reports in detail. It measures profit, so it cannot be set directly against the 29-30% lower losses, but it shows a small effect for this component.",
+  "p. 2 against pp. 8 and 12: the abstract speaks of annual savings of 'several million euros', the text of annual profit increases in the (higher) double-digit million range. The article does not explain the relation; the profile gives only the higher figure."
+ ]
+}

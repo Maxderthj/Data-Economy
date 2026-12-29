@@ -1,0 +1,211 @@
+{
+ "case_id": "03-REWE",
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Act physically"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 6,
+     "quote": "Das Gerät startet automatisch das richtige Backprogramm"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "startete der Ofen keinen Backvorgang"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 2,
+     "quote": "gesteuert mithilfe künstlicher Intelligenz (KI)"
+    }
+   ],
+   "reason": "The camera recognizes the loaded tray, but the output is control of hardware: the AI starts the right programme, blocks wrong loads and keeps baking times. The rules name ovens as an example of this value; recognition alone would only count without control.",
+   "alternative": "Recognize (camera checks the tray loading), rejected because control of the oven follows directly from it."
+  },
+  "T2": {
+   "value": [
+    "Vendor product"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 2,
+     "quote": "stellte uns ein durch KI gestütztes Backprogramm vor"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 2,
+     "quote": "zunächst einige Öfen mit der Precitaste-Software nachgerüstet"
+    }
+   ],
+   "reason": "Precitaste approached REWE with an existing AI baking programme; ovens were retrofitted with that software, later combined with Convotherm ovens from Welbilt. The source describes tests, training on REWE's top sellers and central data storage at REWE, but no joint development of the software.",
+   "alternative": "Co-development (AI trained on REWE products to REWE's defined appearance, partners 'ins Boot'); no passage calls the software jointly built."
+  },
+  "U1": {
+   "value": [
+    "Front-line staff"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 2,
+     "quote": "So können auch ungeübte Mitarbeiter den Ladenbackofen bedienen"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 6,
+     "quote": "Der Mitarbeiter muss kein Programm mehr auswählen"
+    }
+   ],
+   "reason": "Store employees load the ovens and receive the signals and the block when a tray is loaded wrongly. Field staff only view the data as a secondary use.",
+   "alternative": "No direct user (AI drives the oven directly), rejected because the employee loads, corrects and can operate the oven manually."
+  },
+  "U2": {
+   "value": [
+    "AI acts, human supervises or overrides"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 5,
+     "quote": "hat der Mitarbeiter vor Ort die Möglichkeit, den Ofen manuell"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 6,
+     "quote": "Der Backofen erkennt selbstständig falsche Bestückung"
+    }
+   ],
+   "reason": "The AI picks and starts the programme and stops wrong loads on its own; the employee can switch to manual operation if the result does not fit.",
+   "alternative": "AI acts without review (no one checks the programme choice in normal operation), but the manual override is explicitly reported."
+  },
+  "U3": {
+   "value": [
+    "Partial rollout"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "etwa 1.800 Backkammern in rund 650 Märkten angeschlossen"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 4,
+     "quote": "Mindestens 90 Prozent der Rewe-Backöfen"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "Seit Ende 2020 wird in allen Umbauten"
+    }
+   ],
+   "reason": "State as of 10 October 2024: about 650 stores connected, about 700 expected by year end, introduced with refits and expansion equipment; the target of at least 90 percent of ovens lies in 2028. So the rollout is still limited to part of the stores.",
+   "alternative": "Live at scale (650 stores in regular use for years), rejected because a named limit and an open rollout target exist."
+  },
+  "U4": {
+   "value": [
+    "Automation"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 1,
+     "quote": "übernimmt an den Ladenbacköfen das Kommando"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 6,
+     "quote": "Der Mitarbeiter muss kein Programm mehr auswählen"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 2,
+     "quote": "Es geht um Effizienz sowohl bei den Prozessen"
+    }
+   ],
+   "reason": "The stated goals are business targets (process efficiency, use of goods, constant quality, differentiation from discounters). By rule P2 the logic follows what the AI does: it takes over programme choice, load check and timing. Flag: U4 inferred.",
+   "alternative": "Automation plus Complementarity of people and AI ('Assistiertes Backen', untrained staff can operate the oven); weak, because the AI replaces the staff's judgment and the source names no division of strengths."
+  },
+  "C1": {
+   "value": [
+    "Process level"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "die Qualität hat im Endeffekt der Mitarbeiter vor Ort bestimmt"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 2,
+     "quote": "technisch zentral vernetzt, gesteuert mithilfe künstlicher"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 5,
+     "quote": "dann funktioniert die zentrale Steuerung der Backkammern"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 6,
+     "quote": "Gleichbleibende Produktqualität, und das unabhängig von den regionalen Vorlieben"
+    }
+   ],
+   "reason": "The decision on how products are baked moves from the individual employee to a centrally networked, AI-controlled system with uniform specifications across the connected stores; the sequence changes too, since baking only starts after the load passes the check. This is decision logic centralized and standardized across stores.",
+   "alternative": "Task level (programme choice and preheating dropped inside an otherwise unchanged baking process)."
+  },
+  "C2": {
+   "value": [
+    "Tasks shift within roles"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 6,
+     "quote": "Der Mitarbeiter muss kein Programm mehr auswählen"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "erst wenn die Nachbesserung den Vorgaben entsprach, konnte es losgehen"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "hat der Außendienst der Rewe einen Zugang"
+    }
+   ],
+   "reason": "Same store job, different tasks: staff no longer choose programmes, need no prior knowledge, react to the oven's signal and correct rejected trays. Field staff can now view the data of their stores. No new role and no redeployment is reported. Work of store staff changes most.",
+   "alternative": "none reported, if the dropped programme choice is read as mere simplification without a role change."
+  },
+  "C4": {
+   "value": [
+    "Data and system foundation"
+   ],
+   "evidence": [
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "Die Daten werden zentral bei der Rewe digital in Köln"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 5,
+     "quote": "Die Netzwerkanbindung muss funktionieren"
+    },
+    {
+     "pdf": "03-REWE_Klopsch-2024.pdf",
+     "page": 3,
+     "quote": "Etwa 300 Backvorgänge waren nötig – pro Produkt"
+    }
+   ],
+   "reason": "Ovens were networked, baking data are stored and managed centrally at Rewe digital in Cologne, a cloud gives field staff access, and training data were collected per product. No AI training for staff, no KPI change and no dedicated AI unit are reported. The blurred camera image is a standard privacy safeguard (profile).",
+   "alternative": "Data and system foundation plus Cross-functional or partner team (Precitaste, Welbilt/Convotherm and Debag tested with REWE; one project owner links departments and sales organizations); not coded because the source describes supplier relations and one responsible person, not a team."
+  }
+ }
+}

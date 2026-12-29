@@ -1,0 +1,327 @@
+{
+ "case_id": "03-Zalando",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Act physically"
+   ],
+   "own_phase1": [
+    "Act physically"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Act physically"
+   ],
+   "reason": "Same value in both codings. The first quote (Zalando SE p. 2) carries it alone: the AI controls hardware that picks, scans and inducts items. The second quote (p. 3) describes only the Shoebox Picker, which the coder lists as another application; it supports the value but is not needed. Recognize is ruled out because the recognition controls the grip.",
+   "evidence": [
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 2,
+     "quote": "item-level picking, scanning, and seamless induction into automated pocket sorters"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "Vendor product"
+   ],
+   "own_phase1": [
+    "Vendor product"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Vendor product"
+   ],
+   "reason": "Same value. Both quotes exist and carry it; no passage says that Zalando built the technology jointly, and the stake is a minority one. One argument in the rationale (and in my phase 1) is weaker than stated: Rogerson p. 1 says 'across existing deployments', not that these are at other companies. The better support for a vendor with several customers is Rogerson p. 2. That sentence ('developing tailored options') is also the best passage for co-development, but it is general and names no joint build with Zalando.",
+   "evidence": [
+    {
+     "pdf": "03-Zalando_Rogerson-2025.pdf",
+     "page": 1,
+     "quote": "Zalando has selected Polish firm Nomagic"
+    },
+    {
+     "pdf": "03-Zalando_Rogerson-2025.pdf",
+     "page": 2,
+     "quote": "closely with customers, developing tailored"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "No direct user"
+   ],
+   "own_phase1": [
+    "No direct user"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "No direct user"
+   ],
+   "reason": "Same value. The item goes from the robot into another machine, which is the definition of no direct user. The passages on staff ('supporting employees with daily tasks', 'works with our people') state a purpose and name nobody who operates the robot or receives its output. Medium confidence is right, because the sources are silent on who feeds the robot or handles failed picks.",
+   "evidence": [
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 2,
+     "quote": "seamless induction into automated pocket sorters"
+    },
+    {
+     "pdf": "03-Zalando_Rogerson-2025.pdf",
+     "page": 1,
+     "quote": "supporting employees with daily tasks"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI acts without review"
+   ],
+   "own_phase1": [
+    "AI acts without review"
+   ],
+   "verdict": "evidence weak",
+   "recommended": [
+    "AI acts without review"
+   ],
+   "reason": "The value is right under the rule for AI that sorts or routes items, but the two quotes do not carry it well. 'automatically adjusting its grip type ...' (Zalando SE p. 3) describes only the Shoebox Picker, which the coder lists as another application and whose use is not reported. 'delegating simple processes ...' shows a handover, not the absence of a check. Better: Zalando SE p. 2, where the robots of the main application adjust their grip in real time and induct straight into the sorter. The stronger second reading is 'not reported' (no source says whether anyone monitors the robots), not 'human supervises', which no passage supports. The P7 flag is missing: the FashionUnited passage also carries U4 and C1.",
+   "evidence": [
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 2,
+     "quote": "their grip in real-time"
+    },
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 2,
+     "quote": "seamless induction into automated pocket sorters"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Partial rollout"
+   ],
+   "own_phase1": [
+    "Partial rollout"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Partial rollout"
+   ],
+   "reason": "Same value. Pilot finished, scaling decided, first units in use at three named sites, further sites announced. The sources name the ten units and the three sites in separate passages; that exactly these ten units stand at these three sites is a plausible inference, not a statement. It does not affect the value.",
+   "evidence": [
+    {
+     "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+     "page": 4,
+     "quote": "The first units are already in use in Germany"
+    },
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 2,
+     "quote": "the first ten units, we have decided to scale"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "own_phase1": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "reason": "Same values. U4 codes named goals, and Zalando names both: delegating simple processes to robots, and automation that works with its people and makes their work easier. The complementarity claim stays a PR statement without a described division of work, as the coder says. Innovation is rightly left out. The P7 flag should name U2 as well as C1.",
+   "evidence": [
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 2,
+     "quote": "automation that works with our people, not alongside them"
+    },
+    {
+     "pdf": "03-Zalando_Rogerson-2025.pdf",
+     "page": 2,
+     "quote": "both to make the work of employees"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Task level"
+   ],
+   "own_phase1": [
+    "Task level"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Task level"
+   ],
+   "reason": "Same value, with limited certainty. The FashionUnited quote carries it: 'delegating' is said after the first ten units were deployed and means that steps pass from people to robots, so the sources are not silent and 'not reported' is the weaker reading. The Rogerson quote (p. 1) states only the purpose of the purchase and does not prove change on its own. Process level fails: 'streamlined, automated process' is the vendor's phrase about shoeboxes and names no new sequence or decision logic. The P7 flag should name U2 as well as U4.",
+   "evidence": [
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 2,
+     "quote": "simple processes to AI-powered robots, we achieve the operational excellence"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "none reported"
+   ],
+   "own_phase1": [
+    "none reported"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "none reported"
+   ],
+   "reason": "Same value. No source names a role, a changed set of tasks, a move, retraining or a new job; 'supporting employees' growth' stays empty. There is a tension with C1: the same delegation counts there as a transfer of tasks from people to robots, but not here as 'tasks shift within roles'. The strict reading holds, because the definition needs the same job with different tasks and the sources never say what staff now do. The group should treat this situation the same way in all robot cases.",
+   "evidence": [
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 2,
+     "quote": "simple processes to AI-powered robots, we achieve the operational excellence"
+    },
+    {
+     "pdf": "03-Zalando_Rogerson-2025.pdf",
+     "page": 1,
+     "quote": "supporting employees with daily tasks"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Cross-functional or partner team"
+   ],
+   "own_phase1": [
+    "Cross-functional or partner team"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Cross-functional or partner team"
+   ],
+   "reason": "Same value. The passage meets the definition (people from several functions and from the partner work on the use case), but it is one courteous sentence by the vendor's CEO. The coder's quote starts after the decisive words; the anchor should contain the team and the collaboration. Nothing on training, governance, data work or KPIs was overlooked.",
+   "evidence": [
+    {
+     "pdf": "03-Zalando_FashionUnited-2026.pdf",
+     "page": 6,
+     "quote": "Zalando has a great team we collaborate with, both on"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "main_application / other_applications",
+   "problem": "Inconsistent treatment of the Shoebox Picker. It is listed as another application, yet 'technology limitation' (trigger), 'accuracy and reliability' (main challenge) and the first U2 quote rest only on it.",
+   "correction": "Decide once. Recommended: treat it as a new variant within the main application, because the title 'picking and induction robots (Nomagic)' covers it and the release presents it as part of the same expansion; then the profile values can stay with a note. If it remains another application, trigger is only 'volume or capacity pressure' and main challenge is 'none reported'.",
+   "evidence": {
+    "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+    "page": 2,
+    "quote": "also introduces a world-first solution to one of the industry"
+   }
+  },
+  {
+   "field": "trigger_type",
+   "problem": "The evidence note 'Limit of earlier robots' is wrong. The source speaks of standard robotic arms in fashion logistics in general; it does not say that Zalando used such robots before.",
+   "correction": "Write: 'Standard robotic arms in the industry often lose the lids of shoeboxes'.",
+   "evidence": {
+    "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+    "page": 3,
+    "quote": "most challenging items to automate in fashion logistics; their loose"
+   }
+  },
+  {
+   "field": "scale_outlook",
+   "problem": "'First units live by 2025' is stated as a fact, but the only source is an announcement of 3 November 2025 ('will be live'). The link between about ten units and the three sites is also inferred.",
+   "correction": "Write: 'first ten units deployed and first units in use at Lahr, Moenchengladbach and Verona as of March 2026; pilot completed before November 2025; nine robots announced for 2025; start date not stated'.",
+   "evidence": {
+    "pdf": "03-Zalando_Rogerson-2025.pdf",
+    "page": 2,
+    "quote": "A total of nine robots will be live in 2025"
+   }
+  },
+  {
+   "field": "reported_impact",
+   "problem": "The choice of 100,000 picks per day follows the rules only because Rogerson is judged not independent. If Rogerson were counted as independent, P6 would make effects follow that source (10 000). Neither source says how many robots the figure covers; only Rogerson calls it an average.",
+   "correction": "Keep the value 'cost and efficiency', but mark the KPI as unresolved, give both figures side by side and do not use 100,000 in the cross-case comparison without a further source.",
+   "evidence": {
+    "pdf": "03-Zalando_Rogerson-2025.pdf",
+    "page": 2,
+    "quote": "achieved an average of 10 000 picks per day"
+   }
+  },
+  {
+   "field": "data_basis_origin",
+   "problem": "Possibly incomplete (judgment call, not a clear error): both 2025 and 2026 texts say that the robots learn continuously from the changing inventory, which is Zalando's in this case. Also, the quoted anchor on p. 4 is hidden behind the cookie banner, so a human checker cannot see it on the page.",
+   "correction": "Keep 'partner', consider adding 'own', and use the visible anchor given here.",
+   "evidence": {
+    "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+    "page": 4,
+    "quote": "learn from a massive scale of real operational data"
+   }
+  },
+  {
+   "field": "sources: Rogerson (2025)",
+   "problem": "The note 'repeats Co and V' is an inference: the article has a named journalist as author, cites no press release, and no such release is in the folder. The content does support the judgment, because every statement on the case comes from Zalando or Nomagic without the author's own assessment.",
+   "correction": "Keep type TP and not independent, but word the note as 'content consists of Co and V statements; underlying release not in the folder' and treat such newsdesk items the same way in all cases.",
+   "evidence": {
+    "pdf": "03-Zalando_Rogerson-2025.pdf",
+    "page": 1,
+    "quote": "Steve Rogerson"
+   }
+  },
+  {
+   "field": "quotes in trigger_type, reported_impact, main_challenge",
+   "problem": "Three anchors have 11 words; the limit is 10 (all three are verbatim on the stated page): 'their loose lids ...', 'successful pilot project ...', 'one of the most challenging items ...'.",
+   "correction": "Shorten each by one word, for example as given here.",
+   "evidence": {
+    "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+    "page": 4,
+    "quote": "pilot project that achieved a staggering 100,000 picks per day"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "standard robotic arms failed on shoeboxes because lids detach",
+   "problem": "Overstated and misplaced. The source says that lids 'often' detach with standard robotic arms, as a general statement on fashion logistics; as part of 'before' it reads as if Zalando's own earlier robots had failed.",
+   "correction": "'In fashion logistics in general, shoeboxes were hard to automate because lids often detach with standard robotic arms.'"
+  },
+  {
+   "text": "After a pilot, about ten units run in Lahr, Moenchengladbach and Verona",
+   "problem": "Joins two separate statements into one fact. The release says that the first ten units were deployed and that the first units are in use at these three sites.",
+   "correction": "'The first ten units have been deployed; first units are in use in Lahr, Moenchengladbach and Verona.'"
+  },
+  {
+   "text": "Zalando says it delegates simple processes to the robots (Zalando SE 2026, p. 2). A Zalando team in project management and in the warehouses works with the vendor (p. 3).",
+   "problem": "Two points. Both passages, and 'first ten units' (p. 2), are hidden behind the cookie banner on these pages and cannot be seen by a human checker. The second sentence is a statement by the vendor's CEO but is told as a fact.",
+   "correction": "Cite FashionUnited 2026, p. 2 (delegation, first ten units) and p. 6 (team), and write 'According to Nomagic's CEO, a Zalando team ...'."
+  },
+  {
+   "text": "The sources leave open what warehouse staff now do, who handles failed picks, whether staff were trained or moved, and what happens to jobs.",
+   "problem": "Correct, but the story omits what the sources do say about employees: the robots are to support them with daily tasks, make their work easier and support their growth. This is the basis of the complementarity code in U4.",
+   "correction": "Add one sentence with these stated aims, marked as company claims without described change (Rogerson 2025, pp. 1-2; FashionUnited 2026, p. 2)."
+  },
+  {
+   "text": "Zalando claims 'measurable value', accuracy and fast turnaround without a baseline or cost figure.",
+   "problem": "No source given; the claims come from two different texts.",
+   "correction": "Add: 'measurable value' (Rogerson 2025, p. 2); accuracy and fast turnaround (Zalando SE 2026, p. 2)."
+  },
+  {
+   "text": "The release puts employees in the headline ('customer & employee experience')",
+   "problem": "In 'notable': this is a section heading, not the headline. The headline is 'Zalando to install up to 50 AI-powered Nomagic robots in its European fulfilment centres'.",
+   "correction": "'puts employees in a section heading'."
+  }
+ ],
+ "missed": [
+  "Rogerson p. 2: 'we are continuously developing and testing the automation of' work processes in logistics. Zalando describes the case as part of an ongoing routine of testing and scaling automation. This is general and gives no C4 value, but it belongs in the notes as context for the staged rollout.",
+  "Rogerson p. 2: 'scale automation quickly while maintaining the' high service levels. Speed of scaling is a stated reason for using a vendor; it is missing from the story and the notes.",
+  "FashionUnited p. 6: 'openness to implement the latest automation technology like the'. The vendor names trust and openness on Zalando's side as a condition of the cooperation. This is no listed enabler, but it is the only hint at organizational readiness."
+ ]
+}

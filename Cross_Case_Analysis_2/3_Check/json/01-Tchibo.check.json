@@ -1,0 +1,356 @@
+{
+ "case_id": "01-Tchibo",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Analyze and explain"
+   ],
+   "own_phase1": [
+    "Analyze and explain"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Analyze and explain"
+   ],
+   "reason": "All three quotes exist, concern platform agents and show analysis of own data or store reviews, partly via chat. The strongest anchor for the main output is 'A core focus of the partnership', which the coder paraphrases but does not quote. It is 'a' core focus, so the flag 'primary not stated' is acceptable.",
+   "evidence": [
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 4,
+     "quote": "A core focus of the partnership is the development of"
+    },
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 4,
+     "quote": "query and evaluate complex data"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "Co-development"
+   ],
+   "own_phase1": [
+    "Co-development"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Co-development"
+   ],
+   "reason": "The passages carry the value: a named partner and Tchibo's platform lead both describe a joint build. 'Selbst zu bauen' answers 'nichts auf dem Markt', so it contrasts with buying. The conflict is flagged; P6 gives the same result, because without a company document the partner stands before the trade press. That is the rule to cite.",
+   "evidence": [
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 4,
+     "quote": "In close collaboration with Tchibo, an expert team from codecentric"
+    },
+    {
+     "pdf": "02_Tchibo investiert in KI-Agenten.pdf",
+     "page": 2,
+     "quote": "Es gibt nichts auf dem Markt, was unseren Anforderungen entsprochen"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Specialists and planners"
+   ],
+   "own_phase1": [
+    "Specialists and planners"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Specialists and planners"
+   ],
+   "reason": "The uses listed on p. 5 (e-commerce KPIs, product lines, conversion, campaigns, replenishment) are planning, buying and marketing work. The field sales force uses one agent only. The list of uses itself is a better anchor than 'Employees from various departments', which names no function.",
+   "evidence": [
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 5,
+     "quote": "from e-commerce KPI analysis, product line performance, and conversion tracking"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI drafts or proposes, human decides"
+   ],
+   "own_phase1": [
+    "AI drafts or proposes, human decides"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "AI drafts or proposes, human decides"
+   ],
+   "reason": "Close call, suited for the human sample. For the value: the first agent named in each independent source delivers recommendations or improvement proposals, people decide, and P4 takes the answer named first in the independent source. The partner page also lists shelf availability among the uses of the Data Analyst Agent, so the recommending shop agent is probably not a separate tool (inferred). Against it: the partner describes the Data Analyst Agent only as querying and evaluating data, which alone would be 'AI informs', and T1 is coded mainly from that agent. The coder names this reading and flags it.",
+   "evidence": [
+    {
+     "pdf": "01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf",
+     "page": 3,
+     "quote": "Handlungsempfehlungen. Auf Anfrage kann der Agent sogar regionale Auswertungen"
+    },
+    {
+     "pdf": "02_Tchibo investiert in KI-Agenten.pdf",
+     "page": 2,
+     "quote": "Sekunden lieferte die Lösung live Optimierungsvorschläge"
+    },
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 5,
+     "quote": "shelf availability in physical stores"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Live at scale"
+   ],
+   "own_phase1": [
+    "Live at scale"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Live at scale"
+   ],
+   "reason": "Launch and company-wide use are reported and no limit is named, so P1 applies; both flags are right. The value rests on one undated partner page that never names ROAST. The Feb 2026 article still speaks of 'den Aufbau'; the coder's rejected alternative mentions only October 2025 as the building stage. 'The team supports rollout' on the same partner page is the best argument for partial rollout and is not mentioned.",
+   "evidence": [
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 5,
+     "quote": "With the launch of the agent platform, Tchibo has successfully"
+    },
+    {
+     "pdf": "01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf",
+     "page": 2,
+     "quote": "den Aufbau einer Agentic AI Plattform, intern"
+    },
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 5,
+     "quote": "the team supports rollout"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "own_phase1": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Automation",
+    "Complementarity of people and AI"
+   ],
+   "reason": "Both values hold under P2 and the flag is set. For complementarity the coder's 'Empowering departments' is only a headline; the passage on the departments' domain expertise shows the division of labor and should replace it. Leaving out hyper-personalization and innovation is right: the themed worlds are customer-facing and not the internal platform.",
+   "evidence": [
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 5,
+     "quote": "precise results. The departments bring their domain expertise to the"
+    },
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 5,
+     "quote": "complete task workloads significantly faster"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Internal integration"
+   ],
+   "own_phase1": [
+    "Internal integration"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Internal integration"
+   ],
+   "reason": "One shared platform couples existing systems and makes insights available across departments; no redesigned process or moved decision right is reported, and each department keeps its own logic. All quotes fit. Task level is evidenced too, but the highest level counts. Partner evidence only, as the coder notes.",
+   "evidence": [
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 6,
+     "quote": "This makes sharing data and analytical insights across the company"
+    },
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 4,
+     "quote": "external sources—are connected via MCP (Model Context Protocol) servers"
+    },
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 5,
+     "quote": "Each department embeds its own domain logic"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "Tasks shift within roles",
+    "New roles"
+   ],
+   "own_phase1": [
+    "Tasks shift within roles",
+    "New roles"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Tasks shift within roles",
+    "New roles"
+   ],
+   "reason": "'Tasks shift within roles' is well supported. 'New roles' is a close call, suited for the human sample: it rests on one sentence. For it: 'etabliert' reports something done, and the paragraph links the enablement to ROAST step by step ('Deshalb', 'Um dies zu erreichen', 'Ergänzend'). Against it: the source does not say whether it is more than an extra duty, and the slide on the same page lists 'AI Enablement' as a project of its own, which could make it part of the general AI program. The group should decide for all cases whether champions count as a new role. The coder's paraphrase that analyses 'needed query specialists before' goes beyond the source, which speaks of specialized expertise across many teams.",
+   "evidence": [
+    {
+     "pdf": "01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf",
+     "page": 3,
+     "quote": "Ergänzend wurden AI Champions etabliert, die als Multiplikatoren"
+    },
+    {
+     "pdf": "01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf",
+     "page": 3,
+     "quote": "AI Enablement",
+     "image_only": true
+    },
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 5,
+     "quote": "continuously refine the necessary documentation"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Dedicated AI unit",
+    "Cross-functional or partner team",
+    "Training and enablement",
+    "Data and system foundation"
+   ],
+   "own_phase1": [
+    "Cross-functional or partner team",
+    "Training and enablement",
+    "Data and system foundation"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "Cross-functional or partner team",
+    "Training and enablement",
+    "Data and system foundation"
+   ],
+   "reason": "Three ticks are right. 'Dedicated AI unit' is not carried: both quotes are job titles. The best passage is 'die eigenen Teams' of the Head of Data & AI, which shows that teams exist but not what they do, or that they were set up for the platform. Section 5 counts work on the AI itself as a dedicated AI unit only if the sources describe it as set up for the case. The direction reported for the case is the opposite: every IT team is to build agents. For the tick: a Head of Data & AI with teams who says 'we' build the platform, and a lead for the AI platform, make a unit plausible, and the coder calls it the weakest tick. The coordinator should apply one line to all cases: do job titles alone count?",
+   "evidence": [
+    {
+     "pdf": "02_Tchibo investiert in KI-Agenten.pdf",
+     "page": 2,
+     "quote": "die eigenen Teams im Blick"
+    },
+    {
+     "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+     "page": 6,
+     "quote": "Lead AI Platform & Engineering, Tchibo GmbH"
+    },
+    {
+     "pdf": "01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf",
+     "page": 3,
+     "quote": "Deshalb werden alle IT-Teams bei Tchibo befähigt"
+    },
+    {
+     "pdf": "02_Tchibo investiert in KI-Agenten.pdf",
+     "page": 3,
+     "quote": "vergangenen Jahren alle relevanten Daten zusammengetragen und verfügbar"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "reported_impact",
+   "problem": "The note says payback within one year refers to ten AI projects, 'ROAST not named among them'. Literally true, but the coder missed the photographed slide, which the text layer lacks. Its ten tiles include 'Analytics AI agents', 'AI Enablement' and 'Webshop theme world AI agent', under the line 'AI is creating significant measurable business benefit for Tchibo'.",
+   "correction": "Keep 'employee productivity', but add to the note: the slide lists 'Analytics AI agents' among the ten AI projects of 2025, which the article says paid back within one year (C, 2026-02-18). The source does not say whether these agents are the Data Analyst Agent or part of ROAST, so this is no KPI for the platform.",
+   "evidence": {
+    "pdf": "01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf",
+    "page": 3,
+    "quote": "Analytics AI agents",
+    "image_only": true
+   }
+  },
+  {
+   "field": "other_applications / scale_outlook",
+   "problem": "The themed worlds are described as test stage (Oct 2025) and as a next step. The slide of Feb 2026 shows 'Webshop theme world AI agent' among the ten AI projects of 2025. The list of other applications also lacks the remaining projects on the slide.",
+   "correction": "Add the later state: listed as a 2025 project with a check mark (meaning not explained), so it is not only a next step. Optionally add the other tiles: Product Recommendations, Webshop accessibility, Price Quantity Optimization, Smart Webshop Services, ML Model Catalog Selection.",
+   "evidence": {
+    "pdf": "01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf",
+    "page": 3,
+    "quote": "Webshop theme world AI agent",
+    "image_only": true
+   }
+  },
+  {
+   "field": "direction_of_work_change",
+   "problem": "The coder codes 'toward technical and data work' but notes that the sources do not name a direction. The rule then asks for 'not reported'. The partner page points both ways: departments maintain documentation and configure the agent, but need less query expertise.",
+   "correction": "'not reported'. The coder's value is defensible only if the group accepts an inference from the tasks described; then the note must say 'inferred'.",
+   "evidence": {
+    "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+    "page": 5,
+    "quote": "pools without requiring specialized database query expertise"
+   }
+  },
+  {
+   "field": "intended_outcome",
+   "problem": "'revenue and sales' rests on a sentence about AI in general, and the note says so itself; under 'belongs to the case' this passage does not carry the value.",
+   "correction": "Keep the value only with the headline, which ties ROAST itself to growth, and note that this is the journalist's wording.",
+   "evidence": {
+    "pdf": "01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf",
+    "page": 1,
+    "quote": "Tchibo zündet mit \"ROAST\" den Wachstumsturbo"
+   }
+  },
+  {
+   "field": "independent_sources",
+   "problem": "The profile field for the number of independent sources is missing.",
+   "correction": "2 (König 2026, Giuri 2025), according to the coder's own source list, which is right. Both report talks by Tchibo managers, so statements on effects repeat Co.",
+   "evidence": {
+    "pdf": "02_Tchibo investiert in KI-Agenten.pdf",
+    "page": 2,
+    "quote": "mit Christoph Kastaun, Director IT bei Tchibo, auf dem"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "No measured effect of the platform is reported",
+   "problem": "Right for the platform, but incomplete: the company claims payback within one year for ten projects, and the slide lists 'Analytics AI agents' among them (CIO, p. 2 and photo on p. 3).",
+   "correction": "Add: 'Tchibo reports payback within one year for ten AI projects, among them \"Analytics AI agents\" (C, 2026-02-18); whether these belong to ROAST is not stated.'"
+  },
+  {
+   "text": "Tchibo's Director IT says the shop agent saves time (König 2026, p. 3).",
+   "problem": "The article does not attribute this to him. 'Das spart Zeit' is the author's sentence in the report on his talk.",
+   "correction": "'According to the report on the Director IT's talk, the shop agent saves time (König 2026, p. 3).'"
+  },
+  {
+   "text": "The sources leave open what happens to the specialists who wrote queries before",
+   "problem": "No source mentions such a group. The partner page says that queries and reports took 'specialized expertise across many teams' (p. 3).",
+   "correction": "'The sources do not say who wrote the queries before or how their work changed.'"
+  },
+  {
+   "text": "notable: AI development is meant to spread from a central team to every IT team",
+   "problem": "'From a central team' is not in the source. It only says that all IT teams are enabled to develop agents themselves.",
+   "correction": "'Every IT team is meant to develop agents itself; this is an aim, not a reported result.'"
+  },
+  {
+   "text": "Tchibo trained the board and all directors and established AI Champions.",
+   "problem": "The sentence follows 'According to the vendor' without a source of its own, but it comes from the trade press.",
+   "correction": "Add '(König 2026, p. 3)'."
+  }
+ ],
+ "missed": [
+  "CIO, p. 3 (photo, not in the text layer): slide 'AI PROJECTS IN 2025' with ten projects, among them 'AI Enablement' and 'Analytics AI agents'. Enablement is run as a project of its own.",
+  "CIO, p. 3: directors were trained so that they 'die Veränderung begreifen und in ihre Organisation tragen'. Managers are given the task of carrying the change; the coder records only that they were trained.",
+  "codecentric, p. 5: 'Each department embeds its own domain logic, configuring the agent'. This is reported change in department work; the coder uses it only in the profile, but it is good evidence for 'Tasks shift within roles' (C2).",
+  "codecentric, p. 5: 'the team supports rollout through interactive formats and training sessions'. This ties the training directly to the platform and suggests that the rollout is still under way (U3)."
+ ]
+}

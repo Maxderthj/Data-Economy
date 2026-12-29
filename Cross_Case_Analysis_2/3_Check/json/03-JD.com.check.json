@@ -1,0 +1,308 @@
+{
+ "case_id": "03-JD.com",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Act physically"
+   ],
+   "own_phase1": [
+    "Act physically"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Act physically"
+   ],
+   "reason": "Both quotes exist and concern the main application. The algorithms steer hundreds of robots that carry racks; the rule names robots under act physically. 'Recommend and optimize' stays second: the shelf choice takes effect only as robot movement. Formal point: the first quote has 11 words, one over the limit (also in U2).",
+   "evidence": [
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 2,
+     "quote": "software to control the robots"
+    },
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 3,
+     "quote": "algorithms to improve the functioning of the warehouse robots"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "Co-development"
+   ],
+   "own_phase1": [
+    "Co-development"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Co-development"
+   ],
+   "reason": "The team of JD.com staff and three named universities created the algorithms in use; the off-the-shelf software was the earlier state. All three quotes carry this.",
+   "evidence": [
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 2,
+     "quote": "a team of researchers from JD.com, Shanghai University of Finance"
+    },
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 3,
+     "quote": "The algorithms the researchers created allow the company"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Front-line staff"
+   ],
+   "own_phase1": [
+    "Front-line staff"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Front-line staff"
+   ],
+   "reason": "Packers at the stations act on the racks the robots bring, so the case does not fall under 'no direct user'. The conflict flag is not needed: Axios describes another site and does not say that it uses parts-to-picker, so the two sources do not contradict each other about the main application.",
+   "evidence": [
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 2,
+     "quote": "humans waiting to grab and package products"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "AI acts without review"
+   ],
+   "own_phase1": [
+    "AI acts, human supervises or overrides"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "AI acts, human supervises or overrides"
+   ],
+   "reason": "Two readings remain defensible. For the coder's 'AI acts without review': the rule puts an AI that routes items there, the assignment repeats every five seconds, and no check or override of an assignment is described. For 'human supervises': the only sentences on the human role report oversight and continuous monitoring, the label asks for supervision or override, not both, and no source says that nobody checks the robots. The routing rule only says that people working on the routed items is no review; it does not say how to treat reported oversight. I keep my phase 1 value by a narrow margin. The decision depends on whether 'oversight' of the most automated warehouses counts as supervision of the robots' task. Whatever is chosen, the coder's second quote (management layer) says nothing about the human role and should be dropped, and the oversight passage should be cited.",
+   "evidence": [
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 3,
+     "quote": "still need people to conduct oversight, service the robots"
+    },
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 3,
+     "quote": "all are continuously monitored and updated"
+    },
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 2,
+     "quote": "which shelves to bring to which packers once every five"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Live at scale"
+   ],
+   "own_phase1": [
+    "Live at scale"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Live at scale"
+   ],
+   "reason": "Regular use in the company's warehouses, no limit named, number of sites open: the P1 flag is right. The second quote carries the value; 'largely automated its warehouses' speaks about automation in general, as the coder notes.",
+   "evidence": [
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 3,
+     "quote": "able to operate thanks to the algorithm-driven parts-to-picker system"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Automation"
+   ],
+   "own_phase1": [
+    "Automation"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Automation"
+   ],
+   "reason": "Robots take over the fetching, and both sources frame the aim as automation. The Axios quote concerns JD.com's automation in general (warehouses, trucks, drones), so the Maiello passages should lead. Complementarity is rightly left out: '100% automation is not ideal' (p. 3) is stated as a limit, not as a goal of the system.",
+   "evidence": [
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 2,
+     "quote": "could be robot-driven automation"
+    },
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 2,
+     "quote": "The system increases productivity, preserves worker safety, and cuts costs"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Process level"
+   ],
+   "own_phase1": [
+    "Process level"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Process level"
+   ],
+   "reason": "The picking sequence is reversed from picker-to-parts to parts-to-picker. Both quotes exist and support a redesigned process. 'Retail as a service' is only announced and company-wide.",
+   "evidence": [
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 2,
+     "quote": "JD.com flips the conventional human-driven fulfillment-center model"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "Tasks shift within roles"
+   ],
+   "own_phase1": [
+    "Tasks shift within roles"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Tasks shift within roles"
+   ],
+   "reason": "The value is right: staff still grab and pack, but at fixed stations. The coder's open question (is a contrast with a 'standard warehouse' enough?) is largely answered by a passage in the same source: the researchers helped the company by 'adopting a model' in which workers stay at stations, so the change is reported for JD.com itself. This passage should be cited. Redeployment is only announced, and no source calls the robot-service or oversight roles new.",
+   "evidence": [
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 2,
+     "quote": "adopting a model of facility management in which workers stay"
+    },
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 2,
+     "quote": "workers stay at stations while robots bring them products"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "own_phase1": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "reason": "The partner team is clear. The second tick rests on one sentence: a management layer that connects fulfilment with order processing and other systems. That is system integration for the use case, although the source presents it as a layer of the algorithm design. I agree with the coder that it is the less certain tick. No AI unit, training, rules or KPIs are reported.",
+   "evidence": [
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 2,
+     "quote": "a team of researchers from JD.com, Shanghai University of Finance"
+    },
+    {
+     "pdf": "03-JD.com_Maiello-2021.pdf",
+     "page": 3,
+     "quote": "integrated management layer meshes fulfillment with other systems"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "workforce_effect",
+   "problem": "'fewer jobs, hires or working hours' rests only on the four-person Shanghai center in Axios. The coder itself lists this center under other applications because its link to parts-to-picker is not stated, so it cannot supply an effect of the main application (section 5, 'belongs to the case'). It is also a new site without a comparison figure: the article says jobs 'can vanish', not that jobs were cut. The article's sentence on eliminating workers describes work in progress ('is working on ways'), and Maiello reports no job effect.",
+   "correction": "not reported; keep the four-person center, the framing of the journalist and the announced move to other jobs in the note.",
+   "evidence": {
+    "pdf": "03-JD.com_Axios-2018.pdf",
+    "page": 1,
+    "quote": "a picture of how warehouse jobs can vanish"
+   }
+  },
+  {
+   "field": "direction_of_work_change",
+   "problem": "'in several directions' is an inference. The second leg (oversight, robot service) rests on 'still need people', which says what work stays, not that groups moved in this direction. For the packers the source describes the change (fixed stations) without judging it as narrower, paced or monitored.",
+   "correction": "not reported, or, if the inference from fixed stations is accepted, 'toward narrower, paced or monitored work' for the packers. For the human check.",
+   "evidence": {
+    "pdf": "03-JD.com_Maiello-2021.pdf",
+    "page": 3,
+    "quote": "Even the most automated warehouses still need people"
+   }
+  },
+  {
+   "field": "data_basis_origin",
+   "problem": "'own' is coded although the note says that no source describes the data. The rules say not to fill gaps; the quoted passages concern system links and inventory ownership, not the data of the algorithms.",
+   "correction": "not reported; keep the link to order processing in the note.",
+   "evidence": {
+    "pdf": "03-JD.com_Maiello-2021.pdf",
+    "page": 3,
+    "quote": "meshes fulfillment with other systems such as order processing"
+   }
+  },
+  {
+   "field": "reported_impact",
+   "problem": "'employee productivity' rests on 'The system increases productivity'. The source does not say whose productivity; it speaks of the system.",
+   "correction": "cost and efficiency only, or keep the second value with the note that the source does not relate productivity to employees. Minor.",
+   "evidence": {
+    "pdf": "03-JD.com_Maiello-2021.pdf",
+    "page": 2,
+    "quote": "The system increases productivity, preserves worker safety, and cuts costs"
+   }
+  },
+  {
+   "field": "main_challenge",
+   "problem": "The value is right, but the note says the software 'did not scale to hundreds of robots'. The source says only that it was too slow. The quote shown does not carry 'cost, ROI and scalability' by itself.",
+   "correction": "Write 'too slow' instead of 'did not scale' and cite the sentence on construction costs, which the coder already uses under trigger_type.",
+   "evidence": {
+    "pdf": "03-JD.com_Maiello-2021.pdf",
+    "page": 2,
+    "quote": "ship enough packages to justify the construction costs"
+   }
+  },
+  {
+   "field": "sources: LeVine (2018), note; scale_outlook, note",
+   "problem": "Type NM and 'independent' are right. The note says that the facts on site and capacity come from JD.com executives at a press visit, and scale_outlook marks the 200,000 orders as (C). The article does not attribute the site, capacity or staff figures to anyone; it attributes only the logistics claims, the objective, the staff plans and the CTO's quotes to JD.com.",
+   "correction": "Limit 'repeats Co' to the attributed statements (objective, move of staff, logistics, CTO quotes); note for the capacity and the four employees 'source not named in the article'.",
+   "evidence": {
+    "pdf": "03-JD.com_Axios-2018.pdf",
+    "page": 2,
+    "quote": "executives said this week in Beijing and Shanghai"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "A new Shanghai center runs with four people who service the robots (LeVine 2018, p. 1).",
+   "problem": "The fact is right, but it stands in 'after' as if it were a result of the main application. The coder's own source note and questions say that the link to parts-to-picker is not stated.",
+   "correction": "Add 'the article does not say whether this center uses parts-to-picker', or move the sentence to the context."
+  },
+  {
+   "text": "People still oversee, service robots and pack nonstandard items (p. 3).",
+   "problem": "The source makes a general statement about 'even the most automated warehouses', not a report on JD.com's staff. The sentence also conflicts with the coder's U2 argument that this oversight does not concern the case.",
+   "correction": "'According to the researchers, even the most automated warehouses still need people for oversight, robot service and nonstandard items.'"
+  },
+  {
+   "text": "notable: 'The process redesign (parts-to-picker) only paid off once the control algorithms were good enough: robots and buildings came before the working algorithm.'",
+   "problem": "No source says that the warehouses paid off afterwards. Reported are the earlier problem (too few packages to justify the construction costs) and later company-wide figures.",
+   "correction": "'With the first software, many automated warehouses did not ship enough to justify their construction costs; the sources do not say whether they paid off after the new algorithms.'"
+  }
+ ],
+ "missed": [
+  "Maiello 2021, p. 2: the researchers helped the company 'by adopting a model of facility management in which workers stay at stations'. This reports the change for JD.com itself and answers the coder's open question on C2 (also useful for C1).",
+  "Maiello 2021, p. 3: the algorithm layers 'are continuously monitored and updated' to deal with changing demand. The coder names this only in the U2 alternative; it is ongoing work on the system and belongs in the profile, with the note that the sources do not say who does it.",
+  "Axios 2018, p. 2: the CTO's investment logic ('You worry whether you can get to scale'): invest first, profit follows with scale. Company-wide, so only context for trigger and scale.",
+  "Maiello 2021, p. 3: the researchers 'have yet to find a point at which investing in robots yields diminishing benefits'. This belongs next to '100% automation is not ideal', which the coder quotes alone."
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "case_id": "02-Shoeby",
+ "dimensions": {
+  "T1": {
+   "value": [
+    "Predict"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "intelligent sales predictions are sent directly"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-2023.pdf",
+     "page": 1,
+     "quote": "SKU-level sales predictions"
+    }
+   ],
+   "reason": "The output sent to the ERP is a SKU-level sales prediction; the ERP uses it to adjust min/max stocking limits. Section 6 names exactly this pattern (forecast that rules in the ERP turn into stock limits) as predict. The sources do not say that the AI itself computes orders or allocations.",
+   "alternative": "Recommend and optimize: the same page says the model 'recommends small adjustments to replenishment' and that merchandisers can 'override recommendations'."
+  },
+  "T2": {
+   "value": [
+    "Vendor product"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "Shoeby chose the WAIR AI Replenisher"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-2023.pdf",
+     "page": 1,
+     "quote": "AI Replenisher to make"
+    }
+   ],
+   "reason": "Ready, named product of the vendor WAIR, connected to the existing ERP in 10 days. The model is customized for Shoeby, but no joint building is described.",
+   "alternative": "Co-development, because of the 'custom machine learning model'; weak, since Shoeby has no reported part in building it."
+  },
+  "U1": {
+   "value": [
+    "Specialists and planners"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "Shoeby merchandisers have the freedom to"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "team of 6 merchandisers responsible for"
+    }
+   ],
+   "reason": "The merchandisers who manage inventory for all stores work with the output in the ERP: they override, set business rules and switch control modes.",
+   "alternative": "No direct user: predictions flow straight into the ERP; rejected because merchandisers act on them as part of the application."
+  },
+  "U2": {
+   "value": [
+    "AI acts, human supervises or overrides"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "are used to automatically adjust"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "override recommendations, set business rules"
+    }
+   ],
+   "reason": "Limits are adjusted automatically by default; merchandisers can override or switch to manual control per store, category or SKU. Default mode is coded.",
+   "alternative": "AI drafts or proposes, human decides: the word 'recommendations' points there, but no approval step before the limits take effect is described."
+  },
+  "U3": {
+   "value": [
+    "Live at scale"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 1,
+     "quote": "brand’s 240 physical stores"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "ﬁrst year of implementing the AI Replenisher"
+    }
+   ],
+   "reason": "In regular use for all 240 physical stores with results after one year. The 20% (or 30%) of product is the normal share kept for replenishment, not a rollout limit. State as of July/August 2023.",
+   "alternative": "Partial rollout: only physical stores (the online shop is not covered) and only the replenishment share of the stock."
+  },
+  "U4": {
+   "value": [
+    "Automation"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 1,
+     "quote": "time and resources to manually optimize"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 1,
+     "quote": "stocking limits are automatically adjusted"
+    }
+   ],
+   "reason": "The stated goals are business targets (sell-through, overstock cost) and relief from manual optimization; the AI takes over the adjusting of limits. Flag: U4 inferred (P2).",
+   "alternative": "Complementarity of people and AI in addition: merchandisers keep override and business rules; but the sources do not name this division of labor as a goal."
+  },
+  "C1": {
+   "value": [
+    "Process level"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 1,
+     "quote": "replenishment was set to maintain these initial levels"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "are used to automatically adjust"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-2023.pdf",
+     "page": 1,
+     "quote": "Dynamic replenishment"
+    }
+   ],
+   "reason": "The decision logic of replenishment changes: from min/max limits fixed at the initial distribution for the whole season to limits continuously adjusted from predictions, for all products instead of only high and low performers. The first-line decision moves from merchandisers to the system. Sub-type: decision logic redesigned.",
+   "alternative": "Task level: the same team, ERP interface and replenishment process remain, and the vendor stresses adding intelligence 'without breaking processes'; only the setting of limits is automated."
+  },
+  "C2": {
+   "value": [
+    "Tasks shift within roles"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "time to manually optimize the high and low"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "override recommendations, set business rules"
+    }
+   ],
+   "reason": "The merchandisers keep their job, but manual optimization of high and low performers gives way to overriding, setting rules and choosing the control mode, in 'a fraction of the time'.",
+   "alternative": "none reported: the vendor text describes functions and time saved, and does not explicitly speak of a changed role."
+  },
+  "C4": {
+   "value": [
+    "Data and system foundation"
+   ],
+   "evidence": [
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "Shoeby implemented the AI Replenisher"
+    },
+    {
+     "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+     "page": 2,
+     "quote": "with Microsoft Dynamics 365, powered by ACA"
+    }
+   ],
+   "reason": "The AI was integrated with the ERP (Microsoft Dynamics 365 with ACA's XPRT) for the use case so that predictions flow into it. Override and business rules are product functions, not company governance rules; no training, team or KPI change is reported.",
+   "alternative": "none reported: the integration took only 10 days on an existing ERP, with no data work or consolidation described."
+  }
+ }
+}

@@ -1,0 +1,344 @@
+{
+ "case_id": "04-Michaels",
+ "dimensions": {
+  "T1": {
+   "coder": [
+    "Generate and converse"
+   ],
+   "own_phase1": [
+    "Generate and converse"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Generate and converse"
+   ],
+   "reason": "All three passages exist, concern the main application and carry the value. The platform 'generates and predicts' words; the prediction only picks the wording, the written message is the output that leaves the system.",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "generates and predicts which words"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 2,
+     "quote": "using Generative AI to create the right messaging"
+    }
+   ]
+  },
+  "T2": {
+   "coder": [
+    "Vendor product"
+   ],
+   "own_phase1": [
+    "Vendor product"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Vendor product"
+   ],
+   "reason": "Persado's existing platform is put to work and Persado alone builds the custom language model; no development work by Michaels is described, so co-development ('built jointly') does not hold. The conflict with McKinsey's 'the company built' is flagged and resolved correctly under P6 (no company source, the vendor is closest).",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "put the Persado Motivation AI Platform to work"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 4,
+     "quote": "Persado began by using the company’s content to build"
+    },
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 3,
+     "quote": "The company built a content generation and decision-making platform"
+    }
+   ]
+  },
+  "U1": {
+   "coder": [
+    "Customers"
+   ],
+   "own_phase1": [
+    "Customers"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Customers"
+   ],
+   "reason": "End customers receive the messages directly, which is the definition of the value. The insights for marketers are a second output. The third quote of the coder (insights for creative decisions) supports the alternative, not the value; the first two are enough.",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 4,
+     "quote": "enabling Michaels to deliver more relevant content to its Makers"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 2,
+     "quote": "create the right messaging for the right customer"
+    }
+   ]
+  },
+  "U2": {
+   "coder": [
+    "not reported"
+   ],
+   "own_phase1": [
+    "not reported"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "not reported"
+   ],
+   "reason": "Re-read both sources for a review, approval, choice or override step at Michaels: there is none, and none is excluded either. 'Help with copy development' names a purpose, not a human decision. Human review in McKinsey is general advice (p. 4) or concerns the telecommunications company (p. 5).",
+   "evidence": [
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 3,
+     "quote": "platform to help with copy development"
+    },
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 4,
+     "quote": "working in a level of human review"
+    }
+   ]
+  },
+  "U3": {
+   "coder": [
+    "Live at scale"
+   ],
+   "own_phase1": [
+    "Live at scale"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Live at scale"
+   ],
+   "reason": "95% of email campaigns is a coverage figure without a market, user or test limit. Two weaknesses: (1) 2019 is the year Michaels found the partner; no go-live date is given, so 'regular use about three years after the start' is an inference. (2) The coder says McKinsey's 'mostly pilots' does not concern Michaels; Michaels is in fact the first of 'the following examples' under that heading. Vendor facts still prevail under P6, but this belongs in the note.",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 4,
+     "quote": "went from personalizing 20% of their email campaigns to"
+    },
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 3,
+     "quote": "Michaels has gone from personalizing 20 percent of its email"
+    },
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 2,
+     "quote": "mostly consist of off-the-shelf pilots"
+    }
+   ]
+  },
+  "U4": {
+   "coder": [
+    "Hyper-personalization",
+    "Complementarity of people and AI"
+   ],
+   "own_phase1": [
+    "Hyper-personalization",
+    "Complementarity of people and AI"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "Hyper-personalization",
+    "Complementarity of people and AI"
+   ],
+   "reason": "Hyper-personalization is certain. Complementarity is weaker but follows the wording of the rule ('every logic the sources name as a goal'): the source counts two goals, and the second is that AI insights let Michaels make creative, strategic decisions. It rests on this one passage only. The coder must not list the same insights under other_applications, because then they could not support a code for the main application (see profile_errors). Automation is rightly rejected.",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "Persado worked with Michaels with two goals in mind"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "insights that would allow Michaels to make creative, strategic"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 2,
+     "quote": "personalize each individual’s experience"
+    }
+   ]
+  },
+  "C1": {
+   "coder": [
+    "Task level"
+   ],
+   "own_phase1": [
+    "Task level"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "Task level"
+   ],
+   "reason": "Both of us coded 'Task level', but 'not reported' is about equally defensible. For task level: AI enters the steps of writing copy and analysing reactions, and McKinsey presents Michaels as an example of gen AI integrated into existing workflows (the best passage for an unchanged process, missing in the coder's evidence). Against it: no source says what employees did before or do now; 'help with copy development' states a purpose; the subject-line quote shows a changed output, not changed work; and the coder's own story says 'no changed task ... at Michaels is reported'. The flag 'C1 boundary' also contradicts the value: P9 leads to process level, no direct work change, offering or not reported, never to task level. If P9 is applied to these messages (it names the newsletter), the result is 'not reported', because changed staff work is not described. If task level stays, drop the flag and add the McKinsey passage. Process level is not supported: no redesigned sequence and no moved decision is described.",
+   "evidence": [
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 2,
+     "quote": "off-the-shelf pilots integrated into existing workflows"
+    },
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 3,
+     "quote": "platform to help with copy development"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "takes the guesswork out of crafting customer messaging"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "our analysis of it was very subjective"
+    }
+   ]
+  },
+  "C2": {
+   "coder": [
+    "none reported"
+   ],
+   "own_phase1": [
+    "none reported"
+   ],
+   "verdict": "confirmed",
+   "recommended": [
+    "none reported"
+   ],
+   "reason": "No passage in either source names a changed task, a move, retraining or a new role at Michaels. McKinsey's 'free up valuable employees' (p. 2) describes gen AI pilots in general.",
+   "evidence": [
+    {
+     "pdf": "Michaels_1.pdf",
+     "page": 2,
+     "quote": "employees for higher-level tasks"
+    }
+   ]
+  },
+  "C4": {
+   "coder": [
+    "Cross-functional or partner team",
+    "Data and system foundation"
+   ],
+   "own_phase1": [
+    "Data and system foundation"
+   ],
+   "verdict": "disputed",
+   "recommended": [
+    "Data and system foundation"
+   ],
+   "reason": "Data and system foundation holds through section 5: the custom language model and the experiments that feed the predictive models are work on the AI, set up for this case. Cross-functional or partner team is not carried by the passages. The coder's quote 'Persado worked with Michaels with two' is cut off before 'goals in mind'; the sentence lists goals, not a team. The second quote shows a vendor delivering its service; the coder writes 'people or systems of the partner', which concedes that no people are named. The supplier relation is already recorded in T2; if ordinary vendor delivery counted here, every vendor case would tick the value. Counter-argument: the rule text 'people ... from partners working on the use case' can be read literally to include Persado, and the sources call it a partner. The group should decide this once for all vendor cases.",
+   "evidence": [
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 4,
+     "quote": "using the company’s content to build a custom language model"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 4,
+     "quote": "language experiments to feed predictive models"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 3,
+     "quote": "Persado worked with Michaels with two goals in mind"
+    },
+    {
+     "pdf": "Michaels_2.pdf",
+     "page": 1,
+     "quote": "Michaels partnered with Persado"
+    }
+   ]
+  }
+ },
+ "profile_errors": [
+  {
+   "field": "other_applications",
+   "problem": "The insights on language are listed as another application, yet the same passage carries U4 'Complementarity' (and stands as evidence in U1). Further applications belong in the notes and must not support codes of the main application.",
+   "correction": "Describe the insights as the second output of the same application (same platform, same experiments, second named goal) and empty other_applications; otherwise U4 'Complementarity' has to go.",
+   "evidence": {
+    "pdf": "Michaels_2.pdf",
+    "page": 3,
+    "quote": "And secondly, to deliver insights that would allow Michaels"
+   }
+  },
+  {
+   "field": "sources (McKinsey 2023)",
+   "problem": "'repeats V' is right for the figures, but not for the statement that Michaels itself built the platform: that is not in the Persado article and is the reason for the conflict in T2.",
+   "correction": "Note: repeats V for the figures; the statement 'the company built' differs from the cited article. Type Cs and 'not independent' for the case statements stay.",
+   "evidence": {
+    "pdf": "Michaels_1.pdf",
+    "page": 3,
+    "quote": "The company built a content generation and decision-making platform"
+   }
+  },
+  {
+   "field": "scale_outlook",
+   "problem": "'Partnership since 2019' is correct, but the start of use is not dated; the field asks for the start year of the application.",
+   "correction": "Add: partner found in 2019, go-live not stated.",
+   "evidence": {
+    "pdf": "Michaels_2.pdf",
+    "page": 3,
+    "quote": "Michaels found that partner in 2019"
+   }
+  },
+  {
+   "field": "intended_outcome (note)",
+   "problem": "The goal of more frequent contact is missing, although both sources name it.",
+   "correction": "Add to the note: more frequent as well as more personal contact. The values stay.",
+   "evidence": {
+    "pdf": "Michaels_2.pdf",
+    "page": 2,
+    "quote": "increase the frequency of those engagements to maintain and enhance"
+   }
+  },
+  {
+   "field": "reported_impact (note)",
+   "problem": "McKinsey does not repeat the vendor claim exactly: it presents the SMS lift as a result of the higher share of personalised email campaigns, while Persado reports the SMS lift separately ('using the same strategy').",
+   "correction": "Follow Persado: +25% CTR for email with the move from 20% to 95%; +41% CTR for SMS, share of personalised SMS campaigns not stated.",
+   "evidence": {
+    "pdf": "Michaels_2.pdf",
+    "page": 4,
+    "quote": "They also saw a 41% CTR lift on SMS"
+   }
+  }
+ ],
+ "story_errors": [
+  {
+   "text": "Only 20% of email campaigns were personalised (Persado p. 4). [in 'before']",
+   "problem": "The source gives 20% as the starting share without a date. It does not say that this was the state before the AI; it may be an early stage of the use of Persado.",
+   "correction": "'The share of personalised email campaigns started at 20% (date not stated).'"
+  },
+  {
+   "text": "Since 2019 the vendor Persado has applied its platform to email, SMS and Facebook campaigns.",
+   "problem": "The source says Michaels found the partner in 2019. When the platform went into use, and in which channel first, is not stated.",
+   "correction": "'Michaels found the vendor Persado in 2019; its platform is applied to email, SMS and Facebook campaigns (start of use not dated).'"
+  },
+  {
+   "text": "no changed task, role, team or decision right at Michaels is reported",
+   "problem": "Contradicts C1 'Task level' and C4 'Cross-functional or partner team' in the same file.",
+   "correction": "If C1 stays at task level: 'AI entered the steps of writing copy and analysing reactions; what this changed for employees, roles or decision rights is not reported.'"
+  },
+  {
+   "text": "Two managers with data-related marketing titles speak for the case",
+   "problem": "'Data-related' is an interpretation; the titles are VP of CRM, Loyalty, and Marketing Technology (Shroff) and Director of Targeted Marketing (Turner).",
+   "correction": "Give the two titles as printed."
+  }
+ ],
+ "missed": [
+  "McKinsey p. 2: Michaels is the first of 'the following examples' under 'Getting started with gen AI in marketing', described as mostly 'off-the-shelf pilots integrated into existing workflows'. Relevant to C1 (unchanged workflow) and T2; in tension with U3 'Live at scale'. General wording ('mostly'), so support, not proof.",
+  "Persado p. 2: Michaels 'made a conscious decision to rethink its digital strategy' and put personalisation at the forefront of marketing, as part of an 'ongoing digital transformation'. The only passage on a deliberate decision by the organization; it is missing in the story.",
+  "Persado p. 3: the earlier campaigns 'wasn't generating the kinds of insights Michaels could use in other marketing activities', a second reason for the change besides broad content. It backs the insight goal used for U4.",
+  "Persado pp. 2-3: the titles of the two speakers (CRM, Loyalty and Marketing Technology; Targeted Marketing) are the only hint at who owns the use case; the C4 rule asks for a note on the owner. Ownership itself is not stated."
+ ]
+}

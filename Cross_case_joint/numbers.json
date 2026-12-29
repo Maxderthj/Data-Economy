@@ -1,0 +1,464 @@
+[
+ {
+  "document": "1_Joint_analysis.md; 3_Contradictions_and_problems.md",
+  "statement": "Codes that are the same in both codings",
+  "with_group_codes": "155 of 180",
+  "with_analysis_2_codes": "155 of 180",
+  "how": "nine dimensions x 20 cases, identical sets"
+ },
+ {
+  "document": "2_Summary.md; 4_Decision_list.md",
+  "statement": "Codes that differ",
+  "with_group_codes": "25 of 180",
+  "with_analysis_2_codes": "25 of 180",
+  "how": "180 minus identical"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md",
+  "statement": "Tasks shift within roles",
+  "with_group_codes": "14 of 20",
+  "with_analysis_2_codes": "13 of 20",
+  "how": "C2"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md; 3_Contradictions_and_problems.md; 4_Decision_list.md",
+  "statement": "New roles",
+  "with_group_codes": "3 of 20",
+  "with_analysis_2_codes": "2 of 20",
+  "how": "C2"
+ },
+ {
+  "document": "1_Joint_analysis.md; 3_Contradictions_and_problems.md",
+  "statement": "New roles in both codings",
+  "with_group_codes": "01-Rossmann",
+  "with_analysis_2_codes": "01-Rossmann",
+  "how": "C2, intersection"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md; 4_Decision_list.md",
+  "statement": "No role change reported",
+  "with_group_codes": "6 of 20",
+  "with_analysis_2_codes": "7 of 20",
+  "how": "C2"
+ },
+ {
+  "document": "3_Contradictions_and_problems.md; 4_Decision_list.md",
+  "statement": "No role change reported if the JD.com chatbot is coded with new roles, as in the coding guide",
+  "with_group_codes": "5 of 20",
+  "with_analysis_2_codes": "6 of 20",
+  "how": "C2 without 04-JD.com"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Redeployment and reskilling",
+  "with_group_codes": "0 of 20",
+  "with_analysis_2_codes": "0 of 20",
+  "how": "C2"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Process level",
+  "with_group_codes": "10 of 20",
+  "with_analysis_2_codes": "9 of 20",
+  "how": "C1"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Above process level (network redesign, offering)",
+  "with_group_codes": "3 of 20",
+  "with_analysis_2_codes": "3 of 20",
+  "how": "C1"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Task level or internal integration",
+  "with_group_codes": "6 of 20",
+  "with_analysis_2_codes": "7 of 20",
+  "how": "C1"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Level of change not reported",
+  "with_group_codes": "1 of 20",
+  "with_analysis_2_codes": "1 of 20",
+  "how": "C1"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md; 3_Contradictions_and_problems.md",
+  "statement": "Process level where the output takes effect by default / where the AI informs or proposes",
+  "with_group_codes": "8 of 12 against 1 of 7",
+  "with_analysis_2_codes": "8 of 12 against 1 of 7",
+  "how": "U2 x C1; human role not reported: 04-Michaels"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "The same without the four cases close to a definition",
+  "with_group_codes": "4 of 8 against 1 of 7",
+  "with_analysis_2_codes": "4 of 8 against 1 of 7",
+  "how": "U2 x C1 without 02-ALDI-SÜD, 02-GUESS, 02-Shoeby, 03-REWE"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Process level: AI without review / supervised AI",
+  "with_group_codes": "3 of 7 against 5 of 5",
+  "with_analysis_2_codes": "5 of 9 against 3 of 3",
+  "how": "U2 x C1"
+ },
+ {
+  "document": "4_Decision_list.md",
+  "statement": "Finding 2 without REWE HOLMES (01-REWE)",
+  "with_group_codes": "8 of 12 against 1 of 6",
+  "with_analysis_2_codes": "8 of 12 against 1 of 6",
+  "how": "U2 x C1 without 01-REWE"
+ },
+ {
+  "document": "4_Decision_list.md",
+  "statement": "Finding 2 with the second readings of the human role (Rossmann informs, Coupang acts)",
+  "with_group_codes": "7 of 12 against 2 of 7",
+  "with_analysis_2_codes": "7 of 12 against 2 of 7",
+  "how": "U2 x C1, two values changed"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md",
+  "statement": "No effect on jobs or hours reported",
+  "with_group_codes": "17 of 20",
+  "with_analysis_2_codes": "18 of 20",
+  "how": "profile field workforce_effect"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Effect on jobs or hours reported",
+  "with_group_codes": "3 of 20 (02-ALDI-SÜD, 03-JD.com, 04-Best-Buy)",
+  "with_analysis_2_codes": "2 of 20 (02-ALDI-SÜD, 04-Best-Buy)",
+  "how": "profile field workforce_effect"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Direction 'toward judgment, empathy and advice' in both codings",
+  "with_group_codes": "6 cases in both",
+  "with_analysis_2_codes": "6 cases in both",
+  "how": "profile field, intersection"
+ },
+ {
+  "document": "1_Joint_analysis.md; 4_Decision_list.md",
+  "statement": "Process level: vendor product / all others",
+  "with_group_codes": "6 of 8 against 4 of 12",
+  "with_analysis_2_codes": "5 of 8 against 4 of 12",
+  "how": "T2 x C1"
+ },
+ {
+  "document": "1_Joint_analysis.md; 4_Decision_list.md",
+  "statement": "Process level: generative AI / not generative",
+  "with_group_codes": "3 of 5 against 7 of 11",
+  "with_analysis_2_codes": "2 of 5 against 7 of 12",
+  "how": "GenAI flag x C1, 'not reported' left out"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Process level: AI for staff / AI for customers",
+  "with_group_codes": "7 of 12 against 2 of 4",
+  "with_analysis_2_codes": "7 of 12 against 2 of 5",
+  "how": "U1 x C1"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Bought cases from inventory management",
+  "with_group_codes": "4 of 8",
+  "with_analysis_2_codes": "4 of 8",
+  "how": "T2 by area"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md; 4_Decision_list.md",
+  "statement": "Data work",
+  "with_group_codes": "12 of 20",
+  "with_analysis_2_codes": "14 of 20",
+  "how": "C4 data and system foundation"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md",
+  "statement": "Joint teams",
+  "with_group_codes": "13 of 20",
+  "with_analysis_2_codes": "11 of 20",
+  "how": "C4"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md",
+  "statement": "Training",
+  "with_group_codes": "4 of 20",
+  "with_analysis_2_codes": "3 of 20",
+  "how": "C4"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md",
+  "statement": "Rules for the AI",
+  "with_group_codes": "2 of 20",
+  "with_analysis_2_codes": "2 of 20",
+  "how": "C4"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md",
+  "statement": "New targets",
+  "with_group_codes": "1 of 20",
+  "with_analysis_2_codes": "1 of 20",
+  "how": "C4"
+ },
+ {
+  "document": "1_Joint_analysis.md; 4_Decision_list.md",
+  "statement": "Data work without the cases that rest mostly on a mere link",
+  "with_group_codes": "8 of 20",
+  "with_analysis_2_codes": "9 of 20",
+  "how": "C4 without 01-Otto, 02-Shoeby, 02-ShopRite, 03-JD.com, 04-Ocado (list: analysis 2, 6.7)"
+ },
+ {
+  "document": "4_Decision_list.md",
+  "statement": "Dedicated AI unit",
+  "with_group_codes": "3 of 20",
+  "with_analysis_2_codes": "5 of 20",
+  "how": "C4"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md",
+  "statement": "A benefit is reported",
+  "with_group_codes": "18 of 20",
+  "with_analysis_2_codes": "18 of 20",
+  "how": "profile field reported_impact"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md",
+  "statement": "A problem is named",
+  "with_group_codes": "14 of 20",
+  "with_analysis_2_codes": "12 of 20",
+  "how": "profile field main_challenge"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Problems that concern data or accuracy",
+  "with_group_codes": "12 of 14",
+  "with_analysis_2_codes": "9 of 12",
+  "how": "profile field main_challenge"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md; 3_Contradictions_and_problems.md",
+  "statement": "No independent source, by section 4 of the coding guide",
+  "with_group_codes": "12 of 20",
+  "with_analysis_2_codes": "12 of 20",
+  "how": "sources in B/final/json; the group's CSV gives 9 of 20"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Cases without a named problem that have no independent source",
+  "with_group_codes": "6 of 6",
+  "with_analysis_2_codes": "8 of 8",
+  "how": "main_challenge x independent source"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md",
+  "statement": "Inventory: tasks shift / data work / automation / process level",
+  "with_group_codes": "5 of 5 / 5 of 5 / 5 of 5 / 4 of 5",
+  "with_analysis_2_codes": "5 of 5 / 5 of 5 / 5 of 5 / 4 of 5",
+  "how": "area 2"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Inventory: vendor product",
+  "with_group_codes": "4 of 5",
+  "with_analysis_2_codes": "4 of 5",
+  "how": "area 2, T2"
+ },
+ {
+  "document": "1_Joint_analysis.md; 2_Summary.md",
+  "statement": "New offering",
+  "with_group_codes": "2 of 20",
+  "with_analysis_2_codes": "2 of 20",
+  "how": "C1"
+ },
+ {
+  "document": "1_Joint_analysis.md; 3_Contradictions_and_problems.md",
+  "statement": "Cases above process level with a role change / effect on jobs / direction of work",
+  "with_group_codes": "0 of 3 / 0 of 3 / 0 of 3",
+  "with_analysis_2_codes": "0 of 3 / 0 of 3 / 0 of 3",
+  "how": "C1 x C2 and profile"
+ },
+ {
+  "document": "1_Joint_analysis.md; 3_Contradictions_and_problems.md; 4_Decision_list.md",
+  "statement": "Customer experience: goal reported as reached",
+  "with_group_codes": "3 of 11",
+  "with_analysis_2_codes": "9 of 14",
+  "how": "intended_outcome x reported_impact"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Dedicated AI unit: owned AI / bought or co-developed AI",
+  "with_group_codes": "3 of 10 against 0 of 10",
+  "with_analysis_2_codes": "5 of 10 against 0 of 10",
+  "how": "T2 x C4"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Knowledge: generative AI",
+  "with_group_codes": "3 of 5",
+  "with_analysis_2_codes": "3 of 5",
+  "how": "area 1"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Operations: automation / process level or above / partial rollout",
+  "with_group_codes": "5 of 5 / 4 of 5 / 3 of 5",
+  "with_analysis_2_codes": "5 of 5 / 4 of 5 / 3 of 5",
+  "how": "area 3"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Customer engagement: no role change / in-house / without review / customers take over tasks",
+  "with_group_codes": "3 of 5 / 4 of 5 / 4 of 5 / 2 of 5",
+  "with_analysis_2_codes": "3 of 5 / 4 of 5 / 4 of 5 / 2 of 5",
+  "how": "area 4"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Form 1 (6 cases): process level or above / tasks shift",
+  "with_group_codes": "6 of 6 / 5 of 6",
+  "with_analysis_2_codes": "6 of 6 / 5 of 6",
+  "how": "forms of section 7 x C1, C2"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Form 2 (7 cases): process level or above / tasks shift",
+  "with_group_codes": "4 of 7 / 7 of 7",
+  "with_analysis_2_codes": "4 of 7 / 6 of 7",
+  "how": "forms of section 7 x C1, C2"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Form 3 (3 cases): process level or above / tasks shift",
+  "with_group_codes": "0 of 3 / 2 of 3",
+  "with_analysis_2_codes": "0 of 3 / 2 of 3",
+  "how": "forms of section 7 x C1, C2"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Form 4 (4 cases): process level or above / tasks shift",
+  "with_group_codes": "3 of 4 / 0 of 4",
+  "with_analysis_2_codes": "2 of 4 / 0 of 4",
+  "how": "forms of section 7 x C1, C2"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Cases that sit together in the five patterns (last two joined) and the four forms",
+  "with_group_codes": "15 of 20",
+  "with_analysis_2_codes": "15 of 20",
+  "how": "best match A-3, B-1, C-2, D+E-4; the grouping does not use codes"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Task-level cases that do not describe the earlier work",
+  "with_group_codes": "3 of 6",
+  "with_analysis_2_codes": "4 of 5",
+  "how": "C1 x list of cases that describe the earlier work (analysis 2, 6.9)"
+ },
+ {
+  "document": "1_Joint_analysis.md; 3_Contradictions_and_problems.md",
+  "statement": "New roles where the AI acts / informs or proposes",
+  "with_group_codes": "3 of 12 against 0 of 7",
+  "with_analysis_2_codes": "1 of 12 against 1 of 7",
+  "how": "U2 x C2"
+ },
+ {
+  "document": "1_Joint_analysis.md; 3_Contradictions_and_problems.md",
+  "statement": "Data work: vendor product / in-house",
+  "with_group_codes": "6 of 8 against 3 of 9",
+  "with_analysis_2_codes": "6 of 8 against 5 of 9",
+  "how": "T2 x C4"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Training cases at task level",
+  "with_group_codes": "3 of 4",
+  "with_analysis_2_codes": "1 of 3",
+  "how": "C4 x C1"
+ },
+ {
+  "document": "1_Joint_analysis.md; 3_Contradictions_and_problems.md",
+  "statement": "AI units with a new offering",
+  "with_group_codes": "2 of 3",
+  "with_analysis_2_codes": "2 of 5",
+  "how": "C4 x C1"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Technology limitation as trigger: process level",
+  "with_group_codes": "6 of 8 (4 from inventory)",
+  "with_analysis_2_codes": "5 of 7 (4 from inventory)",
+  "how": "trigger x C1"
+ },
+ {
+  "document": "1_Joint_analysis.md; 3_Contradictions_and_problems.md",
+  "statement": "Data work at process level or above / at task level",
+  "with_group_codes": "9 of 13 against 3 of 6",
+  "with_analysis_2_codes": "10 of 12 against 2 of 5",
+  "how": "C1 x C4"
+ },
+ {
+  "document": "1_Joint_analysis.md",
+  "statement": "Goals for which an effect of the same kind is reported",
+  "with_group_codes": "25 of 45",
+  "with_analysis_2_codes": "30 of 44",
+  "how": "intended_outcome x reported_impact, single goals"
+ },
+ {
+  "document": "1_Joint_analysis.md; 4_Decision_list.md",
+  "statement": "Process level or above: live at scale / partial rollout",
+  "with_group_codes": "9 of 13 against 4 of 7",
+  "with_analysis_2_codes": "8 of 12 against 4 of 7",
+  "how": "U3 x C1"
+ },
+ {
+  "document": "3_Contradictions_and_problems.md",
+  "statement": "Robots or front-line users: tasks shift",
+  "with_group_codes": "8 of 8",
+  "with_analysis_2_codes": "7 of 8",
+  "how": "U1 x C2"
+ },
+ {
+  "document": "3_Contradictions_and_problems.md",
+  "statement": "Data work cases at process level (analysis 1, 4.7)",
+  "with_group_codes": "8 of 12",
+  "with_analysis_2_codes": "8 of 14",
+  "how": "C4 x C1"
+ },
+ {
+  "document": "3_Contradictions_and_problems.md",
+  "statement": "Generative cases with training",
+  "with_group_codes": "3 of 5",
+  "with_analysis_2_codes": "2 of 5",
+  "how": "GenAI x C4"
+ },
+ {
+  "document": "4_Decision_list.md",
+  "statement": "Task level",
+  "with_group_codes": "6 of 20",
+  "with_analysis_2_codes": "5 of 20",
+  "how": "C1; the group's codes give 4 if 01-Tchibo and 02-ShopRite move to internal integration"
+ },
+ {
+  "document": "4_Decision_list.md",
+  "statement": "'AI informs' in both codings",
+  "with_group_codes": "01-Kroger, 01-REWE",
+  "with_analysis_2_codes": "01-Kroger, 01-REWE",
+  "how": "U2, intersection"
+ },
+ {
+  "document": "4_Decision_list.md",
+  "statement": "Customers take over tasks",
+  "with_group_codes": "2 of 20",
+  "with_analysis_2_codes": "2 of 20",
+  "how": "profile field customer_role"
+ },
+ {
+  "document": "4_Decision_list.md",
+  "statement": "Segment values that are not on the list",
+  "with_group_codes": "8 of 20",
+  "with_analysis_2_codes": "not checked",
+  "how": "A/Cross_case_counts.md, section 1, recounted in the CSV"
+ }
+]

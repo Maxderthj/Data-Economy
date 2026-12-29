@@ -2,7 +2,7 @@
 
 As of 2026-12-28 · Derived from `00_Framework/1_Taxonomy/Taxonomy.md` (v1.0) and `00_Framework/2_Coding/Coding_guide.md` (v1.1)
 
-This is the taxonomy and the coding guide of the group in one file. **The content of the rules is unchanged.** Only the shortlist cases that the original files name as examples were taken out, because they would tell the coder the expected values. Where an example is needed to understand a rule, it is described without naming the case, or a case outside the shortlist is used.
+This is the taxonomy and the coding guide of the group in one file. **The wording of the rules is unchanged.** *(Corrected on 2026-12-29: this file used to say that the content is unchanged. That is not fully right, see `README.md`, "Limits": some of the examples taken out also fixed a value.)* Only the shortlist cases that the original files name as examples were taken out, because they would tell the coder the expected values. Where an example is needed to understand a rule, it is described without naming the case, or a case outside the shortlist is used.
 
 ## 1 What is coded
 

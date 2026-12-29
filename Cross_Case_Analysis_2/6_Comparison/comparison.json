@@ -1,0 +1,831 @@
+{
+ "quotes": [
+  {
+   "case_id": "01-Rossmann",
+   "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+   "page": 3,
+   "quote": "drei sogenannte Wissensmanager, die sich ausschließlich darum kümmern",
+   "for": "3.1 new roles"
+  },
+  {
+   "case_id": "02-GUESS",
+   "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+   "page": 1,
+   "quote": "from scratch",
+   "for": "3.1 new roles"
+  },
+  {
+   "case_id": "03-JD.com",
+   "pdf": "03-JD.com_Maiello-2021.pdf",
+   "page": 3,
+   "quote": "still need people to conduct oversight, service the robots",
+   "for": "3.1 new roles"
+  },
+  {
+   "case_id": "01-Tchibo",
+   "pdf": "01_Agentic AI_ Tchibo zündet mit _ROAST_ den Wachstumsturbo _ CIO DE.pdf",
+   "page": 3,
+   "quote": "als Multiplikatoren",
+   "for": "3.1 new roles"
+  },
+  {
+   "case_id": "02-ALDI-SÜD",
+   "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+   "page": 8,
+   "quote": "decreased working hours for store personnel",
+   "for": "3.2 jobs; 5 mistakes in A"
+  },
+  {
+   "case_id": "03-JD.com",
+   "pdf": "03-JD.com_Axios-2018.pdf",
+   "page": 1,
+   "quote": "employs four people",
+   "for": "3.2 jobs"
+  },
+  {
+   "case_id": "03-JD.com",
+   "pdf": "03-JD.com_Axios-2018.pdf",
+   "page": 2,
+   "quote": "will shift its warehouse people to other jobs",
+   "for": "3.2 jobs"
+  },
+  {
+   "case_id": "03-REWE",
+   "pdf": "03-REWE_Klopsch-2024.pdf",
+   "page": 6,
+   "quote": "braucht keine Vorkenntnisse",
+   "for": "3.2 quality of work"
+  },
+  {
+   "case_id": "03-REWE",
+   "pdf": "03-REWE_Klopsch-2024.pdf",
+   "page": 3,
+   "quote": "startete der Ofen keinen Backvorgang",
+   "for": "3.2 quality of work"
+  },
+  {
+   "case_id": "03-REWE",
+   "pdf": "03-REWE_Klopsch-2024.pdf",
+   "page": 5,
+   "quote": "auch die Kunden lobten die verbesserte Qualität",
+   "for": "3.3 customer experience"
+  },
+  {
+   "case_id": "02-ShopRite",
+   "pdf": "02-ShopRite_Swedberg-2024.pdf",
+   "page": 1,
+   "quote": "more productive, enjoyable shopping experience",
+   "for": "3.3 customer experience"
+  },
+  {
+   "case_id": "02-Shoeby",
+   "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+   "page": 2,
+   "quote": "in just 10 days",
+   "for": "3.4 make or buy"
+  },
+  {
+   "case_id": "02-GUESS",
+   "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+   "page": 1,
+   "quote": "naturally forces you to professionalize it and keep it clean",
+   "for": "3.4 make or buy"
+  },
+  {
+   "case_id": "01-Rossmann",
+   "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+   "page": 2,
+   "quote": "den telefonbasierten Filial-Support",
+   "for": "3.5 GenAI"
+  },
+  {
+   "case_id": "04-Best-Buy",
+   "pdf": "Best Buy case study _ Google Cloud.pdf",
+   "page": 6,
+   "quote": "managers provide personalized training to human agents",
+   "for": "3.5 GenAI, training"
+  },
+  {
+   "case_id": "02-Kotsovolos",
+   "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+   "page": 1,
+   "quote": "Autonomous Replenishment",
+   "for": "3.6 human role"
+  },
+  {
+   "case_id": "02-Kotsovolos",
+   "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+   "page": 1,
+   "quote": "supplier order proposals",
+   "for": "3.6 human role"
+  },
+  {
+   "case_id": "04-bonprix",
+   "pdf": "Bonprix_2.pdf",
+   "page": 2,
+   "quote": "a company press release",
+   "for": "3.8 independent sources"
+  },
+  {
+   "case_id": "01-REWE",
+   "pdf": "02_How HOLMES finds missing articles — one.pdf",
+   "page": 1,
+   "quote": "during the pilot phase in around 100 PENNY stores",
+   "for": "3.8 HOLMES"
+  },
+  {
+   "case_id": "01-Otto",
+   "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+   "page": 6,
+   "quote": "It is still too early",
+   "for": "5 mistakes in A, Otto"
+  },
+  {
+   "case_id": "02-ALDI-SÜD",
+   "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+   "page": 8,
+   "quote": "extensive mini–job contracts and overtime work",
+   "for": "5 mistakes in B, jobs"
+  },
+  {
+   "case_id": "02-ShopRite",
+   "pdf": "02-ShopRite_Swedberg-2024.pdf",
+   "page": 1,
+   "quote": "pilot was expanded to 20 stores",
+   "for": "6 point 2"
+  },
+  {
+   "case_id": "04-bonprix",
+   "pdf": "Bonprix_1.pdf",
+   "page": 2,
+   "quote": "20 per cent of existing customers",
+   "for": "6 point 2"
+  },
+  {
+   "case_id": "01-Rossmann",
+   "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+   "page": 4,
+   "quote": "bewusst klein anzufangen",
+   "for": "6 point 2"
+  },
+  {
+   "case_id": "01-Otto",
+   "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+   "page": 6,
+   "quote": "without having to scale our workforce to the same extent",
+   "for": "6 point 3"
+  },
+  {
+   "case_id": "02-ShopRite",
+   "pdf": "02-ShopRite_Swedberg-2023.pdf",
+   "page": 1,
+   "quote": "Access to, and retention of, labor",
+   "for": "6 point 3"
+  },
+  {
+   "case_id": "01-Rossmann",
+   "pdf": "01_ki-bei-rossmann.pdf",
+   "page": 2,
+   "quote": "die endgültigen Entscheidungen weiterhin von Menschen getroffen werden",
+   "for": "6 point 4"
+  },
+  {
+   "case_id": "01-Rossmann",
+   "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+   "page": 4,
+   "quote": "dass das System eigenständig Probleme löst",
+   "for": "6 point 4"
+  },
+  {
+   "case_id": "04-Michaels",
+   "pdf": "Michaels_1.pdf",
+   "page": 3,
+   "quote": "copy development",
+   "for": "7 code 2"
+  },
+  {
+   "case_id": "02-ALDI-SÜD",
+   "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2024-Inventory-Control.pdf",
+   "page": 1,
+   "quote": "strategic shift from decentralized to centralized inventory control",
+   "for": "8 message 2"
+  },
+  {
+   "case_id": "01-Rossmann",
+   "pdf": "02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf",
+   "page": 5,
+   "quote": "von 54 auf 94 Prozent",
+   "for": "8 message 4"
+  },
+  {
+   "case_id": "02-GUESS",
+   "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Guess-Interview.pdf",
+   "page": 1,
+   "quote": "being imposed on them from the outside",
+   "for": "8 message 5"
+  },
+  {
+   "case_id": "03-Coupang",
+   "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+   "page": 7,
+   "quote": "vendors had predicted the appropriate number of trucks by themselves",
+   "for": "8 message 6"
+  },
+  {
+   "case_id": "01-Tchibo",
+   "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+   "page": 5,
+   "quote": "without requiring specialized database query expertise",
+   "for": "8 message 6"
+  },
+  {
+   "case_id": "02-ALDI-SÜD",
+   "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+   "page": 2,
+   "quote": "ALDI SÜD Germany, Murr",
+   "for": "3.2 authors work for ALDI SÜD (paraphrased)"
+  },
+  {
+   "case_id": "03-JD.com",
+   "pdf": "03-JD.com_Maiello-2021.pdf",
+   "page": 2,
+   "quote": "workers stay at stations while robots bring them products",
+   "for": "3.2 people at packing stations (paraphrased)"
+  },
+  {
+   "case_id": "03-Sams-Club",
+   "pdf": "03-Sams-Club_Silverstein-2024.pdf",
+   "page": 2,
+   "quote": "able to leave 23% faster than they were before",
+   "for": "3.3 figure for customers (paraphrased)"
+  },
+  {
+   "case_id": "04-Best-Buy",
+   "pdf": "Best Buy case study _ Google Cloud.pdf",
+   "page": 1,
+   "quote": "reducing transfer rates by 1.5% to 2%",
+   "for": "3.3 figure for customers (paraphrased)"
+  },
+  {
+   "case_id": "04-Michaels",
+   "pdf": "Michaels_2.pdf",
+   "page": 4,
+   "quote": "A 25% CTR lift on email campaigns",
+   "for": "3.3 figure for customers (paraphrased)"
+  },
+  {
+   "case_id": "02-ALDI-SÜD",
+   "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+   "page": 9,
+   "quote": "29.1%/year",
+   "for": "3.3 figure for efficiency (paraphrased)"
+  },
+  {
+   "case_id": "02-GUESS",
+   "pdf": "02-GUESS_Nextail-GUESS-Case-2025-Gartner-Case-Note.pdf",
+   "page": 1,
+   "quote": "7.5% reduction in store inventory coverage",
+   "for": "3.3 figure for efficiency (paraphrased)"
+  },
+  {
+   "case_id": "02-Kotsovolos",
+   "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+   "page": 1,
+   "quote": "accelerated replenishment cycles by a full day",
+   "for": "3.3 figure for efficiency (paraphrased)"
+  },
+  {
+   "case_id": "02-Shoeby",
+   "pdf": "02-Shoeby_WAIR-Shoeby-Case-Study-2023.pdf",
+   "page": 2,
+   "quote": "4% increase in inventory turnover",
+   "for": "3.3 figure for efficiency (paraphrased)"
+  },
+  {
+   "case_id": "03-Coupang",
+   "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+   "page": 7,
+   "quote": "the overprediction rate of 44.45%",
+   "for": "3.3 figure for efficiency (paraphrased)"
+  },
+  {
+   "case_id": "03-JD.com",
+   "pdf": "03-JD.com_Maiello-2021.pdf",
+   "page": 3,
+   "quote": "6.5 percent in 2020 from 7.2 percent in 2016",
+   "for": "3.3 figure for efficiency (paraphrased)"
+  },
+  {
+   "case_id": "03-Zalando",
+   "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+   "page": 4,
+   "quote": "a staggering 100,000 picks per day",
+   "for": "3.3 figure for efficiency (paraphrased; Rogerson 2025, p. 2, says 10 000)"
+  },
+  {
+   "case_id": "04-bonprix",
+   "pdf": "Bonprix_1.pdf",
+   "page": 2,
+   "quote": "fell by more than two percentage points",
+   "for": "3.3 figure for efficiency (paraphrased)"
+  },
+  {
+   "case_id": "04-Michaels",
+   "pdf": "Michaels_1.pdf",
+   "page": 3,
+   "quote": "Persado, March 30, 2022",
+   "for": "3.8 McKinsey cites the vendor (paraphrased)"
+  },
+  {
+   "case_id": "04-Ocado",
+   "pdf": "Ocado_Medium_2.pdf",
+   "page": 5,
+   "quote": "a representative needs to reply to the message urgently",
+   "for": "5 Ocado staff answer the emails (paraphrased)"
+  },
+  {
+   "case_id": "04-Ocado",
+   "pdf": "Ocado_1.pdf",
+   "page": 1,
+   "quote": "have to spend hours categorising thousands of emails manually",
+   "for": "8 message 2, Ocado (paraphrased)"
+  },
+  {
+   "case_id": "02-ALDI-SÜD",
+   "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+   "page": 10,
+   "quote": "tasks such as stacking and counting",
+   "for": "5 ALDI SÜD store staff (paraphrased)"
+  },
+  {
+   "case_id": "02-ALDI-SÜD",
+   "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+   "page": 3,
+   "quote": "additional budget for local markdowns on small leftover stock",
+   "for": "5 ALDI SÜD store staff (paraphrased)"
+  },
+  {
+   "case_id": "02-ALDI-SÜD",
+   "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+   "page": 3,
+   "quote": "We defined loss targets to improve cooperation",
+   "for": "5 ALDI SÜD targets (paraphrased)"
+  },
+  {
+   "case_id": "02-ALDI-SÜD",
+   "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+   "page": 4,
+   "quote": "across approximately 100 stores prior to full deployment",
+   "for": "6 point 2 (paraphrased)"
+  },
+  {
+   "case_id": "03-REWE",
+   "pdf": "03-REWE_Klopsch-2024.pdf",
+   "page": 2,
+   "quote": "zunächst einige Öfen mit der Precitaste-Software nachgerüstet",
+   "for": "6 point 2 (paraphrased)"
+  },
+  {
+   "case_id": "03-Zalando",
+   "pdf": "03-Zalando_Zalando-SE-2026.pdf",
+   "page": 4,
+   "quote": "Following a successful pilot project",
+   "for": "6 point 2 (paraphrased)"
+  },
+  {
+   "case_id": "04-Ocado",
+   "pdf": "Ocado_4.pdf",
+   "page": 2,
+   "quote": "can help large companies monitor their agents’ performance",
+   "for": "5 mistakes in B, monitoring at other companies (paraphrased)"
+  },
+  {
+   "case_id": "03-REWE",
+   "pdf": "03-REWE_Klopsch-2024.pdf",
+   "page": 2,
+   "quote": "Wir konnten erstmals transparent sehen",
+   "for": "4 visible to headquarters (paraphrased)"
+  },
+  {
+   "case_id": "02-ShopRite",
+   "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+   "page": 1,
+   "quote": "stale inventory and inactive tags, often for the first time",
+   "for": "4 visible to headquarters (paraphrased)"
+  },
+  {
+   "case_id": "02-Kotsovolos",
+   "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+   "page": 1,
+   "quote": "unified, network-wide view of on-shelf availability",
+   "for": "4 visible to headquarters (paraphrased)"
+  },
+  {
+   "case_id": "04-Best-Buy",
+   "pdf": "Best Buy case study _ Google Cloud.pdf",
+   "page": 4,
+   "quote": "100% of the logged customer voice and chat interactions",
+   "for": "4 visible to headquarters (paraphrased)"
+  },
+  {
+   "case_id": "01-Kroger",
+   "pdf": "05_84.51° improves collaboration and custo...with Databricks Notebooks _ Databricks.pdf",
+   "page": 4,
+   "quote": "rethink everything from the ground up",
+   "for": "6 point 1 (paraphrased)"
+  },
+  {
+   "case_id": "03-REWE",
+   "pdf": "03-REWE_Klopsch-2024.pdf",
+   "page": 5,
+   "quote": "es ist keine Person zu erkennen",
+   "for": "5 mistakes in B, data protection (paraphrased)"
+  },
+  {
+   "case_id": "03-Coupang",
+   "pdf": "03-Coupang_Yang-Cho-2023.pdf",
+   "page": 6,
+   "quote": "After discussing with relevant departments, we agreed that it would",
+   "for": "5 and 7, agreed error limit (paraphrased)"
+  },
+  {
+   "case_id": "01-Otto",
+   "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+   "page": 3,
+   "quote": "we created the role of a chief AI officer",
+   "for": "4 structures outside the application (paraphrased)"
+  },
+  {
+   "case_id": "01-Otto",
+   "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+   "page": 5,
+   "quote": "We have a large central AI hub",
+   "for": "4 structures outside the application (paraphrased)"
+  },
+  {
+   "case_id": "01-Rossmann",
+   "pdf": "01_ki-bei-rossmann.pdf",
+   "page": 1,
+   "quote": "ein von der Geschäftsführung eingesetztes interdisziplinäres KI-Team",
+   "for": "4 structures outside the application (paraphrased)"
+  },
+  {
+   "case_id": "02-ALDI-SÜD",
+   "pdf": "02-ALDI SÜD Germany_Tschan-et-al-2025-Inventory-Control.pdf",
+   "page": 3,
+   "quote": "External software developers contracted by ALDI to tackle these issues",
+   "for": "4 own development (paraphrased)"
+  },
+  {
+   "case_id": "03-JD.com",
+   "pdf": "03-JD.com_Maiello-2021.pdf",
+   "page": 2,
+   "quote": "commercial software proved too slow",
+   "for": "4 own development (paraphrased)"
+  },
+  {
+   "case_id": "04-Ocado",
+   "pdf": "Ocado_3.pdf",
+   "page": 2,
+   "quote": "it couldn’t solve everything",
+   "for": "4 own development (paraphrased)"
+  },
+  {
+   "case_id": "01-Tchibo",
+   "pdf": "02_Tchibo investiert in KI-Agenten.pdf",
+   "page": 2,
+   "quote": "Es gibt nichts auf dem Markt",
+   "for": "4 own development (paraphrased)"
+  },
+  {
+   "case_id": "01-REWE",
+   "pdf": "01_How AI helps us to analyse data and make better decisions — one.pdf",
+   "page": 2,
+   "quote": "provide digital feedback on whether the AI has recognised anomalies",
+   "for": "4 regular work from the business (paraphrased)"
+  },
+  {
+   "case_id": "01-Tchibo",
+   "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+   "page": 5,
+   "quote": "continuously refine the necessary documentation",
+   "for": "4 regular work from the business (paraphrased)"
+  },
+  {
+   "case_id": "02-Kotsovolos",
+   "pdf": "02-Kotsovolos_ToolsGroup-Kotsovolos-Case.pdf",
+   "page": 1,
+   "quote": "incorporating the commercial team's input",
+   "for": "4 regular work from the business (paraphrased)"
+  },
+  {
+   "case_id": "01-Tchibo",
+   "pdf": "03_How Agentic AI is Revolutionizing Collaboration at Tchibo.pdf",
+   "page": 4,
+   "quote": "gain access to various modern Large Language Models",
+   "for": "7 code 5, shared platform (paraphrased)"
+  },
+  {
+   "case_id": "03-REWE",
+   "pdf": "03-REWE_Klopsch-2024.pdf",
+   "page": 3,
+   "quote": "die Qualität hat im Endeffekt der Mitarbeiter vor Ort bestimmt",
+   "for": "4 move to a centre (paraphrased)"
+  },
+  {
+   "case_id": "03-REWE",
+   "pdf": "03-REWE_Klopsch-2024.pdf",
+   "page": 5,
+   "quote": "die zentrale Steuerung der Backkammern",
+   "for": "4 move to a centre (paraphrased)"
+  },
+  {
+   "case_id": "01-Otto",
+   "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+   "page": 5,
+   "quote": "Over 80 colleagues from different departments are also involved",
+   "for": "8 message 4, counterexample (paraphrased)"
+  },
+  {
+   "case_id": "01-Otto",
+   "pdf": "01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf",
+   "page": 5,
+   "quote": "providing clear governance guidelines",
+   "for": "8 message 4, counterexample (paraphrased)"
+  },
+  {
+   "case_id": "02-ShopRite",
+   "pdf": "02-ShopRite_Simbe-Robotics.pdf",
+   "page": 1,
+   "quote": "Generate prioritized daily task lists by department and vendor",
+   "for": "8 message 1 (paraphrased)"
+  },
+  {
+   "case_id": "02-ShopRite",
+   "pdf": "02-ShopRite_Swedberg-2023.pdf",
+   "page": 1,
+   "quote": "staff members walking through aisles checking stock and price labels",
+   "for": "8 message 1 (paraphrased)"
+  }
+ ],
+ "counts": [
+  {
+   "statement": "Codes that are the same in A and B (identical set for U4, C2, C4)",
+   "with_A_codes": "153 of 180",
+   "with_B_codes": "153 of 180",
+   "how": "A/Coding_results.csv against B/final/json, nine dimensions, 20 cases; same as Codes_vs_group.md"
+  },
+  {
+   "statement": "Process level where the AI acts",
+   "with_A_codes": "8 of 12",
+   "with_B_codes": "9 of 12",
+   "how": "A/Coding_results.csv, columns U2 x C1; python3 B/count.py cross U2 C1 --data B/final/json"
+  },
+  {
+   "statement": "Process level where the AI informs or proposes",
+   "with_A_codes": "1 of 7 (Kotsovolos)",
+   "with_B_codes": "0 of 7",
+   "how": "A/Coding_results.csv, columns U2 x C1; python3 B/count.py cross U2 C1 --data B/final/json"
+  },
+  {
+   "statement": "Task level where the AI informs or proposes",
+   "with_A_codes": "4 of 7",
+   "with_B_codes": "2 of 7",
+   "how": "A/Coding_results.csv, columns U2 x C1; python3 B/count.py cross U2 C1 --data B/final/json"
+  },
+  {
+   "statement": "Process level, AI acts without review / with human supervision",
+   "with_A_codes": "3 of 7 / 5 of 5",
+   "with_B_codes": "5 of 8 / 4 of 4",
+   "how": "A/Coding_results.csv, columns U2 x C1; python3 B/count.py cross U2 C1 --data B/final/json"
+  },
+  {
+   "statement": "Same relation with the two examples of the coding guide (Kotsovolos proposes, bonprix without review)",
+   "with_A_codes": "8 of 12 against 1 of 7 (unchanged, A follows the guide)",
+   "with_B_codes": "8 of 12 against 1 of 7",
+   "how": "U2 of 02-Kotsovolos and 04-bonprix replaced in the codes of B, then U2 x C1"
+  },
+  {
+   "statement": "Same relation, only Kotsovolos changed",
+   "with_A_codes": "9 of 13 against 0 of 6 (Kotsovolos acts)",
+   "with_B_codes": "8 of 11 against 1 of 8 (Kotsovolos proposes)",
+   "how": "U2 of 02-Kotsovolos replaced, then U2 x C1"
+  },
+  {
+   "statement": "Process level in the 17 cases where both codings place the AI on the same side",
+   "with_A_codes": "8 of 11 against 0 of 6",
+   "with_B_codes": "8 of 11 against 0 of 6",
+   "how": "cases with the same U2 group in A and B (not Kotsovolos, bonprix, Michaels), then C1"
+  },
+  {
+   "statement": "No role change reported: AI acts / AI informs or proposes",
+   "with_A_codes": "2 of 12 / 3 of 7",
+   "with_B_codes": "2 of 12 / 4 of 7",
+   "how": "A/Coding_results.csv, columns U2 x C2; python3 B/count.py cross U2 C2 --data B/final/json"
+  },
+  {
+   "statement": "No role change reported: users are customers, suppliers or partners / all other cases",
+   "with_A_codes": "4 of 6 / 2 of 14",
+   "with_B_codes": "5 of 7 / 2 of 13",
+   "how": "A/Coding_results.csv, columns U1 x C2; python3 B/count.py cross U1 C2 --data B/final/json"
+  },
+  {
+   "statement": "C2: tasks shift; new roles; none reported",
+   "with_A_codes": "14; 3; 6 of 20",
+   "with_B_codes": "13; 2; 7 of 20",
+   "how": "A/Coding_results.csv, columns C2; python3 B/count.py dim C2 --data B/final/json"
+  },
+  {
+   "statement": "Workforce effect reported; direction of work reported",
+   "with_A_codes": "3; 10 of 20",
+   "with_B_codes": "2; 6 of 20",
+   "how": "A/Coding_results.csv, columns workforce_effect, direction_of_work_change; python3 B/count.py dim workforce_effect --data B/final/json and dim direction_of_work_change"
+  },
+  {
+   "statement": "Process level: AI for staff (front-line, specialists) / for customers",
+   "with_A_codes": "7 of 12 / 2 of 4",
+   "with_B_codes": "7 of 12 / 2 of 5",
+   "how": "A/Coding_results.csv, columns U1 x C1; python3 B/count.py cross U1 C1 --data B/final/json"
+  },
+  {
+   "statement": "Process level: vendor products / all others",
+   "with_A_codes": "6 of 8 / 4 of 12",
+   "with_B_codes": "5 of 8 / 4 of 12",
+   "how": "A/Coding_results.csv, columns T2 x C1; python3 B/count.py cross T2 C1 --data B/final/json"
+  },
+  {
+   "statement": "GenAI: process level",
+   "with_A_codes": "3 of 5",
+   "with_B_codes": "2 of 5",
+   "how": "A/Coding_results.csv, columns genai x C1; python3 B/count.py cross genai C1 --data B/final/json"
+  },
+  {
+   "statement": "Process level or above: GenAI / no GenAI",
+   "with_A_codes": "3 of 5 / 8 of 11",
+   "with_B_codes": "2 of 5 / 8 of 12",
+   "how": "A/Coding_results.csv, columns genai x C1; python3 B/count.py cross genai C1 --data B/final/json"
+  },
+  {
+   "statement": "Training reported in GenAI cases",
+   "with_A_codes": "3 of 5",
+   "with_B_codes": "2 of 5",
+   "how": "A/Coding_results.csv, columns genai x C4; python3 B/count.py cross genai C4 --data B/final/json"
+  },
+  {
+   "statement": "Enablers: data and system foundation; joint team; training; governance rules; changed targets; AI unit",
+   "with_A_codes": "12; 13; 4; 2; 1; 3 of 20",
+   "with_B_codes": "14; 11; 3; 1; 1; 5 of 20",
+   "how": "A/Coding_results.csv, columns C4; python3 B/count.py dim C4 --data B/final/json"
+  },
+  {
+   "statement": "Data and system foundation: vendor / in-house",
+   "with_A_codes": "6 of 8 / 3 of 9",
+   "with_B_codes": "6 of 8 / 5 of 9",
+   "how": "A/Coding_results.csv, columns T2 x C4; python3 B/count.py cross T2 C4 --data B/final/json"
+  },
+  {
+   "statement": "Data and system foundation, strict reading: all cases; vendor / in-house",
+   "with_A_codes": "8 of 20; 4 of 8 / 2 of 9",
+   "with_B_codes": "9 of 20; 4 of 8 / 3 of 9",
+   "how": "T2 x C4 without the five weakest values named in B 6.7 (Otto, Shoeby, ShopRite, JD.com robots, Ocado)"
+  },
+  {
+   "statement": "Dedicated AI unit: in-house; in-house or acquired; all others",
+   "with_A_codes": "2 of 9; 3 of 10; 0 of 10",
+   "with_B_codes": "4 of 9; 5 of 10; 0 of 10",
+   "how": "A/Coding_results.csv, columns T2 x C4; python3 B/count.py cross T2 C4 --data B/final/json"
+  },
+  {
+   "statement": "Cases with an AI unit that have a new offering",
+   "with_A_codes": "2 of 3",
+   "with_B_codes": "2 of 5",
+   "how": "A/Coding_results.csv, columns C4 x C1; python3 B/count.py cross C4 C1 --data B/final/json"
+  },
+  {
+   "statement": "Cases with training that are at task level",
+   "with_A_codes": "3 of 4",
+   "with_B_codes": "1 of 3",
+   "how": "A/Coding_results.csv, columns C4 x C1; python3 B/count.py cross C4 C1 --data B/final/json"
+  },
+  {
+   "statement": "Above process level: live / partial rollout",
+   "with_A_codes": "3 of 13 / 0 of 7",
+   "with_B_codes": "3 of 12 / 0 of 7",
+   "how": "A/Coding_results.csv, columns U3 x C1; python3 B/count.py cross U3 C1 --data B/final/json"
+  },
+  {
+   "statement": "Process level or above: live / partial rollout",
+   "with_A_codes": "9 of 13 / 4 of 7",
+   "with_B_codes": "8 of 12 / 4 of 7",
+   "how": "A/Coding_results.csv, columns U3 x C1; python3 B/count.py cross U3 C1 --data B/final/json"
+  },
+  {
+   "statement": "Cases above process level without a reported role change",
+   "with_A_codes": "3 of 3 (Kroger, Coupang, JD.com chatbot)",
+   "with_B_codes": "3 of 3 (the same)",
+   "how": "A/Coding_results.csv, columns C1 x C2; python3 B/count.py cross C1 C2 --data B/final/json"
+  },
+  {
+   "statement": "Area 2: tasks shift; data and system foundation; process level",
+   "with_A_codes": "5; 5; 4 of 5",
+   "with_B_codes": "5; 5; 4 of 5",
+   "how": "A/Coding_results.csv, columns area, C2, C4, C1; python3 B/count.py grid --data B/final/json"
+  },
+  {
+   "statement": "Area 3: partial rollouts",
+   "with_A_codes": "3 of 5",
+   "with_B_codes": "3 of 5",
+   "how": "A/Coding_results.csv, columns area, U3; python3 B/count.py grid --data B/final/json"
+  },
+  {
+   "statement": "Complementarity goal at task level",
+   "with_A_codes": "6 of 8 (A leaves out Kroger, Best Buy and the JD.com chatbot, rule P7); 6 of 10 with all cases",
+   "with_B_codes": "5 of 11",
+   "how": "A/Cross_case_counts.md 5.12; python3 B/count.py cross U4 C1 --data B/final/json"
+  },
+  {
+   "statement": "Automation goal at process level",
+   "with_A_codes": "8 of 13 (rule P7); 2 of 5 without \"U4 inferred\"",
+   "with_B_codes": "9 of 15; 5 of 8 without \"U4 inferred\"",
+   "how": "A/Cross_case_counts.md 5.12 and 5.13; python3 B/count.py cross U4 C1 --data B/final/json [--drop-flag inferred]"
+  },
+  {
+   "statement": "Trigger technology limitation at process level",
+   "with_A_codes": "6 of 8",
+   "with_B_codes": "5 of 7, four of them inventory cases",
+   "how": "A/Coding_results.csv, columns trigger_type x C1; python3 B/count.py cross trigger_type C1 --data B/final/json"
+  },
+  {
+   "statement": "Cases with the trigger strategic pressure",
+   "with_A_codes": "5: Tchibo, Kroger, Otto, ALDI SÜD, REWE ovens",
+   "with_B_codes": "3: Tchibo, Kroger, ALDI SÜD",
+   "how": "A/Coding_results.csv, columns trigger_type; python3 B/count.py dim trigger_type --data B/final/json"
+  },
+  {
+   "statement": "Customers take over tasks",
+   "with_A_codes": "2 of 20",
+   "with_B_codes": "2 of 20",
+   "how": "A/Coding_results.csv, columns customer_role; python3 B/count.py dim customer_role --data B/final/json"
+  },
+  {
+   "statement": "Reported impact; named challenge",
+   "with_A_codes": "18 (not Otto, Ocado); 14 of 20",
+   "with_B_codes": "18 (not Otto, HOLMES); 12 of 20",
+   "how": "A/Coding_results.csv, columns reported_impact, main_challenge; python3 B/count.py dim reported_impact --data B/final/json and dim main_challenge"
+  },
+  {
+   "statement": "Customer engagement and experience: goal and also reported",
+   "with_A_codes": "3 of 11",
+   "with_B_codes": "9 of 14",
+   "how": "A/Coding_results.csv, columns intended_outcome, reported_impact; python3 B/count.py cross intended_outcome reported_impact --data B/final/json"
+  },
+  {
+   "statement": "Cost and efficiency: goal and also reported",
+   "with_A_codes": "7 of 9",
+   "with_B_codes": "8 of 10",
+   "how": "A/Coding_results.csv, columns intended_outcome, reported_impact; python3 B/count.py cross intended_outcome reported_impact --data B/final/json"
+  },
+  {
+   "statement": "Customer effect with a figure for the retailer's own customers",
+   "with_A_codes": "3: Sam's Club, Best Buy, Michaels",
+   "with_B_codes": "3: the same",
+   "how": "own reading of the PDFs for all cases with a reported customer effect; see quotes for 3.3"
+  },
+  {
+   "statement": "Cost and efficiency effects of B that come with a figure",
+   "with_A_codes": "not counted",
+   "with_B_codes": "8 of 8",
+   "how": "own reading of the PDFs; see quotes for 3.3"
+  },
+  {
+   "statement": "Cases without an independent source; with two",
+   "with_A_codes": "9; 5 of 20",
+   "with_B_codes": "12; 4 of 20",
+   "how": "A/Coding_results.csv, columns independent_sources; python3 B/count.py dim evidence --data B/final/json; number of sources with independent = true in B/final/json"
+  },
+  {
+   "statement": "No challenge named: without / with an independent source",
+   "with_A_codes": "5 of 9 / 1 of 11",
+   "with_B_codes": "8 of 12 / 0 of 8",
+   "how": "A/Coding_results.csv, columns independent_sources, main_challenge; python3 B/count.py cross evidence main_challenge --data B/final/json"
+  },
+  {
+   "statement": "Named goals for which an effect of the same kind is reported",
+   "with_A_codes": "25 of 45",
+   "with_B_codes": "30 of 44",
+   "how": "A/Coding_results.csv, columns intended_outcome, reported_impact, summed over all cases; python3 B/count.py cross intended_outcome reported_impact --data B/final/json"
+  },
+  {
+   "statement": "U3 values with a date flag",
+   "with_A_codes": "19 of 20 (not Best Buy)",
+   "with_B_codes": "not recounted",
+   "how": "A/Coding_results.csv, column flags, text \"U3: state as of\""
+  },
+  {
+   "statement": "Cases that stay together in A's five patterns and B's four forms",
+   "with_A_codes": "15 of 20",
+   "with_B_codes": "15 of 20",
+   "how": "A section 8 against B 7.1; A pattern A = form C, B = A, C = B, D and E = D"
+  }
+ ]
+}

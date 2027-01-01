@@ -189,4 +189,4 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 **Rule:** Coding guide, section 5; decision list A2 and A3; questions 3 and 4 in section 6.
 
 - **Decision:** Change to: Tasks shift within roles (Max, 2027-01-01)
-- **Reason:** The ambassador program belongs to ogGPT, because ogGPT is the GenAI tool for all employees. More than 80 colleagues keep their job and take on extra tasks. This departs from both codings, which leave the program out because it is company-wide.
+- **Reason:** The ambassador program belongs to ogGPT, because ogGPT is the GenAI tool for all employees. More than 80 colleagues keep their job and take on extra tasks. This departs from both codings: this sheet had counted the program only as training (C4), and the second coding leaves it out because it is company-wide.

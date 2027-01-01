@@ -139,6 +139,8 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Coding guide, section 7 (trigger = the reason, intended outcome = the goal) and section 2 (no guessing).
 
+**Standard set for 01-Rossmann (Max, 2027-01-01):** only a reason the source itself names counts as trigger, an aim does not.
+
 - **Decision:**
 - **Reason:**
 

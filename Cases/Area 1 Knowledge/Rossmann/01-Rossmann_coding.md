@@ -42,7 +42,7 @@ The PDFs of sources 2 and 3 were made searchable with OCR (2026-12-14); page num
 | U4 Value logic *(non-exclusive)* | Automation | Bremmer (2026), 02_….pdf, p. 1; "Um Servicemitarbeiter zu entlasten, übernehmen KI-Agenten" the store support | | Named as a goal, not inferred. Possible second logic, complementarity: store staff are relieved and "could" spend more time with customers (p. 4); stated as an expectation, not coded. |
 | C1 Level of change | Process level | Bremmer (2026), 02_….pdf, p. 2; Rossmann "hat den telefonbasierten Filial-Support durch eine agentische" AI-based mobile app replaced | | Which: the sequence of the internal support process is redesigned (phone intake replaced by AI-first intake and handover of prepared cases). Second reading: task level (steps inside the support process). See question 3. |
 | C2 Roles *(non-exclusive)* | Tasks shift within roles; New roles | Tasks: Bremmer (2026), 02_….pdf, p. 2; service staff receive "vollständig aufbereiteter Fälle" instead of phone calls; p. 5; AI-written knowledge articles "von den Mitarbeitern im Filial-Support überprüft und gezielt optimiert". New roles: p. 3; "drei sogenannte Wissensmanager, die sich ausschließlich darum kümmern" | | New roles, type: AI trainer (they create and optimise the content the voice agent uses). Context engineers were "eingesetzt" for about two weeks to revise ~18,000 service descriptions (p. 5); not coded as a new role, because the source does not say the role is new or lasting. See question 1. |
-| C4 Organizational enablers *(non-exclusive)* | Cross-functional or partner team; Data and system foundation; Governance rules | Data: Bremmer (2026), 02_….pdf, p. 5; "Zum einen musste Rossmann die Datenbasis deutlich verbessern"; ~3,000 tickets from the old system turned into knowledge articles; ~18,000 service descriptions revised. Team: p. 5; "Metzner und sein Team analysierten rund 3.000 Tickets", then store-support staff reviewed the articles | | Owner: IT (managing director IT and HR). Not coded for the case: the interdisciplinary AI team (HR, IT, communications) and prompt trainings of 2024 concern Rossmann's AI programme overall (Dirk Rossmann GmbH, 2024, pp. 1–2); learning paths, upskilling and reskilling are planned (Bremmer, 2026, p. 6) and go to scale and outlook. The cross-functional team rests on one passage (IT team plus store-support staff); weak. |
+| C4 Organizational enablers *(non-exclusive)* | Cross-functional or partner team; Data and system foundation | Data: Bremmer (2026), 02_….pdf, p. 5; "Zum einen musste Rossmann die Datenbasis deutlich verbessern"; ~3,000 tickets from the old system turned into knowledge articles; ~18,000 service descriptions revised. Team: p. 5; "Metzner und sein Team analysierten rund 3.000 Tickets", then store-support staff reviewed the articles | | Owner: IT (managing director IT and HR). Not coded for the case: the interdisciplinary AI team (HR, IT, communications) and prompt trainings of 2024 concern Rossmann's AI programme overall (Dirk Rossmann GmbH, 2024, pp. 1–2); learning paths, upskilling and reskilling are planned (Bremmer, 2026, p. 6) and go to scale and outlook. The cross-functional team rests on one passage (IT team plus store-support staff); weak. |
 
 ## 4 Case profile
 
@@ -51,7 +51,7 @@ The PDFs of sources 2 and 3 were made searchable with OCR (2026-12-14); page num
 | AI details | Data basis | Main: knowledge articles generated with AI from ~3,000 tickets of the old support system; second: service descriptions of ~18,000 products; earlier: manuals and instructions (2024). Personal data: not reported. Ownership and origin: own. Integration: ServiceNow RSM, followed by ITSM, HR and an employee portal | Bremmer (2026), pp. 2, 5; Dirk Rossmann GmbH (2024), p. 2 | |
 | AI details | Technique and GenAI | Agentic system of several agents behind a voice agent; natural-language conversation; image scans and product recognition. GenAI: yes. Named model: not reported. Vendor: ServiceNow (Now Assist, Retail Service Management) | Bremmer (2026), pp. 2, 4 | |
 | Starting point | Segment and country | Beauty (drugstore); DE | Workbook R27; Bremmer (2026), p. 2 | |
-| Starting point | Trigger | Telephone-based store support was slow and tied up service staff. Type: manual effort; volume or capacity pressure | Bremmer (2026), pp. 1–2 | |
+| Starting point | Trigger | Not reported. The sources name only aims (relief for service staff, easier work in the stores), not why the project started | Bremmer (2026), pp. 1–2 | |
 | Starting point | Intended outcome | Employee productivity (relieve service and store staff, faster processes); customer engagement and experience (more time for customers, expected) | Bremmer (2026), pp. 1, 4 | |
 | Results | Reported impact | Employee productivity. Main KPI: hit rate of the system 95 % (C, May 2026), up from 54 % at the start and 94 % after about three weeks of rework; problems reported "in Sekunden statt in Minuten" (C) | Bremmer (2026), pp. 2, 4–5 | |
 | Results | Main challenge | Data quality and integration: quality of knowledge articles and service descriptions; ambiguous requests ("Tür kaputt") | Bremmer (2026), p. 5 | |
@@ -63,7 +63,7 @@ The PDFs of sources 2 and 3 were made searchable with OCR (2026-12-14); page num
 
 ## 6 Questions for the group
 
-*State of 2026-12-14, restored on 2027-01-01. Question 2 is now on the group's decision list (`Cross_case_joint/4_Decision_list.md`, B6); questions 1, 3, 4 and 5 are not.*
+*State of 2026-12-14, restored on 2027-01-01. Question 2 is now on the group's decision list (`Cross_case_joint/4_Decision_list.md`, B6); questions 1, 3, 4 and 5 are not. Max's answers of 2027-01-01 to questions 1, 2 and 3 are in section 10; questions 4 and 5 are still open.*
 
 1. **Knowledge managers: C2 or C4?** The coding guide, section 5, says work on the AI itself goes to C4 (or the profile), while section 6 names "01-Rossmann knowledge managers" as an anchor for C2 new roles. The knowledge managers maintain the content the voice agent uses. Coded as C2 new roles, following the anchor. Which rule applies?
 2. **U2:** acts without review (no review of the AI's intake and answers is described; analogy to 04-Ocado) or acts with human supervision (service staff take over every prepared case)?
@@ -76,8 +76,8 @@ The PDFs of sources 2 and 3 were made searchable with OCR (2026-12-14); page num
 | | |
 | --- | --- |
 | Tool and model | Claude (Claude Code); model: *(Max)* |
-| What the AI did | First draft of all values, evidence and notes from the three PDFs in the case folder (OCR text layer of sources 2 and 3). Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. On 2027-01-01 Claude added section 10, restored section 6 from the version of 2026-12-14 and corrected one quote in section 4 ("hybride Organisation"); no coded value was changed. |
-| Own check | *(Max: which values and passages you checked against the PDFs, and when)* |
+| What the AI did | First draft of all values, evidence and notes from the three PDFs in the case folder (OCR text layer of sources 2 and 3). Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. On 2027-01-01 Claude added section 10, restored section 6 from the version of 2026-12-14 and corrected one quote in section 4 ("hybride Organisation"); no coded value was changed. The same day Claude showed Max the passages for seven points, Max decided, and Claude entered the decisions and worded the reasons (section 10); one value changed: trigger. |
+| Own check | In progress. 2027-01-01: Max decided U2, U4, C1, C2, C4, trigger and main challenge on the passages in section 10. Still open: T1, T2, U1, U3 and the other ten profile fields. |
 
 ## 8 The case in five sentences
 
@@ -86,7 +86,7 @@ Rossmann replaced its telephone-based support for store staff with an agentic mo
 ## 9 Summary row for `Coding_results.csv`
 
 ```
-01-Rossmann,1,Max,Rossmann,"AI knowledge base for store support, RossmannGPT and “Chat with your Data”",R27,Generate and converse,Vendor product,Front-line staff,AI acts without review,Partial rollout,Automation,Process level,Tasks shift within roles; New roles,Cross-functional or partner team; Data and system foundation,own,yes,Beauty,DE,manual effort; volume or capacity pressure,employee productivity; customer engagement and experience,employee productivity,data quality and integration,1,"2340 stores; 2025",unchanged or no customer part,not reported,not reported,"main application: store support (others: RossmannGPT, Chat with your Data); T2: state as of 2026-05-26; U3: state as of 2026-05-26",draft,
+01-Rossmann,1,Max,Rossmann,"AI knowledge base for store support, RossmannGPT and “Chat with your Data”",R27,Generate and converse,Vendor product,Front-line staff,AI acts without review,Partial rollout,Automation,Process level,Tasks shift within roles; New roles,Cross-functional or partner team; Data and system foundation,own,yes,Beauty,DE,not reported,employee productivity; customer engagement and experience,employee productivity,data quality and integration,1,"2340 stores; 2025",unchanged or no customer part,not reported,not reported,"main application: store support (others: RossmannGPT, Chat with your Data); T2: state as of 2026-05-26; U3: state as of 2026-05-26",draft,
 ```
 
 ## 10 Comparison with the second coding
@@ -94,6 +94,8 @@ Rossmann replaced its telephone-based support for store staff with an agentic mo
 Prepared by Claude on 2027-01-01 for the coder's check; no coded value was changed. "Second coding" is the final coding of analysis 2 (`Cross_Case_Analysis_2/4_Final_coding/01-Rossmann_final.md`). Both codings were drafted with Claude, so the second one is another opinion, not a referee: the passage decides.
 
 For each point, fill in "Decision" (keep, change to …, or ask the group) and "Reason". Changed values then go into section 3 or 4, section 9 and `Coding_results.csv`. "Decision list" means `Cross_case_joint/4_Decision_list.md`.
+
+**Decided on 2027-01-01.** Claude showed the passages and the possible readings in a chat, Max chose, and Claude worded the reasons from the reading Max chose. One value changed: trigger.
 
 ### 10.1 Values that differ (3)
 
@@ -108,8 +110,8 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Coding guide, section 6 (U4: "every logic the sources name as a goal").
 
-- **Decision:**
-- **Reason:**
+- **Decision:** Keep: Automation (Max, 2027-01-01)
+- **Reason:** More time for customers is an expectation ("könnten"), not a goal the source names.
 
 #### Trigger (case profile)
 
@@ -122,8 +124,8 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Coding guide, section 7 (trigger = the reason, intended outcome = the goal) and section 2 (no guessing).
 
-- **Decision:**
-- **Reason:**
+- **Decision:** Change to "not reported" (Max, 2027-01-01)
+- **Reason:** The sources name only aims, not why the project started. Only a reason the source itself names counts as trigger; the same standard applies to Otto and REWE.
 
 #### Main challenge (case profile)
 
@@ -136,8 +138,8 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Coding guide, section 7 (main challenge: "what the sources name").
 
-- **Decision:**
-- **Reason:**
+- **Decision:** Keep: data quality and integration (Max, 2027-01-01)
+- **Reason:** The low first hit rate was the result of weak knowledge articles and service descriptions (p. 5), not a challenge of its own.
 
 ### 10.2 Same value, but uncertain (1)
 
@@ -153,5 +155,15 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Coding guide, section 6 (U2: 04-Ocado's sorting counts as without review); decision list B6; question 2 in section 6.
 
-- **Decision:**
-- **Reason:**
+- **Decision:** Keep: AI acts without review (Max, 2027-01-01)
+- **Reason:** The AI answers and forwards requests, and no check is described. Forwarding counts as without review even if people then work on the cases.
+
+### 10.3 Further codes the coder checked (3)
+
+Both codings have the same value here. The three points were checked because much of the joint analysis rests on them (C1, C2) or because the coder had added a value (C4).
+
+| Dimension | Decision (Max, 2027-01-01) | Reason |
+| --- | --- | --- |
+| C1 Level of change | Keep: Process level | The sequence is new: an app instead of the phone, the AI takes the request and prepares the case, then people take over (Bremmer, 2026, p. 2). Answers question 3 in section 6. |
+| C2 Roles | Keep: Tasks shift within roles; New roles | The three knowledge managers (Bremmer, 2026, p. 3) are the example for new roles in section 6 of the coding guide. Answers question 1 in section 6. |
+| C4 Organizational enablers | Keep: Cross-functional or partner team; Data and system foundation | Governance rules was added and taken out again on 2027-01-01. The review of the AI-written articles had a time frame of 14 days and is not described as a rule (Bremmer, 2026, p. 5). The statement that people make the final decisions concerns the whole company (Dirk Rossmann GmbH, 2024, p. 2). |

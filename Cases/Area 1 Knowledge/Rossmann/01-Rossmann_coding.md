@@ -10,7 +10,7 @@
 | Coded by | Max (first draft by Claude, see section 7) |
 | Date | 2026-12-14 |
 | Folder version used | 00_Framework v1.0 |
-| Coding status | checked by Max |
+| Coding status | checked against all PDFs |
 
 ## 1 Main application
 
@@ -20,9 +20,9 @@ Coded: **AI-supported store support** – the knowledge base and AI agents that 
 
 | No. | Citation key | PDF file name | In workbook (yes/no) | Source type | Independent (yes/no) | Date of the source | Read and checked personally (date) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Dirk Rossmann GmbH (2024) | 01_ki-bei-rossmann.pdf | yes | Co | no | 2024-08-15 | *(Max)* |
-| 2 | Bremmer (2026) | 02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf | yes | TP | yes, but its statements on the case come from an interview with Rossmann's managing director IT and HR at a ServiceNow customer event; figures are company figures | 2026-05-26 | *(Max)* |
-| 3 | Retail-News (2026) | 03_ROSSMANN erleichtert Datenanalysen mit KI-gestützter Abfrageplattform.pdf | yes | TP | yes by type; built on quotes of three Rossmann managers; concerns another application ("Chat with your Data") | 2026-10-15 | *(Max)* |
+| 1 | Dirk Rossmann GmbH (2024) | 01_ki-bei-rossmann.pdf | yes | Co | no | 2024-08-15 | 2027-01-01 (Max) |
+| 2 | Bremmer (2026) | 02_Rossmann skaliert KI-Agenten im Filial-Support _ CIO DE.pdf | yes | TP | yes, but its statements on the case come from an interview with Rossmann's managing director IT and HR at a ServiceNow customer event; figures are company figures | 2026-05-26 | 2027-01-01 (Max) |
+| 3 | Retail-News (2026) | 03_ROSSMANN erleichtert Datenanalysen mit KI-gestützter Abfrageplattform.pdf | yes | TP | yes by type; built on quotes of three Rossmann managers; concerns another application ("Chat with your Data") | 2026-10-15 | 2027-01-01 (Max) |
 
 The PDFs of sources 2 and 3 were made searchable with OCR (2026-12-14); page numbers are unchanged.
 
@@ -52,10 +52,10 @@ The PDFs of sources 2 and 3 were made searchable with OCR (2026-12-14); page num
 | AI details | Technique and GenAI | Agentic system of several agents behind a voice agent; natural-language conversation; image scans and product recognition. GenAI: yes. Named model: not reported. Vendor: ServiceNow (Now Assist, Retail Service Management) | Bremmer (2026), pp. 2, 4 | |
 | Starting point | Segment and country | Beauty (drugstore); DE | Workbook R27; Bremmer (2026), p. 2 | |
 | Starting point | Trigger | Not reported. The sources name only aims (relief for service staff, easier work in the stores), not why the project started | Bremmer (2026), pp. 1–2 | |
-| Starting point | Intended outcome | Employee productivity (relieve service and store staff, faster processes); customer engagement and experience (more time for customers, expected) | Bremmer (2026), pp. 1, 4 | |
+| Starting point | Intended outcome | Employee productivity (relieve service and store staff, faster processes); customer engagement and experience (customers are to benefit when store work gets easier: "davon profitieren am Ende auch unsere Kunden") | Bremmer (2026), pp. 1, 2, 4 | |
 | Results | Reported impact | Employee productivity. Main KPI: hit rate of the system 95 % (C, May 2026), up from 54 % at the start and 94 % after about three weeks of rework; problems reported "in Sekunden statt in Minuten" (C) | Bremmer (2026), pp. 2, 4–5 | |
 | Results | Main challenge | Data quality and integration: quality of knowledge articles and service descriptions; ambiguous requests ("Tür kaputt") | Bremmer (2026), p. 5 | |
-| Results | Evidence level | Source types Co, TP, TP. Independent sources for the main application: 1 (Bremmer, 2026), whose case statements and figures come from the company (interview at a ServiceNow event). Source type of the change evidence: TP, repeats Co. Coding status: draft. No forecast gains | Section 2 | |
+| Results | Evidence level | Source types Co, TP, TP. Independent sources for the main application: 1 (Bremmer, 2026), whose case statements and figures come from the company (interview at a ServiceNow event). Source type of the change evidence: TP, repeats Co. Coding status: checked against all PDFs. No forecast gains | Section 2 | |
 | Results | Scale and outlook | Germany: >2,340 stores, >35,000 people (C, 2026); RSM live since mid-2025 after about nine months of introduction. Outlook: voice agent to Switzerland within four to six weeks, then Spain; ITOM and RSO (task management for store managers) planned for 2026; "hybride Organisation" (hybrid organisation) with bookable and personal agents; learning paths, upskilling, reskilling planned. Earlier state: 2024 chatbot giving store staff access to manuals by text or voice | Bremmer (2026), pp. 2, 4–6; Dirk Rossmann GmbH (2024), p. 2 | state as of 2026-05-26 |
 | Results | Customer role | Unchanged or no customer part (internal application) | Bremmer (2026), p. 2 | |
 | Results | Workforce effect | Not reported | – | |
@@ -63,7 +63,7 @@ The PDFs of sources 2 and 3 were made searchable with OCR (2026-12-14); page num
 
 ## 6 Questions for the group
 
-*State of 2026-12-14, restored on 2027-01-01. Question 2 is now on the group's decision list (`Cross_case_joint/4_Decision_list.md`, B6); questions 1, 3, 4 and 5 are not. Max's answers of 2027-01-01 to questions 1, 2 and 3 are in section 10; questions 4 and 5 are still open.*
+*State of 2026-12-14, restored on 2027-01-01. Question 2 is now on the group's decision list (`Cross_case_joint/4_Decision_list.md`, B6); questions 1, 3, 4 and 5 are not. Max's answers of 2027-01-01: question 1: new roles (C2), as in section 6 of the coding guide; question 2: without review (section 10); question 3: process level; question 4: the state of 2026 counts (rule P8). Question 5 is still open.*
 
 1. **Knowledge managers: C2 or C4?** The coding guide, section 5, says work on the AI itself goes to C4 (or the profile), while section 6 names "01-Rossmann knowledge managers" as an anchor for C2 new roles. The knowledge managers maintain the content the voice agent uses. Coded as C2 new roles, following the anchor. Which rule applies?
 2. **U2:** acts without review (no review of the AI's intake and answers is described; analogy to 04-Ocado) or acts with human supervision (service staff take over every prepared case)?
@@ -76,8 +76,8 @@ The PDFs of sources 2 and 3 were made searchable with OCR (2026-12-14); page num
 | | |
 | --- | --- |
 | Tool and model | Claude (Claude Code); model: *(Max)* |
-| What the AI did | First draft of all values, evidence and notes from the three PDFs in the case folder (OCR text layer of sources 2 and 3). Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. On 2027-01-01 Claude added section 10, restored section 6 from the version of 2026-12-14 and corrected one quote in section 4 ("hybride Organisation"); no coded value was changed. The same day Claude showed Max the passages for seven points, Max decided, and Claude entered the decisions and worded the reasons (section 10); one value changed: trigger. |
-| Own check | In progress. 2027-01-01: Max decided U2, U4, C1, C2, C4, trigger and main challenge on the passages in section 10. Still open: T1, T2, U1, U3 and the other ten profile fields. |
+| What the AI did | First draft of all values, evidence and notes from the three PDFs in the case folder (OCR text layer of sources 2 and 3). Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. On 2027-01-01 Claude added section 10, restored section 6 from the version of 2026-12-14 and corrected one quote in section 4 ("hybride Organisation"); no coded value was changed. The same day Claude showed Max the passages for eleven points, Max decided, and Claude entered the decisions and worded the reasons (section 10); one value changed: trigger. |
+| Own check | 2027-01-01 (Max): all three PDFs read, all nine dimensions and twelve profile fields checked. One value changed: trigger. For intended outcome, the passage for customers was replaced (p. 2 instead of p. 4). |
 
 ## 8 The case in five sentences
 
@@ -86,7 +86,7 @@ Rossmann replaced its telephone-based support for store staff with an agentic mo
 ## 9 Summary row for `Coding_results.csv`
 
 ```
-01-Rossmann,1,Max,Rossmann,"AI knowledge base for store support, RossmannGPT and “Chat with your Data”",R27,Generate and converse,Vendor product,Front-line staff,AI acts without review,Partial rollout,Automation,Process level,Tasks shift within roles; New roles,Cross-functional or partner team; Data and system foundation,own,yes,Beauty,DE,not reported,employee productivity; customer engagement and experience,employee productivity,data quality and integration,1,"2340 stores; 2025",unchanged or no customer part,not reported,not reported,"main application: store support (others: RossmannGPT, Chat with your Data); T2: state as of 2026-05-26; U3: state as of 2026-05-26",draft,
+01-Rossmann,1,Max,Rossmann,"AI knowledge base for store support, RossmannGPT and “Chat with your Data”",R27,Generate and converse,Vendor product,Front-line staff,AI acts without review,Partial rollout,Automation,Process level,Tasks shift within roles; New roles,Cross-functional or partner team; Data and system foundation,own,yes,Beauty,DE,not reported,employee productivity; customer engagement and experience,employee productivity,data quality and integration,1,"2340 stores; 2025",unchanged or no customer part,not reported,not reported,"main application: store support (others: RossmannGPT, Chat with your Data); T2: state as of 2026-05-26; U3: state as of 2026-05-26",checked against all PDFs,
 ```
 
 ## 10 Comparison with the second coding

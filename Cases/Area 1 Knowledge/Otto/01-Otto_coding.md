@@ -2,7 +2,7 @@
 
 | | |
 | --- | --- |
-| Case ID | 01-Otto (fifth place in Area 1; still listed as 01-[Max] in `Coding_results.csv`) |
+| Case ID | 01-Otto (fifth place in Area 1) |
 | Row in `Use_Case_List.xlsx` | R16 |
 | Company | OTTO (Otto Group) |
 | Use-case title | Internal GenAI assistant "ogGPT" for employees |
@@ -10,7 +10,7 @@
 | Coded by | Max (first draft by Claude, see section 7) |
 | Date | 2026-12-14 |
 | Folder version used | 00_Framework v1.0 |
-| Coding status | draft |
+| Coding status | checked against all PDFs |
 
 ## 1 Main application
 
@@ -22,7 +22,7 @@ Not coded (notes only): OTTO's other AI applications named in the same interview
 
 | No. | Citation key | PDF file name | In workbook (yes/no) | Source type | Independent (yes/no) | Date of the source | Read and checked personally (date) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Müller-Wünsch et al. (2025) | 01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf | yes | Ac* (interview with OTTO's CIO, who is the first author; MIS Quarterly Executive 24(3), 287–291) | no | 2025-09 | *(Max)* |
+| 1 | Müller-Wünsch et al. (2025) | 01_(Gen)AI First_ at OTTO Germany_s Largest Online Store (MIS Quarterly).pdf | yes | Ac* (interview with OTTO's CIO, who is the first author; MIS Quarterly Executive 24(3), 287–291) | no | 2025-09 | 2027-01-01 (Max) |
 
 Pages cited are the printed journal pages; PDF page = printed page − 285 (p. 287 = PDF p. 2). The PDF has a text layer; no OCR was needed.
 
@@ -41,21 +41,21 @@ Pages cited are the printed journal pages; PDF page = printed page − 285 (p. 2
 | U3 Maturity | Live at scale | Müller-Wünsch et al. (2025), 01_….pdf, p. 289; "available to all employees"; "The AI processes over 3,000 queries every day" | state as of 2025-09 | No limit named. |
 | U4 Value logic *(non-exclusive)* | Complementarity of people and AI | Müller-Wünsch et al. (2025), 01_….pdf, p. 289; ogGPT "supports our employees in their everyday work"; p. 288: it "enabled our employees to use GenAI securely"; p. 291: "Our goal is to familiarize employees with the use of ogGPT" | U4 inferred | The source names no value logic for ogGPT. P2: the AI supports people who still decide → complementarity. "Scaling processes without having to scale our workforce" (p. 291) refers to AI and GenAI at OTTO overall, not to ogGPT. |
 | C1 Level of change | Task level | Müller-Wünsch et al. (2025), 01_….pdf, p. 288; "For many, this was the start of a new way of working"; p. 291: use went from at least weekly to an expected everyday use | | Thin: no task or process is named. Second reading: not reported. See question 2. |
-| C2 Roles *(non-exclusive)* | none reported | – | | Not coded, because they concern OTTO's AI programme overall: the chief AI officer, whose task is a "comprehensive AI strategy" (p. 288); the chief tech transformation officer, who "drives the GenAI transformation" (p. 290); the "Pushing AI" team (p. 290). The GenAI ambassadors are coded as C4 (question 4). Consequence for the threshold: question 3. |
-| C4 Organizational enablers *(non-exclusive)* | Governance rules; Training and enablement | Governance: Müller-Wünsch et al. (2025), 01_….pdf, p. 290; IT provides "a secure infrastructure (such as our internal GenAI solution “ogGPT”)", "clear governance guidelines and a data protection-compliant framework for the use of generative AI". Training: p. 290; "offering prompt training"; "Over 80 colleagues from different departments" in the "company-wide GenAI ambassador program", a "train-the-trainer approach" for GenAI use | | The governance guidelines and the ambassador programme cover GenAI use in general, with ogGPT named as the GenAI tool for employees. Not coded: mandatory AI training for managers and the hub-and-spoke AI organisation with "more than 100 AI experts" (pp. 288, 290), which concern AI at OTTO overall (question 5). Owner: IT, which provides ogGPT as infrastructure for the business units (p. 290). |
+| C2 Roles *(non-exclusive)* | Tasks shift within roles | Müller-Wünsch et al. (2025), 01_….pdf, p. 290; "Over 80 colleagues from different departments" in the "company-wide GenAI ambassador program" build expertise, share practices and are "actively channeling business needs into the development group" | | Coder's decision (Max, 2027-01-01): the program belongs to ogGPT, because ogGPT is the GenAI tool for all employees. Extra tasks in an unchanged job, so not New roles. Second reading: none reported, because the program is company-wide (second coding; coding guide, section 5). Not coded, because they concern OTTO's AI programme overall: the chief AI officer, whose task is a "comprehensive AI strategy" (p. 288); the chief tech transformation officer, who "drives the GenAI transformation" (p. 290); the "Pushing AI" team (p. 290). |
+| C4 Organizational enablers *(non-exclusive)* | Cross-functional or partner team; Governance rules; Training and enablement; Data and system foundation | Governance: Müller-Wünsch et al. (2025), 01_….pdf, p. 290; IT provides "a secure infrastructure (such as our internal GenAI solution “ogGPT”)", "clear governance guidelines and a data protection-compliant framework for the use of generative AI". Training: p. 290; "offering prompt training"; "Over 80 colleagues from different departments" in the "company-wide GenAI ambassador program", a "train-the-trainer approach" for GenAI use. Team: p. 290; the ambassadors come from different departments and are "actively channeling business needs into the development group". Data: p. 289; "ogGPT has connectors to the Otto Group's apps too"; answers are "based on a secure database" | | The governance guidelines and the ambassador programme cover GenAI use in general, with ogGPT named as the GenAI tool for employees. Not coded: mandatory AI training for managers and the hub-and-spoke AI organisation with "more than 100 AI experts" (pp. 288, 290), which concern AI at OTTO overall (question 5). Owner: IT, which provides ogGPT as infrastructure for the business units (p. 290). The team follows from counting the ambassador programme to the case (see C2). Data and system foundation rests on the link to existing systems alone; weak, depends on the group's decision B2. |
 
 ## 4 Case profile
 
 | Block | Field | Value | Evidence | Flags |
 | --- | --- | --- | --- | --- |
-| AI details | Data basis | Main: employees' prompts; second: a "secure database" and connectors to the Otto Group's apps. Personal data: not reported. Ownership: own. Origin: own; third-party model (OpenAI). Integration: connectors to Otto Group apps; runs in OTTO's own infrastructure | Müller-Wünsch et al. (2025), pp. 288–289 | |
+| AI details | Data basis | Main: employees' prompts; second: a "secure database" and connectors to the Otto Group's apps. Personal data: not reported. Ownership: own. Origin: own (linked to the group's own apps; what the database holds is not described). Integration: connectors to Otto Group apps; runs in OTTO's own infrastructure | Müller-Wünsch et al. (2025), pp. 288–289 | |
 | AI details | Technique and GenAI | LLM-based assistant for text and image creation; "can use different models too". GenAI: yes. Named model: OpenAI model. Vendor: OpenAI (model) | Müller-Wünsch et al. (2025), p. 289 | |
 | Starting point | Segment and country | General merchandise / e-commerce; DE | Workbook R16; Müller-Wünsch et al. (2025), p. 287 | |
 | Starting point | Trigger | The spread of GenAI since the end of 2022 made AI "tangible" for many; OTTO wanted employees to use GenAI securely and in line with data protection. Type: strategic pressure | Müller-Wünsch et al. (2025), p. 288 | |
 | Starting point | Intended outcome | Employee productivity (support in everyday work; individual productivity, stated for GenAI training in general) | Müller-Wünsch et al. (2025), pp. 289–290 | |
 | Results | Reported impact | Not reported: "It is still too early" for productivity or cost figures. Usage: over 3,000 queries and up to 1,700 images per day (C, Sept 2025) | Müller-Wünsch et al. (2025), pp. 289, 291 | |
 | Results | Main challenge | None reported for ogGPT | – | |
-| Results | Evidence level | Source type Ac*. Independent sources: 0. Source type of the change evidence: Ac* (statements of the CIO). Coding status: draft. Usage figures only | Section 2 | |
+| Results | Evidence level | Source type Ac*. Independent sources: 0. Source type of the change evidence: Ac* (statements of the CIO). Coding status: checked against all PDFs. Usage figures only | Section 2 | |
 | Results | Scale and outlook | All employees of the Otto Group (36,300 worldwide; OTTO about 5,300 in Germany); over 3,000 queries and up to 1,700 images per day (C, 2025); start year not stated. Outlook: from use "at least once a week" to everyday use | Müller-Wünsch et al. (2025), pp. 287, 289, 291 | |
 | Results | Customer role | Unchanged or no customer part (internal tool) | Müller-Wünsch et al. (2025), p. 289 | |
 | Results | Workforce effect | Not reported for ogGPT | – | |
@@ -63,7 +63,7 @@ Pages cited are the printed journal pages; PDF page = printed page − 285 (p. 2
 
 ## 6 Questions for the group
 
-*State of 2026-12-14, restored on 2027-01-01. Now on the group's decision list (`Cross_case_joint/4_Decision_list.md`): question 1 (B9), 2 (A1, B6), 3 (A2), 4 (A3, names only Tchibo) and 5 (B2). Question 6 is not.*
+*State of 2026-12-14, restored on 2027-01-01. Now on the group's decision list (`Cross_case_joint/4_Decision_list.md`): question 1 (B9), 2 (A1, B6), 3 (A2), 4 (A3, names only Tchibo) and 5 (B2). Question 6 is not. Max's answers of 2027-01-01: question 1: keep the value with its flag; question 2: Task level stays, marked as thin; question 3: C2 is now "Tasks shift within roles", so Otto no longer counts as "none reported"; question 4: the program counts as extra tasks in an unchanged role (C2) and in C4. Questions 5 and 6 are still open.*
 
 1. **U1 for tools used by "all employees".** The source names no user group, and U1 has neither a value for all employees nor "not reported". Coded specialists and planners with a flag. Add a value, add "not reported", or keep the flag?
 2. **C1:** is "the start of a new way of working" (p. 288) enough for task level, or is C1 not reported? If not reported, Otto fails S1 (b) and stays a fill case.
@@ -77,8 +77,8 @@ Pages cited are the printed journal pages; PDF page = printed page − 285 (p. 2
 | | |
 | --- | --- |
 | Tool and model | Claude (Claude Code); model: *(Max)* |
-| What the AI did | First draft of all values, evidence and notes from the PDF in the case folder. Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. The decision that Otto takes the fifth place is the coder's. On 2027-01-01 Claude added section 10 and restored section 6 from the version of 2026-12-14; no coded value was changed. |
-| Own check | *(Max: which values and passages you checked against the PDF, and when)* |
+| What the AI did | First draft of all values, evidence and notes from the PDF in the case folder. Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. The decision that Otto takes the fifth place is the coder's. On 2027-01-01 Claude added section 10 and restored section 6 from the version of 2026-12-14; no coded value was changed. The same day Claude showed Max the passages for seven points, Max decided, and Claude entered the decisions and worded the reasons (section 10); three values changed: C2, C4 and the origin of the data. |
+| Own check | 2027-01-01 (Max): PDF read, all nine dimensions and twelve profile fields checked. Three values changed: C2, C4 and the origin of the data. |
 
 ## 8 The case in five sentences
 
@@ -89,7 +89,7 @@ After the spread of ChatGPT, OTTO built ogGPT, an internal assistant on an OpenA
 Replaces the prepared row `01-[Max]`.
 
 ```
-01-Otto,1,Max,Otto,Internal GenAI assistant “ogGPT” for employees,R16,Generate and converse,In-house,Specialists and planners,"AI drafts or proposes, human decides",Live at scale,Complementarity of people and AI,Task level,none reported,Governance rules; Training and enablement,own; third-party,yes,General merchandise / e-commerce,DE,strategic pressure,employee productivity,not reported,none reported,0,"3000 queries per day; not reported",unchanged or no customer part,not reported,not reported,"U1: primary not stated; U3: state as of 2025-09; U4: U4 inferred",draft,
+01-Otto,1,Max,Otto,Internal GenAI assistant “ogGPT” for employees,R16,Generate and converse,In-house,Specialists and planners,"AI drafts or proposes, human decides",Live at scale,Complementarity of people and AI,Task level,Tasks shift within roles,Cross-functional or partner team; Governance rules; Training and enablement; Data and system foundation,own,yes,General merchandise / e-commerce,DE,strategic pressure,employee productivity,not reported,none reported,0,"3000 queries per day; not reported",unchanged or no customer part,not reported,not reported,"U1: primary not stated; U3: state as of 2025-09; U4: U4 inferred",checked against all PDFs,
 ```
 
 ## 10 Comparison with the second coding
@@ -111,8 +111,8 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Coding guide, section 6 (C4); decision list B2.
 
-- **Decision:**
-- **Reason:**
+- **Decision:** Change to: Cross-functional or partner team; Governance rules; Training and enablement; Data and system foundation (Max, 2027-01-01)
+- **Reason:** Connecting the AI to existing systems is data integration (Max's view on decision list B2). The team was added because the ambassadors come from different departments and pass business needs on to the development group (p. 290); this follows from the decision on C2.
 
 #### Data basis: origin (case profile)
 
@@ -125,8 +125,8 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Coding guide, section 2 (no guessing) and section 7 (data basis, technique).
 
-- **Decision:**
-- **Reason:**
+- **Decision:** Change to: own (Max, 2027-01-01)
+- **Reason:** ogGPT runs in OTTO's own infrastructure and is linked to the group's own apps. The OpenAI model is not a data source; it is recorded under technique.
 
 #### Trigger (case profile)
 
@@ -141,8 +141,8 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Standard set for 01-Rossmann (Max, 2027-01-01):** only a reason the source itself names counts as trigger, an aim does not.
 
-- **Decision:**
-- **Reason:**
+- **Decision:** Keep: strategic pressure (Max, 2027-01-01)
+- **Reason:** The source itself names what led to ogGPT: the wave of generative AI after ChatGPT, which made the company act.
 
 ### 10.2 Same value, but uncertain (3)
 
@@ -158,8 +158,8 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Decision list B9; question 1 in section 6.
 
-- **Decision:**
-- **Reason:**
+- **Decision:** Keep: Specialists and planners, with the flag "primary not stated" (Max, 2027-01-01)
+- **Reason:** Closest value for office work; the list has no value for all employees.
 
 #### C1 Level of change
 
@@ -173,8 +173,8 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Coding guide, section 6 (C1); decision list A1 and B6; question 2 in section 6.
 
-- **Decision:**
-- **Reason:**
+- **Decision:** Keep: Task level, marked as thin (Max, 2027-01-01)
+- **Reason:** The sentence stands directly after ogGPT and reports that work changed, although no task is named.
 
 #### C2 Roles
 
@@ -188,5 +188,5 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Coding guide, section 5; decision list A2 and A3; questions 3 and 4 in section 6.
 
-- **Decision:**
-- **Reason:**
+- **Decision:** Change to: Tasks shift within roles (Max, 2027-01-01)
+- **Reason:** The ambassador program belongs to ogGPT, because ogGPT is the GenAI tool for all employees. More than 80 colleagues keep their job and take on extra tasks. This departs from both codings, which leave the program out because it is company-wide.

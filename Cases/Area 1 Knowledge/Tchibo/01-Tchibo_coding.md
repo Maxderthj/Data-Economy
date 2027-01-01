@@ -130,6 +130,8 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Coding guide, section 6 (C2: "roles that did not exist before"); decision list A3; question 3 in section 6.
 
+**Standard set for 01-Otto (Max, 2027-01-01):** an ambassador or champion network for the coded tool counts as extra tasks in an unchanged role (Tasks shift within roles), not as a new role.
+
 - **Decision:**
 - **Reason:**
 

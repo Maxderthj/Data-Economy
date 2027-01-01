@@ -87,7 +87,7 @@ Tchibo built the agent platform ROAST together with codecentric because no marke
 
 Prepared by Claude on 2027-01-01 for the coder's check; no coded value was changed. "Second coding" is the final coding of analysis 2 (`Cross_Case_Analysis_2/4_Final_coding/01-Tchibo_final.md`). Both codings were drafted with Claude, so the second one is another opinion, not a referee: the passage decides.
 
-For each point, fill in "Decision" (keep, change to …, or ask the group) and "Reason". Changed values then go into section 3 or 4, section 9 and `Coding_results.csv`. "Decision list" means `Cross_case_joint/4_Decision_list.md`.
+For each point, fill in "Decision" (keep, change to …, or ask the group) and "Reason". Changed values then go into section 3 or 4, section 9 and `00_Framework/2_Coding/Coding_results_checked.csv`; `Coding_results.csv` stays as it was before this check. "Decision list" means `Cross_case_joint/4_Decision_list.md`.
 
 ### 10.1 Values that differ (4)
 

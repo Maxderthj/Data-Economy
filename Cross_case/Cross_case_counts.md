@@ -1,6 +1,6 @@
 # Cross-case comparison – counts from `Coding_results.csv`
 
-Generated 2027-01-01 by `Cross_case/cross_case.py` from `00_Framework/2_Coding/Coding_results.csv`. Do not edit by hand: change the CSV and run the script again. Counting rules: `00_Framework/1_Taxonomy/Analysis_plan.md`.
+Generated 2026-12-21 by `Cross_case/cross_case.py` from `00_Framework/2_Coding/Coding_results.csv`. Do not edit by hand: change the CSV and run the script again. Counting rules: `00_Framework/1_Taxonomy/Analysis_plan.md`.
 
 The counts describe the shortlist, not how common something is in retail (`3_Cases/Final_shortlist.md`, "Limitations").
 
@@ -642,23 +642,23 @@ Cases in this table: 20 · flagged values among them: 1 (04-Best-Buy) · **C2 is
 
 | Trigger type | Task level | Process level | Network redesign | Offering and business model | not reported |
 | --- | --- | --- | --- | --- | --- |
-| volume or capacity pressure (n=8) | 3 of 8 | 4 of 8 | 1 of 8 | – | – |
-| manual effort (n=7) | 4 of 7 | 3 of 7 | – | – | – |
+| volume or capacity pressure (n=9) | 3 of 9 | 5 of 9 | 1 of 9 | – | – |
+| manual effort (n=8) | 4 of 8 | 4 of 8 | – | – | – |
 | customer experience gap (n=6) | 1 of 6 | 4 of 6 | – | – | 1 of 6 |
 | technology limitation (n=8) | 1 of 8 | 6 of 8 | – | 1 of 8 | – |
 | cost or loss (n=4) | – | 3 of 4 | 1 of 4 | – | – |
 | strategic pressure (n=5) | 2 of 5 | 2 of 5 | – | 1 of 5 | – |
-| not reported (n=2) | – | 1 of 2 | – | 1 of 2 | – |
+| not reported (n=1) | – | – | – | 1 of 1 | – |
 
 Cases in this table: 20 · flagged values among them: 6 (01-Kroger, 03-Sams-Club, 04-Best-Buy, 04-JD.com, 04-Michaels, 04-bonprix).
 
 <details><summary>Cases per cell</summary>
 
 - volume or capacity pressure → Task level: 02-ShopRite, 03-Zalando, 04-Ocado
-- volume or capacity pressure → Process level: 02-Shoeby, 02-Kotsovolos, 03-JD.com, 04-Michaels
+- volume or capacity pressure → Process level: 01-Rossmann, 02-Shoeby, 02-Kotsovolos, 03-JD.com, 04-Michaels
 - volume or capacity pressure → Network redesign: 03-Coupang
 - manual effort → Task level: 01-REWE, 01-Tchibo, 02-ShopRite, 04-Ocado
-- manual effort → Process level: 02-Shoeby, 02-GUESS, 02-Kotsovolos
+- manual effort → Process level: 01-Rossmann, 02-Shoeby, 02-GUESS, 02-Kotsovolos
 - customer experience gap → Task level: 01-REWE
 - customer experience gap → Process level: 03-REWE, 03-Sams-Club, 04-Best-Buy, 04-Michaels
 - customer experience gap → not reported: 04-bonprix
@@ -670,7 +670,6 @@ Cases in this table: 20 · flagged values among them: 6 (01-Kroger, 03-Sams-Club
 - strategic pressure → Task level: 01-Tchibo, 01-Otto
 - strategic pressure → Process level: 02-ALDI-SÜD, 03-REWE
 - strategic pressure → Offering and business model: 01-Kroger
-- not reported → Process level: 01-Rossmann
 - not reported → Offering and business model: 04-JD.com
 
 </details>

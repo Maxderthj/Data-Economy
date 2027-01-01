@@ -157,13 +157,3 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 - **Decision:** Keep: AI acts without review (Max, 2027-01-01)
 - **Reason:** The AI answers and forwards requests, and no check is described. Forwarding counts as without review even if people then work on the cases.
-
-### 10.3 Further codes the coder checked (3)
-
-Both codings have the same value here. The three points were checked because much of the joint analysis rests on them (C1, C2) or because the coder had added a value (C4).
-
-| Dimension | Decision (Max, 2027-01-01) | Reason |
-| --- | --- | --- |
-| C1 Level of change | Keep: Process level | The sequence is new: an app instead of the phone, the AI takes the request and prepares the case, then people take over (Bremmer, 2026, p. 2). Answers question 3 in section 6. |
-| C2 Roles | Keep: Tasks shift within roles; New roles | The three knowledge managers (Bremmer, 2026, p. 3) are the example for new roles in section 6 of the coding guide. Answers question 1 in section 6. |
-| C4 Organizational enablers | Keep: Cross-functional or partner team; Data and system foundation | Governance rules was added and taken out again on 2027-01-01. The review of the AI-written articles had a time frame of 14 days and is not described as a rule (Bremmer, 2026, p. 5). The statement that people make the final decisions concerns the whole company (Dirk Rossmann GmbH, 2024, p. 2). |

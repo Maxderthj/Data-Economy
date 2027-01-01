@@ -10,7 +10,7 @@
 | Coded by | Max (first draft by Claude, see section 7) |
 | Date | 2026-12-14 |
 | Folder version used | 00_Framework v1.0 |
-| Coding status | draft |
+| Coding status | checked by Max |
 
 ## 1 Main application
 
@@ -95,7 +95,7 @@ Prepared by Claude on 2027-01-01 for the coder's check; no coded value was chang
 
 For each point, fill in "Decision" (keep, change to …, or ask the group) and "Reason". Changed values then go into section 3 or 4, section 9 and `00_Framework/2_Coding/Coding_results_checked.csv`; `Coding_results.csv` stays as it was before this check. "Decision list" means `Cross_case_joint/4_Decision_list.md`.
 
-**Decided on 2027-01-01.** Claude showed the passages and the possible readings in a chat, Max chose, and Claude worded the reasons from the reading Max chose. One value changed: trigger.
+**Decided on 2027-01-01.** One value changed: trigger
 
 ### 10.1 Values that differ (3)
 

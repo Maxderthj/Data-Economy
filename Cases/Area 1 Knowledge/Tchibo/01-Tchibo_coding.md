@@ -55,13 +55,22 @@ Coded: **the agent platform ROAST** – one chat interface to several LLMs and s
 | Results | Workforce effect | Not reported | – | |
 | Results | Direction of work change | Toward technical and data work: departments maintain documentation and configure the agent with their own KPIs | codecentric AG (n.d.), p. 5 | Vendor source only |
 
+## 6 Questions for the group
 
-## 6 Use of AI
+*State of 2026-12-14, restored on 2027-01-01. Now on the group's decision list (`Cross_case_joint/4_Decision_list.md`): question 3 (A3) and 5 (C8). Questions 1, 2 and 4 are covered there only by the general rules (B7).*
+
+1. **U3 with an undated latest source.** P8 asks for the latest state and its date, but the source that reports the launch (codecentric) has no date. Coded Live* from codecentric; the dated sources only show the platform under construction (Oct 2025) and first examples (Feb 2026). Is Live* acceptable, or partial rollout?
+2. **T2:** co-development (codecentric, P6) or in-house (Giuri's "selbst bauen")? The readings are compatible if "selbst bauen" means build instead of buy.
+3. **Champion and ambassador networks:** are Tchibo's AI Champions (and Otto's GenAI ambassadors) new roles (C2) or training and enablement (C4)? Coded C4. Is the board and director training part of the case or of Tchibo's AI programme overall?
+4. **U4:** both logics inferred (P2). Keep both, or only automation as in the screening?
+5. **Longlist correction (B8):** R26's "around 800 daily active users" is AI use in the workforce in general (Giuri, 2025, p. 3), not ROAST.
+
+## 7 Use of AI
 
 | | |
 | --- | --- |
 | Tool and model | Claude (Claude Code); model: *(Max)* |
-| What the AI did | First draft of all values, evidence and notes from the three PDFs in the case folder (OCR text layer). Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. |
+| What the AI did | First draft of all values, evidence and notes from the three PDFs in the case folder (OCR text layer). Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. On 2027-01-01 Claude added section 10, restored section 6 from the version of 2026-12-14 and closed a missing bracket in section 9; no coded value was changed. |
 | Own check | *(Max: which values and passages you checked against the PDFs, and when)* |
 
 ## 8 The case in five sentences
@@ -71,5 +80,86 @@ Tchibo built the agent platform ROAST together with codecentric because no marke
 ## 9 Summary row for `Coding_results.csv`
 
 ```
-01-Tchibo,1,Max,Tchibo,Agentic AI platform “ROAST” with Data Analyst Agent and knowledge assistants,R26,Analyze and explain,Co-development,Specialists and planners,AI informs,Live at scale,Automation; Complementarity of people and AI,Task level,Tasks shift within roles,Cross-functional or partner team; Training and enablement; Data and system foundation,own; third-party,yes,Other,DE,manual effort; strategic pressure,revenue and sales; employee productivity,employee productivity,accuracy and reliability; data quality and integration,2,"not reported; 2026",unchanged or no customer part,not reported,toward technical and data work,"main application: ROAST platform; T2: conflict: in-house / co-development, chosen: co-development (P6; U1: primary not stated; U3: Live* (scale not stated); U3: state as of n.d.; U4: U4 inferred",draft,
+01-Tchibo,1,Max,Tchibo,Agentic AI platform “ROAST” with Data Analyst Agent and knowledge assistants,R26,Analyze and explain,Co-development,Specialists and planners,AI informs,Live at scale,Automation; Complementarity of people and AI,Task level,Tasks shift within roles,Cross-functional or partner team; Training and enablement; Data and system foundation,own; third-party,yes,Other,DE,manual effort; strategic pressure,revenue and sales; employee productivity,employee productivity,accuracy and reliability; data quality and integration,2,"not reported; 2026",unchanged or no customer part,not reported,toward technical and data work,"main application: ROAST platform; T2: conflict: in-house / co-development, chosen: co-development (P6); U1: primary not stated; U3: Live* (scale not stated); U3: state as of n.d.; U4: U4 inferred",draft,
 ```
+
+## 10 Comparison with the second coding
+
+Prepared by Claude on 2027-01-01 for the coder's check; no coded value was changed. "Second coding" is the final coding of analysis 2 (`Cross_Case_Analysis_2/4_Final_coding/01-Tchibo_final.md`). Both codings were drafted with Claude, so the second one is another opinion, not a referee: the passage decides.
+
+For each point, fill in "Decision" (keep, change to …, or ask the group) and "Reason". Changed values then go into section 3 or 4, section 9 and `Coding_results.csv`. "Decision list" means `Cross_case_joint/4_Decision_list.md`.
+
+### 10.1 Values that differ (4)
+
+#### U2 Human role and level of automation
+
+| | Value | Passage | Reading |
+| --- | --- | --- | --- |
+| This sheet | **AI informs** | codecentric AG (n.d.), p. 4: "empowers employees to query and evaluate complex data" | The Data Analyst Agent is the core. It delivers insight without proposing a decision. |
+| Second coding | **AI drafts or proposes, human decides** | König (2026), p. 3: "liefert direkt Handlungsempfehlungen"; Giuri (2025), p. 2: "lieferte die Lösung live Optimierungsvorschläge" | The agents that the two independent sources show first propose actions, and people decide (rule P4). |
+
+**To decide:** Which agent stands for the platform? The Data Analyst Agent: keep. The shop and review agents: "AI drafts or proposes, human decides".
+
+**Rule:** Coding guide, section 9 (P4: the answer named first in the independent source; P5: the platform is the main application).
+
+- **Decision:**
+- **Reason:**
+
+#### C1 Level of change
+
+| | Value | Passage | Reading |
+| --- | --- | --- | --- |
+| This sheet | **Task level** | codecentric AG (n.d.), p. 5: "complete task workloads significantly faster" | Queries, evaluations and reports are done faster inside unchanged processes. |
+| Second coding | **Internal integration** | codecentric AG (n.d.), p. 4: "connected via MCP (Model Context Protocol) servers"; codecentric AG (n.d.), p. 6: "sharing data and analytical insights across the company far simpler" | Departments and systems now share one platform. No source describes a redesigned process. The evidence comes from the vendor only. |
+
+**To decide:** Do departments and systems now share one coupled platform, or are only single steps faster? Coupled platform: Internal integration. Single steps: keep.
+
+**Rule:** Coding guide, section 6 (C1: "share one coupled process or platform") and section 5 (the highest level counts); decision list B4.
+
+- **Decision:**
+- **Reason:**
+
+#### C2 Roles
+
+| | Value | Passage | Reading |
+| --- | --- | --- | --- |
+| This sheet | Tasks shift within roles | codecentric AG (n.d.), p. 5: "continuously refine the necessary documentation" | Departments maintain documentation and configure the agent. The AI Champions count as training (C4). |
+| Second coding | Tasks shift within roles; **New roles** | König (2026), p. 3: "Ergänzend wurden AI Champions etabliert, die als Multiplikatoren" | The champions were newly set up, and the paragraph is about the platform. The value rests on this one sentence. |
+
+**To decide:** Are the AI Champions a role of their own or an extra duty? Own role: add New roles. Extra duty: keep. Use the same answer for the ambassadors at Otto.
+
+**Rule:** Coding guide, section 6 (C2: "roles that did not exist before"); decision list A3; question 3 in section 6.
+
+- **Decision:**
+- **Reason:**
+
+#### Direction of work change (case profile)
+
+| | Value | Passage | Reading |
+| --- | --- | --- | --- |
+| This sheet | **toward technical and data work** | codecentric AG (n.d.), p. 5: "configuring the agent for the specific data and KPIs" | Departments maintain documentation and configure the agent. |
+| Second coding | **not reported** | codecentric AG (n.d.), p. 5: "without requiring specialized database query expertise" | The source names changed tasks but no direction, and it points both ways: less query knowledge is needed. |
+
+**To decide:** Do the new tasks show a clear direction, or would we be inferring it? Clear: keep. Inferred: "not reported".
+
+**Rule:** Coding guide, section 7 ("Not reported when the sources describe a change without its direction").
+
+- **Decision:**
+- **Reason:**
+
+### 10.2 Same value, but uncertain (1)
+
+#### C4 Organizational enablers
+
+| | |
+| --- | --- |
+| Value in both codings | Cross-functional or partner team; Training and enablement; Data and system foundation |
+| Passage | Giuri (2025), p. 2: "Head of Data & AI bei Tchibo"; codecentric AG (n.d.), p. 6: "Lead AI Platform & Engineering, Tchibo GmbH" |
+| Why uncertain | Disputed in the second coding: one of its two blind codings also had "Dedicated AI unit". It was dropped because a job title names a person, not a team. |
+
+**To decide:** Do these two titles prove a dedicated AI unit? No: keep. Yes: add "Dedicated AI unit". Apply the same line to the analytics team at REWE.
+
+**Rule:** Coding guide, section 6 (C4: "a team whose main job is AI or data science"); decision list B2.
+
+- **Decision:**
+- **Reason:**

@@ -61,22 +61,130 @@ Pages cited are the printed journal pages; PDF page = printed page − 285 (p. 2
 | Results | Workforce effect | Not reported for ogGPT | – | |
 | Results | Direction of work change | Not reported | – | |
 
-## 5 Use of AI
+## 6 Questions for the group
+
+*State of 2026-12-14, restored on 2027-01-01. Now on the group's decision list (`Cross_case_joint/4_Decision_list.md`): question 1 (B9), 2 (A1, B6), 3 (A2), 4 (A3, names only Tchibo) and 5 (B2). Question 6 is not.*
+
+1. **U1 for tools used by "all employees".** The source names no user group, and U1 has neither a value for all employees nor "not reported". Coded specialists and planners with a flag. Add a value, add "not reported", or keep the flag?
+2. **C1:** is "the start of a new way of working" (p. 288) enough for task level, or is C1 not reported? If not reported, Otto fails S1 (b) and stays a fill case.
+3. **C2 threshold (A1, B1).** With C2 "none reported" for Otto, C2 is "not reported" in 6 of 20 cases on the screening values (01-Kroger, 01-Otto, 03-Tesco, 03-Coupang, 04-bonprix, 04-Michaels), above the limit of 5; 01-REWE may add one more (see its sheet). Unless bonprix counts as "not applicable" (A2), C2 would move to the profile.
+4. **Ambassador and champion networks** (also 01-Tchibo): new roles (C2) or training and enablement (C4)? Coded C4. If C2 new roles, Otto's C2 would be documented.
+5. **Existing AI units** (also 01-REWE, 01-Tchibo): does OTTO's hub-and-spoke AI organisation count as C4 dedicated AI unit for ogGPT? Coded no.
+6. **Evidence:** a single Ac* source (the CIO's own account); the longlist note asks for an independent second source.
+
+## 7 Use of AI
 
 | | |
 | --- | --- |
 | Tool and model | Claude (Claude Code); model: *(Max)* |
-| What the AI did | First draft of all values, evidence and notes from the PDF in the case folder. Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. The decision that Otto takes the fifth place is the coder's. |
+| What the AI did | First draft of all values, evidence and notes from the PDF in the case folder. Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. The decision that Otto takes the fifth place is the coder's. On 2027-01-01 Claude added section 10 and restored section 6 from the version of 2026-12-14; no coded value was changed. |
 | Own check | *(Max: which values and passages you checked against the PDF, and when)* |
 
-## 7 The case in five sentences
+## 8 The case in five sentences
 
 After the spread of ChatGPT, OTTO built ogGPT, an internal assistant on an OpenAI model that runs in its own infrastructure and is available to all Otto Group employees. Employees use it to ask questions, write texts and create images; it handles over 3,000 queries and up to 1,700 images a day. OTTO's IT provides it together with governance guidelines for GenAI, prompt training and a company-wide GenAI ambassador programme. OTTO reports no productivity or cost effects yet ("still too early") and expects use to move from weekly to everyday. The only source is an interview with OTTO's own CIO, and the new AI roles it describes belong to OTTO's AI programme rather than to ogGPT.
 
-## 8 Summary row for `Coding_results.csv`
+## 9 Summary row for `Coding_results.csv`
 
 Replaces the prepared row `01-[Max]`.
 
 ```
 01-Otto,1,Max,Otto,Internal GenAI assistant “ogGPT” for employees,R16,Generate and converse,In-house,Specialists and planners,"AI drafts or proposes, human decides",Live at scale,Complementarity of people and AI,Task level,none reported,Governance rules; Training and enablement,own; third-party,yes,General merchandise / e-commerce,DE,strategic pressure,employee productivity,not reported,none reported,0,"3000 queries per day; not reported",unchanged or no customer part,not reported,not reported,"U1: primary not stated; U3: state as of 2025-09; U4: U4 inferred",draft,
 ```
+
+## 10 Comparison with the second coding
+
+Prepared by Claude on 2027-01-01 for the coder's check; no coded value was changed. "Second coding" is the final coding of analysis 2 (`Cross_Case_Analysis_2/4_Final_coding/01-Otto_final.md`). Both codings were drafted with Claude, so the second one is another opinion, not a referee: the passage decides.
+
+For each point, fill in "Decision" (keep, change to …, or ask the group) and "Reason". Changed values then go into section 3 or 4, section 9 and `Coding_results.csv`. "Decision list" means `Cross_case_joint/4_Decision_list.md`.
+
+### 10.1 Values that differ (3)
+
+#### C4 Organizational enablers
+
+| | Value | Passage | Reading |
+| --- | --- | --- | --- |
+| This sheet | Governance rules; Training and enablement | Müller-Wünsch et al. (2025), p. 290 (PDF p. 5): "clear governance guidelines and a data protection-compliant framework"; Müller-Wünsch et al. (2025), p. 290 (PDF p. 5): "offering prompt training" | Guidelines and prompt training are named together with ogGPT. The links to other apps stand only in the profile. |
+| Second coding | Governance rules; Training and enablement; **Data and system foundation** | Müller-Wünsch et al. (2025), p. 289 (PDF p. 4): "ogGPT has connectors to the Otto Group’s apps too" | Linking the AI to existing systems counts as data integration. The second coding calls this the weakest of the three values. |
+
+**To decide:** Does a mere link to existing systems count as a data and system foundation? Yes: add it. No: keep. The group decides this for all cases; give your view here.
+
+**Rule:** Coding guide, section 6 (C4); decision list B2.
+
+- **Decision:**
+- **Reason:**
+
+#### Data basis: origin (case profile)
+
+| | Value | Passage | Reading |
+| --- | --- | --- | --- |
+| This sheet | **own**; **third-party** | Müller-Wünsch et al. (2025), p. 289 (PDF p. 4): "based on a secure database"; Müller-Wünsch et al. (2025), p. 289 (PDF p. 4): "ogGPT is based on the OpenAI model" | Otto's own database and apps; the model comes from OpenAI. |
+| Second coding | **not reported** | Müller-Wünsch et al. (2025), p. 289 (PDF p. 4): "based on a secure database" | The source does not say what the database holds or whose data it is. |
+
+**To decide:** Does the source say whose data it is? Yes: keep "own". No: "not reported". Check "third-party" as well: it rests on the model, which is already recorded under technique.
+
+**Rule:** Coding guide, section 2 (no guessing) and section 7 (data basis, technique).
+
+- **Decision:**
+- **Reason:**
+
+#### Trigger (case profile)
+
+| | Value | Passage | Reading |
+| --- | --- | --- | --- |
+| This sheet | **strategic pressure** | Müller-Wünsch et al. (2025), p. 288 (PDF p. 3): "We used this spirit of optimism" | Generative AI had become tangible for many people, and Otto wanted employees to use it securely. |
+| Second coding | **not reported** | Müller-Wünsch et al. (2025), p. 288 (PDF p. 3): "We used this spirit of optimism" | Optimism after ChatGPT is not pressure and fits no listed value. The owner's demand to push AI (p. 290) concerns the whole group. |
+
+**To decide:** Is the optimism after ChatGPT "strategic pressure"? Yes: keep. No: "not reported", with a note on what the source names. Use the same standard for the triggers of Rossmann, Otto and REWE.
+
+**Rule:** Coding guide, section 7 (trigger = the reason, intended outcome = the goal) and section 2 (no guessing).
+
+- **Decision:**
+- **Reason:**
+
+### 10.2 Same value, but uncertain (3)
+
+#### U1 Primary user
+
+| | |
+| --- | --- |
+| Value in both codings | Specialists and planners |
+| Passage | Müller-Wünsch et al. (2025), p. 289 (PDF p. 4): "available to all employees"; Müller-Wünsch et al. (2025), p. 290 (PDF p. 5): "the heart of our business units" |
+| Why uncertain | Low confidence in the second coding. The list has no value for all employees, so every choice is forced. |
+
+**To decide:** Keep the closest value with its flag, or do you support a new value "all employees"?
+
+**Rule:** Decision list B9; question 1 in section 6.
+
+- **Decision:**
+- **Reason:**
+
+#### C1 Level of change
+
+| | |
+| --- | --- |
+| Value in both codings | Task level |
+| Passage | Müller-Wünsch et al. (2025), p. 288 (PDF p. 3): "this was the start of a new way of working" |
+| Why uncertain | Low confidence in the second coding. The sentence follows directly on ogGPT, but no changed task or process is named. |
+
+**To decide:** Is this one sentence enough for Task level? Yes: keep. No: "not reported"; then question 2 in section 6 applies (selection rule S1 (b)).
+
+**Rule:** Coding guide, section 6 (C1); decision list A1 and B6; question 2 in section 6.
+
+- **Decision:**
+- **Reason:**
+
+#### C2 Roles
+
+| | |
+| --- | --- |
+| Value in both codings | none reported |
+| Passage | Müller-Wünsch et al. (2025), p. 290 (PDF p. 5): "Over 80 colleagues from different departments"; Müller-Wünsch et al. (2025), p. 290 (PDF p. 5): "company-wide GenAI ambassador program" |
+| Why uncertain | Disputed in the second coding: one of its two blind codings had "Tasks shift within roles". The ambassadors have named tasks, but the program is company-wide and not linked to ogGPT. |
+
+**To decide:** Does the ambassador program belong to ogGPT? No: keep, and check whether it may still count as training in C4. Yes: C2 changes. Use the same answer for the AI Champions at Tchibo.
+
+**Rule:** Coding guide, section 5; decision list A2 and A3; questions 3 and 4 in section 6.
+
+- **Decision:**
+- **Reason:**

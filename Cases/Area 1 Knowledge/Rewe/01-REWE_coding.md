@@ -42,7 +42,7 @@ Both PDFs were made searchable with OCR (2026-12-14); page numbers are unchanged
 | U3 Maturity | Live at scale | Morgenschweis (2025), 01_….pdf, p. 2; "This is also supported by the store employees"; "The AI is now continuing to refine these" (present tense, no limit named) | Live* (scale not stated); state as of 2025-05-07 | Earlier state: "during the pilot phase in around 100 PENNY stores" (Morgenschweis, 2024, p. 1). Coder's decision: not a pilot. See question 1. |
 | U4 Value logic *(non-exclusive)* | Complementarity of people and AI | Morgenschweis (2025), 01_….pdf, p. 2; "Together with the AI, we can significantly improve" availability; Morgenschweis (2024), 02_….pdf, p. 1; the technology "can support the employees in the stores" | | People and AI each contribute: the AI finds anomalies, staff check them and give feedback that improves the model. Second reading: automation (the AI takes over searching for gaps); not stated in the sources. |
 | C1 Level of change | Task level | Morgenschweis (2025), 01_….pdf, p. 2; HOLMES "helps to identify gaps on the shelf" or misplaced items "more quickly" | | A step inside the unchanged shelf-maintenance process. |
-| C2 Roles *(non-exclusive)* | none reported | – | | Coder's decision (Max, 2027-01-02): store staff "support the work on the list with feedback" (Morgenschweis, 2024, p. 1), but "without any additional effort" (Morgenschweis, 2025, p. 2); too small for a change of tasks. Second reading: tasks shift within roles (second coding and the draft of this sheet). See question 3. |
+| C2 Roles *(non-exclusive)* | Tasks shift within roles | Morgenschweis (2024), 02_….pdf, p. 1; "market employees now support the work on the list" with feedback; Morgenschweis (2025), 01_….pdf, p. 2; feedback "without any additional effort" | | Store staff work with the HOLMES list and give feedback. The 2025 source stresses that this costs no extra effort; see question 3. |
 | C4 Organizational enablers *(non-exclusive)* | Cross-functional or partner team | Morgenschweis (2024), 02_….pdf, pp. 1–2; HOLMES is presented by the Head of Analytics, a Product Owner Analytics, a Project Manager IT Projects and PENNY's "Head of Digitalisation, Projects and Processes" (sales) | | Owner: central analytics department. Not coded: the analytics team and the "Analytics Transformation 2021", in which AI was "strategically and organisationally anchored" (Morgenschweis, 2025, p. 1), concern REWE's analytics overall, not this case (question 4). The team rests on named roles only; weak. |
 
 ## 4 Case profile
@@ -77,7 +77,7 @@ Both PDFs were made searchable with OCR (2026-12-14); page numbers are unchanged
 
 ## 6 Questions for the group
 
-*Max's answers of 2027-01-02: question 1: not a pilot, Live* stays; question 3: no, C2 is now "none reported"; question 4: no; question 5: AI informs. Questions 1 and 4 still need the group (`Cross_case_joint/4_Decision_list.md`, A7 and B2); question 2 is still open.*
+*Max's answers of 2027-01-02: question 1: not a pilot, Live* stays; question 3: yes, C2 stays "Tasks shift within roles"; question 4: no; question 5: AI informs. Questions 1 and 4 still need the group (`Cross_case_joint/4_Decision_list.md`, A7 and B2); question 2 is still open.*
 
 1. **Pilot or not (U3).** The 2024 source reports a pilot in about 100 PENNY stores; the 2025 source describes HOLMES as in use but names no scale and no rollout. Coded Live* under P1 and P8 (coder's decision: not a pilot). The shortlist excludes pilots (`Final_shortlist.md`, decision 1), so the group should confirm.
 2. **Main application.** The title bundles REWE's analytics in general with HOLMES. Coded HOLMES only. Agreed?
@@ -90,8 +90,8 @@ Both PDFs were made searchable with OCR (2026-12-14); page numbers are unchanged
 | | |
 | --- | --- |
 | Tool and model | Claude (Claude Code); model: *(Max)* |
-| What the AI did | First draft of all values, evidence and notes from the two PDFs in the case folder (OCR text layer). Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. The decision on U3 (not a pilot) is the coder's. On 2027-01-01 Claude added section 10 and corrected the date of source 1 and one quote in section 6; no coded value was changed. On 2027-01-02 Claude showed Max the passages for eight points, Max decided, and Claude entered the decisions and worded the reasons (section 10); one value changed: C2. |
-| Own check | 2027-01-02 (Max): both PDFs read, all nine dimensions and twelve profile fields checked. One value changed: C2. |
+| What the AI did | First draft of all values, evidence and notes from the two PDFs in the case folder (OCR text layer). Claude had read the screening values before drafting, so step 5 of the coding guide (code first, compare later) was not blind for this draft. The decision on U3 (not a pilot) is the coder's. On 2027-01-01 Claude added section 10 and corrected the date of source 1 and one quote in section 6; no coded value was changed. On 2027-01-02 Claude showed Max the passages for eight points, Max decided, and Claude entered the decisions and worded the reasons (section 10); no value changed. |
+| Own check | 2027-01-02 (Max): both PDFs read, all nine dimensions and twelve profile fields checked. No value changed. |
 
 ## 8 The case in five sentences
 
@@ -100,7 +100,7 @@ REWE Group's analytics team built HOLMES, an AI that analyses till receipts in P
 ## 9 Summary row for `Coding_results.csv`
 
 ```
-01-REWE,1,Max,REWE,Analytics and AI for data-driven decisions (HOLMES),R22,Analyze and explain,In-house,Front-line staff,AI informs,Live at scale,Complementarity of people and AI,Task level,none reported,Cross-functional or partner team,own,no,Grocery,DE,customer experience gap; manual effort,availability and forecast quality; employee productivity; customer engagement and experience,availability and forecast quality,data quality and integration,0,"not reported; 2024",unchanged or no customer part,not reported,not reported,"main application: HOLMES (others: analytics in general, price suggestions); U3: Live* (scale not stated); U3: state as of 2025-05-07",checked against all PDFs,
+01-REWE,1,Max,REWE,Analytics and AI for data-driven decisions (HOLMES),R22,Analyze and explain,In-house,Front-line staff,AI informs,Live at scale,Complementarity of people and AI,Task level,Tasks shift within roles,Cross-functional or partner team,own,no,Grocery,DE,customer experience gap; manual effort,availability and forecast quality; employee productivity; customer engagement and experience,availability and forecast quality,data quality and integration,0,"not reported; 2024",unchanged or no customer part,not reported,not reported,"main application: HOLMES (others: analytics in general, price suggestions); U3: Live* (scale not stated); U3: state as of 2025-05-07",checked against all PDFs,
 ```
 
 ## 10 Comparison with the second coding
@@ -211,5 +211,5 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Coding guide, section 6 (C2: "same job, different tasks"); decision list A2; question 3 in section 6.
 
-- **Decision:** Change to: none reported (Max, 2027-01-02)
-- **Reason:** Feedback without additional effort is too small to change the role.
+- **Decision:** Keep: Tasks shift within roles (Max, 2027-01-02)
+- **Reason:** Working with the list and giving feedback is a new task in the same job, even if it is small.

@@ -169,6 +169,8 @@ For each point, fill in "Decision" (keep, change to …, or ask the group) and "
 
 **Rule:** Coding guide, section 7; decision list A8 (benefit without a figure).
 
+**Standard set for 01-REWE (Max, 2027-01-02):** an effect the company claims counts without a figure as well.
+
 - **Decision:**
 - **Reason:**
 
